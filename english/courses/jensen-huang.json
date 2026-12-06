@@ -1,7 +1,7 @@
 {
   "schema": "real-english-course-v1",
   "id": "jensen-huang",
-  "title": "黃仁勳國會質詢",
+  "title": "Sen. Katie Britt Presses Nvidia's Jensen Huang on Putting America's National Security at Risk",
   "subtitle": "Katie Britt × Jensen Huang",
   "videoId": "06eli_Z-a3o",
   "category": "科技英文 · 國際時事",
@@ -25,7 +25,7 @@
   "lesson": [
     {
       "id": 1,
-      "start": 0.0,
+      "start": 0,
       "end": 9.42,
       "speaker": "B",
       "chapter": 0,
@@ -221,7 +221,7 @@
     {
       "id": 3,
       "start": 22.6,
-      "end": 24.0,
+      "end": 24,
       "speaker": "H",
       "chapter": 0,
       "en": "Yes, I do.",
@@ -261,8 +261,8 @@
     },
     {
       "id": 4,
-      "start": 24.0,
-      "end": 41.0,
+      "start": 24,
+      "end": 41,
       "speaker": "B",
       "chapter": 0,
       "en": "Okay. Do you believe that your company produces one of the most powerful and transformational products that there is?",
@@ -341,8 +341,8 @@
     },
     {
       "id": 5,
-      "start": 41.0,
-      "end": 48.0,
+      "start": 41,
+      "end": 48,
       "speaker": "H",
       "chapter": 0,
       "en": "I appreciate you characterizing it that way and I I believe I believe Nvidia builds the world's most advanced computing technologies.",
@@ -398,7 +398,7 @@
     },
     {
       "id": 6,
-      "start": 48.0,
+      "start": 48,
       "end": 61.65,
       "speaker": "B",
       "chapter": 0,
@@ -486,7 +486,7 @@
     {
       "id": 7,
       "start": 61.65,
-      "end": 72.0,
+      "end": 72,
       "speaker": "B",
       "chapter": 0,
       "en": "So both prosperity for a nation and national security um the product that you make is instrumental in that. Is that correct?",
@@ -556,7 +556,7 @@
     },
     {
       "id": 8,
-      "start": 72.0,
+      "start": 72,
       "end": 76.48,
       "speaker": "H",
       "chapter": 0,
@@ -627,7 +627,7 @@
     {
       "id": 9,
       "start": 76.48,
-      "end": 86.0,
+      "end": 86,
       "speaker": "B",
       "chapter": 0,
       "en": "So do do you believe that your company should be permitted to sell your product to China?",
@@ -675,7 +675,7 @@
     },
     {
       "id": 10,
-      "start": 86.0,
+      "start": 86,
       "end": 89.52,
       "speaker": "H",
       "chapter": 0,
@@ -733,7 +733,7 @@
     {
       "id": 11,
       "start": 89.52,
-      "end": 96.0,
+      "end": 96,
       "speaker": "B",
       "chapter": 0,
       "en": "what my question is what what do you believe though? Have you been advocating that you be able to sell your product to China?",
@@ -803,7 +803,7 @@
     },
     {
       "id": 12,
-      "start": 96.0,
+      "start": 96,
       "end": 102.75,
       "speaker": "H",
       "chapter": 0,
@@ -861,7 +861,7 @@
     {
       "id": 13,
       "start": 102.75,
-      "end": 105.0,
+      "end": 105,
       "speaker": "B",
       "chapter": 0,
       "en": "Yeah. Just just real quick, I only have",
@@ -909,7 +909,7 @@
     },
     {
       "id": 14,
-      "start": 105.0,
+      "start": 105,
       "end": 107.33,
       "speaker": "?",
       "chapter": 0,
@@ -1108,7 +1108,7 @@
     {
       "id": 18,
       "start": 123.82,
-      "end": 126.0,
+      "end": 126,
       "speaker": "B",
       "chapter": 0,
       "en": "So that's a yes.",
@@ -1148,8 +1148,8 @@
     },
     {
       "id": 19,
-      "start": 126.0,
-      "end": 131.0,
+      "start": 126,
+      "end": 131,
       "speaker": "H",
       "chapter": 0,
       "en": "Only if the United States government determines to be policy.",
@@ -1197,8 +1197,8 @@
     },
     {
       "id": 20,
-      "start": 131.0,
-      "end": 143.0,
+      "start": 131,
+      "end": 143,
       "speaker": "B",
       "chapter": 1,
       "en": "Yeah. But but when you speak with the leaders of this nation and in the administration, do you advocate for us being able to do what I to selling it to China or a Chinese affiliated company?",
@@ -1255,7 +1255,7 @@
     },
     {
       "id": 21,
-      "start": 143.0,
+      "start": 143,
       "end": 151.64,
       "speaker": "H",
       "chapter": 1,
@@ -1594,7 +1594,7 @@
     {
       "id": 26,
       "start": 197.91,
-      "end": 205.0,
+      "end": 205,
       "speaker": "B",
       "chapter": 2,
       "en": "Let's talk about affiliates. We know one way we have intermediaries, one we have remote access. Let's quickly go down one path.",
@@ -1693,8 +1693,8 @@
     },
     {
       "id": 27,
-      "start": 205.0,
-      "end": 217.0,
+      "start": 205,
+      "end": 217,
       "speaker": "B",
       "chapter": 2,
       "en": "So you stop selling to mega speed. Tell me what steps did Nvidia take a in order to ensure that nothing no company affiliated with Megape would get those either?",
@@ -1772,7 +1772,7 @@
     },
     {
       "id": 28,
-      "start": 217.0,
+      "start": 217,
       "end": 232.51,
       "speaker": "H",
       "chapter": 2,
@@ -1861,7 +1861,7 @@
     {
       "id": 29,
       "start": 232.51,
-      "end": 247.0,
+      "end": 247,
       "speaker": "B",
       "chapter": 2,
       "en": "So, you're saying there's no m let's just let's just then let's just say if there is a company that's on the no sale list, let's just do that then. What steps do you take to ensure that any company affiliated with the company on no sale list doesn't get these chips?",
@@ -1947,7 +1947,7 @@
     },
     {
       "id": 30,
-      "start": 247.0,
+      "start": 247,
       "end": 250.33,
       "speaker": "H",
       "chapter": 2,
@@ -2018,7 +2018,7 @@
     {
       "id": 31,
       "start": 250.33,
-      "end": 253.0,
+      "end": 253,
       "speaker": "B",
       "chapter": 2,
       "en": "So right now you don't have a you don't have a process.",
@@ -2066,8 +2066,8 @@
     },
     {
       "id": 32,
-      "start": 253.0,
-      "end": 258.0,
+      "start": 253,
+      "end": 258,
       "speaker": "H",
       "chapter": 2,
       "en": "No, we do have a process. We have a large team of people chasing this to the ground as soon as we chase it to ground.",
@@ -2144,8 +2144,8 @@
     },
     {
       "id": 33,
-      "start": 258.0,
-      "end": 260.0,
+      "start": 258,
+      "end": 260,
       "speaker": "H",
       "chapter": 2,
       "en": "We'll get all the information. We'll bring it back to you.",
@@ -2214,7 +2214,7 @@
     },
     {
       "id": 34,
-      "start": 260.0,
+      "start": 260,
       "end": 263.1,
       "speaker": "B",
       "chapter": 2,
@@ -2305,7 +2305,7 @@
     {
       "id": 36,
       "start": 265.9,
-      "end": 283.0,
+      "end": 283,
       "speaker": "B",
       "chapter": 3,
       "en": "So let's talk about the remote access. Um, if a Chinese company can remotely access advanced NVIDIA chips located in, you know, Singapore, is there something is there a meaningful difference in AI capabilities that can develop compared to physically possessing those chips?",
@@ -2371,8 +2371,8 @@
     },
     {
       "id": 37,
-      "start": 283.0,
-      "end": 291.0,
+      "start": 283,
+      "end": 291,
       "speaker": "B",
       "chapter": 3,
       "en": "So, the remote access versus if they actually get them in their hand, what what is the difference that that would mean for an end user?",
@@ -2428,8 +2428,8 @@
     },
     {
       "id": 38,
-      "start": 291.0,
-      "end": 299.0,
+      "start": 291,
+      "end": 299,
       "speaker": "H",
       "chapter": 3,
       "en": "There's largely no no difference. Remote access is not a loophole of the last policy. is a feature of the last policy.",
@@ -2535,8 +2535,8 @@
     },
     {
       "id": 39,
-      "start": 299.0,
-      "end": 309.0,
+      "start": 299,
+      "end": 309,
       "speaker": "H",
       "chapter": 3,
       "en": "The last policy is simply different than the current one. But the last policy had wisdom in it. And so that's simply the last policy and we complied with it fully.",
@@ -2635,8 +2635,8 @@
     },
     {
       "id": 40,
-      "start": 309.0,
-      "end": 314.0,
+      "start": 309,
+      "end": 314,
       "speaker": "B",
       "chapter": 4,
       "en": "If the policy were to change the United States government do you think that it should change?",
@@ -2684,8 +2684,8 @@
     },
     {
       "id": 41,
-      "start": 314.0,
-      "end": 318.0,
+      "start": 314,
+      "end": 318,
       "speaker": "H",
       "chapter": 4,
       "en": "Changing that policy will have some benefits and some disbenefits.",
@@ -2733,8 +2733,8 @@
     },
     {
       "id": 42,
-      "start": 318.0,
-      "end": 325.0,
+      "start": 318,
+      "end": 325,
       "speaker": "B",
       "chapter": 4,
       "en": "Okay. Can you very quickly tell me what what the benefit and disbenefit would be in in a very tight 20 second timeline?",
@@ -2790,8 +2790,8 @@
     },
     {
       "id": 43,
-      "start": 325.0,
-      "end": 334.0,
+      "start": 325,
+      "end": 334,
       "speaker": "H",
       "chapter": 4,
       "en": "It is beneficial to the United States for the American technology stack to be the foundation by which the world builds its industry upon wherever it is.",
@@ -2855,8 +2855,8 @@
     },
     {
       "id": 44,
-      "start": 334.0,
-      "end": 354.0,
+      "start": 334,
+      "end": 354,
       "speaker": "H",
       "chapter": 4,
       "en": "And and then the the opposite of that would be the opposite of that would be decoupling. When you decouple against something a comp a country like China, we we immediately conceded 40 50 60% of the world to China. conceding six half of the world to China will never allow you to win it back.",
@@ -2972,7 +2972,7 @@
     },
     {
       "id": 45,
-      "start": 354.0,
+      "start": 354,
       "end": 361.59,
       "speaker": "B",
       "chapter": 5,
@@ -3072,7 +3072,7 @@
     {
       "id": 46,
       "start": 361.59,
-      "end": 376.0,
+      "end": 376,
       "speaker": "B",
       "chapter": 5,
       "en": "You would not have had the success or been able to build what you had without being so today. There has been an element of you um saying that the mistakes that led you here were that of you being naive. It seems that they were really that of of arrogance.",
@@ -3188,8 +3188,8 @@
     },
     {
       "id": 47,
-      "start": 376.0,
-      "end": 391.0,
+      "start": 376,
+      "end": 391,
       "speaker": "B",
       "chapter": 5,
       "en": "And I hope that you or whoever comes after you understands the role that you play. The role you play not only for our national security and our potential for prosperity, but how many Americans who will never have the opportunity to meet or speak to you, who are depending on you.",
@@ -3283,7 +3283,7 @@
     },
     {
       "id": 48,
-      "start": 391.0,
+      "start": 391,
       "end": 395.57,
       "speaker": "H",
       "chapter": 5,
