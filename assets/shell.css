@@ -117,19 +117,22 @@ html:has(.omm-shell)::-webkit-scrollbar, body:has(.omm-shell)::-webkit-scrollbar
   }
 }
 
-/* V1.6.3 — current dialogue: distinguish the complete active row. */
-.omm-shell.omm-player .transcript-card .list button.line {
-  background: #192536; border-color: transparent; border-bottom-color: #30425d;
-  border-left: 3px solid transparent; color: #e5edf7;
+/* V1.6.4 — high contrast active dialogue, scoped to transcript rows. */
+.omm-shell.omm-player .transcript-card #list button.line {
+  background: #192536; border-color: #30425d;
+  border-left: 4px solid transparent; color: #e5edf7;
 }
-.omm-shell.omm-player .transcript-card .list button.line[aria-current="false"]:hover {
+.omm-shell.omm-player .transcript-card #list button.line[aria-current="false"]:hover {
   background: #22334a; border-color: #415774;
 }
-.omm-shell.omm-player .transcript-card .list button.line[aria-current="true"] {
-  background: #284e76; border-color: #6b9ac5; border-left-color: #ffd451;
-  color: #ffffff; box-shadow: inset 0 0 0 1px #ffffff0a;
+.omm-shell.omm-player .transcript-card #list button.line[aria-current="true"] {
+  background: #ffd451 !important;
+  border-color: #ffe99a !important;
+  border-left-color: #ffffff !important;
+  color: #172033 !important;
+  box-shadow: none;
 }
-.omm-shell.omm-player .transcript-card .list button.line[aria-current="true"] :is(.num,small) {
-  color: #e5f1ff;
+.omm-shell.omm-player .transcript-card #list button.line[aria-current="true"] :is(.num,small) {
+  color: #303c50 !important;
+  font-weight: 650;
 }
-.omm-shell.omm-player .transcript-card .list button.line[aria-current="true"] .num { color: #ffd451; }
