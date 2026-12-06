@@ -23,8 +23,8 @@ for row in cat['courses']:
     assert re.fullmatch(r'[a-z0-9][a-z0-9-]{0,63}',row['id']) and row['id'] not in ids
     ids.add(row['id']); c=json.loads((root/'english/courses'/ (row['id']+'.json')).read_text(encoding='utf-8'))
     assert all(c[k]==row[k] for k in ('id','title','subtitle','category','videoId'))
-legacy=(root/'english/legacy.html').read_text(encoding='utf-8'); c=json.loads((root/'english/courses/jensen-huang.json').read_text(encoding='utf-8'))
-for html_id,key in [('lesson-data','lesson'),('raw-data','raw')]:
-    data=re.search(r'<script[^>]*id="'+html_id+r'"[^>]*>(.*?)</script>',legacy,re.S).group(1)
-    assert json.loads(data)==c[key]
-print('PASS: internal HTML links, catalog consistency, original EP03 lesson/raw equality')
+assert not (root/'english/legacy.html').exists()
+assert not (root/'english/generator.html').exists()
+for f in ['index.html','english/index.html','assets/home.js']:
+    assert 'legacy.html' not in (root/f).read_text(encoding='utf-8'),f
+print('PASS: internal HTML links, catalog consistency, retired public routes')

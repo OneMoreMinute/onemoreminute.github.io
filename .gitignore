@@ -6,3 +6,5 @@ __pycache__/
 .env.*
 !.env.example
 .vscode/
+/local-studio/
+/english/courses/.ult-recovery.json
