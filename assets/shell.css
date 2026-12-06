@@ -136,3 +136,18 @@ html:has(.omm-shell)::-webkit-scrollbar, body:has(.omm-shell)::-webkit-scrollbar
   color: #303c50 !important;
   font-weight: 650;
 }
+
+/* V1.6.5 — cell page title shares the English catalogue's title metrics
+   and centered 1180px alignment; the model workspace remains wider. */
+.omm-shell.omm-cell .omm-content > .omm-inner { padding-top: 12px; }
+.omm-shell.omm-cell .omm-controls .header {
+  padding-inline-start: max(0px, calc((min(100vw, var(--omm-width)) - min(100vw, 1180px)) / 2 + clamp(16px, 4vw, 48px) - clamp(14px, 3vw, 36px)));
+  align-items: flex-end;
+}
+.omm-shell.omm-cell .omm-controls .omm-page-title h1 {
+  font: 700 clamp(24px, 3vw, 34px)/1.25 system-ui, "Microsoft JhengHei", sans-serif;
+  letter-spacing: normal; margin: 0;
+}
+@media(max-width:650px),(max-height:500px) {
+  .omm-shell.omm-cell .omm-controls .header { padding-inline-start: 0; }
+}
