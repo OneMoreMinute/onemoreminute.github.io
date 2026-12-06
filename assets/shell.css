@@ -76,3 +76,43 @@ body:has(.omm-shell){margin:0;min-height:100vh;background:transparent;color:#f4f
 .omm-shell.omm-catalog .omm-controls .sectionhead{margin-bottom:0}
 .omm-shell.omm-player .omm-content>.omm-inner{padding-top:10px}
 @media(max-width:650px),(max-height:500px){.omm-shell .omm-nav,.omm-shell.omm-player .omm-nav{min-height:0;padding:12px 14px;gap:10px}.omm-shell .omm-nav .omm-links a,.omm-shell .omm-nav .omm-links a[aria-current=page]{font-size:12px}.omm-shell.omm-home .omm-content>.omm-inner,.omm-shell.omm-catalog .omm-content>.omm-inner{padding-inline:14px}.omm-shell.omm-home .omm-home-title{margin-bottom:22px}}
+
+/* V1.6.1 — hide only the outer page scrollbar; keep scrolling enabled.
+   Desktop: scrollable content frame. Mobile: document scrolling.
+   Inner lesson panels retain their existing scrollbar behavior. */
+.omm-shell .omm-content { scrollbar-width: none; scrollbar-gutter: auto; -ms-overflow-style: none; }
+.omm-shell .omm-content::-webkit-scrollbar { display: none; }
+html:has(.omm-shell), body:has(.omm-shell) { scrollbar-width: none; -ms-overflow-style: none; }
+html:has(.omm-shell)::-webkit-scrollbar, body:has(.omm-shell)::-webkit-scrollbar { display: none; }
+
+/* V1.6.2 — cell workspace: fit both model rows to the available viewport.
+   Width stays bounded; very small screens retain natural scrolling. */
+@media (min-width: 900px) and (min-height: 700px) {
+  .omm-shell.omm-cell { --omm-width: 1360px; }
+  .omm-shell.omm-cell .omm-content > .omm-inner {
+    height: 100%; min-height: 0; display: grid;
+    grid-template-rows: auto minmax(130px, 1fr) auto minmax(170px, 1.15fr);
+    gap: 8px; padding-top: 6px; padding-bottom: 12px;
+  }
+  .omm-shell.omm-cell .omm-content .omm-controls { padding: 0; }
+  .omm-shell.omm-cell .omm-controls .header { margin-bottom: 7px; }
+  .omm-shell.omm-cell .keys { margin-bottom: 5px; }
+  .omm-shell.omm-cell .stage, .omm-shell.omm-cell .detail-grid { min-height: 0; }
+  .omm-shell.omm-cell :is(.stage > .panel, .detail-card) {
+    display: flex; flex-direction: column; min-height: 0;
+  }
+  .omm-shell.omm-cell :is(.panel h2, .detail-top) { flex: 0 0 auto; padding-block: 5px; }
+  .omm-shell.omm-cell .stage .panel canvas { flex: 1 1 0; height: 0; min-height: 0; }
+  .omm-shell.omm-cell .info { margin: 0; padding: 7px 12px; }
+  .omm-shell.omm-cell .info p { margin: 2px 0; }
+  .omm-shell.omm-cell .info .comparison { margin-top: 3px; }
+  .omm-shell.omm-cell .detail { display: flex; flex-direction: column; min-height: 0; gap: 5px; }
+  .omm-shell.omm-cell .detail-head { flex: 0 0 auto; margin: 0; }
+  .omm-shell.omm-cell .detail-grid { flex: 1 1 0; }
+  .omm-shell.omm-cell .media { flex: 1 1 0; min-height: 0; aspect-ratio: auto; }
+  .omm-shell.omm-cell .media img { object-fit: contain; }
+  .omm-shell.omm-cell .detail-foot { flex: 0 0 auto; margin: 0; font-size: 11px; }
+  .omm-shell.omm-cell .omm-inner:has(#detail-grid[hidden]) {
+    grid-template-rows: auto minmax(130px, 1fr) auto auto;
+  }
+}
