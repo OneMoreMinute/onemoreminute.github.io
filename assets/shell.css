@@ -151,3 +151,15 @@ html:has(.omm-shell)::-webkit-scrollbar, body:has(.omm-shell)::-webkit-scrollbar
 @media(max-width:650px),(max-height:500px) {
   .omm-shell.omm-cell .omm-controls .header { padding-inline-start: 0; }
 }
+
+/* V1.7 — brand slogan and contact page. No lesson behavior changes. */
+.omm-shell.omm-home .omm-home-title h1{font-size:clamp(26px,3.2vw,44px);line-height:1.22;letter-spacing:-.035em;overflow-wrap:break-word}
+.omm-shell .omm-slogan-accent{color:var(--omm-gold)}
+.omm-shell.omm-contact .omm-contact-panel{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px;padding:clamp(20px,3vw,36px);border:1px solid var(--omm-edge);border-radius:16px;background:linear-gradient(140deg,#18283d,#131e30)}
+.omm-shell.omm-contact .omm-contact-copy{flex:1 1 260px;min-width:0}
+.omm-shell.omm-contact .omm-contact-copy h2{color:var(--omm-text);font-size:22px;margin:0 0 8px}
+.omm-shell.omm-contact .omm-contact-copy p{color:var(--omm-muted)}
+.omm-shell.omm-contact .omm-contact-link{display:inline-flex;margin-top:12px;color:var(--omm-gold);text-decoration:underline;text-underline-offset:4px}
+.omm-shell.omm-contact .omm-contact-qr{width:min(100%,200px);aspect-ratio:1;display:grid;place-items:center;text-align:center;border:1px dashed var(--omm-edge);border-radius:12px;color:var(--omm-muted);background:#101a2a}
+.omm-shell.omm-contact .omm-contact-qr img{width:100%;height:auto;display:block;border-radius:8px}
+@media(max-width:650px){.omm-shell.omm-contact .omm-contact-panel{gap:18px}.omm-shell.omm-contact .omm-contact-qr{width:min(100%,160px)}}
