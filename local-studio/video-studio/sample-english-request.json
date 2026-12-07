@@ -1,0 +1,12 @@
+{
+  "schema": "uvt-request-v1",
+  "requestId": "real-english-ep001",
+  "templateId": "omm-knowledge-v1",
+  "series": "english",
+  "durationFrames": 1470,
+  "topic": "Look on the bright side.（往好處想）",
+  "episode": "EP001",
+  "sourceText": "I still think there's risk associated with AI and robots. It's not zero. Um, I' I guess I've come to my my sort of philosophical conclusion is to look on the bright side.\n我仍然認為 AI 和機器人伴隨著風險，並不是零。嗯，我想我得到的某種哲學結論，就是要往好的方面看。\n片語：look on the bright side = 往好處想。原片未核音，不使用原始影音。",
+  "sourceReference": "course:elon-musk-ai-human-control / lesson:10 / https://www.youtube.com/watch?v=1X-rr1DKSbY",
+  "assets": []
+}

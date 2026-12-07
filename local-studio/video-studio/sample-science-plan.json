@@ -1,0 +1,81 @@
+{
+  "schema": "uvt-plan-v1",
+  "requestId": "science-demo-001",
+  "templateId": "omm-knowledge-v1",
+  "series": "science",
+  "durationFrames": 900,
+  "episode": "DEMO001",
+  "title": "冰塊為什麼浮在水面？｜科學小知識 #Shorts",
+  "description": "自撰科學示例。",
+  "rights": "素材與引用之公開利用權待人工確認；旁白與畫面尚待驗收",
+  "scenes": [
+    {
+      "id": 1,
+      "startFrame": 0,
+      "endFrame": 150,
+      "kind": "hook",
+      "heading": "觀察一下",
+      "lines": [
+        {
+          "text": "冰為什麼浮在水上？",
+          "role": "primary"
+        }
+      ],
+      "narration": "你有沒有注意過，冰塊總是浮在水面？",
+      "visualAssetId": null
+    },
+    {
+      "id": 2,
+      "startFrame": 150,
+      "endFrame": 450,
+      "kind": "explain",
+      "heading": "密度是關鍵",
+      "lines": [
+        {
+          "text": "冰的密度比液態水小",
+          "role": "highlight"
+        },
+        {
+          "text": "結冰時，水分子形成較疏鬆的晶體結構。",
+          "role": "secondary"
+        }
+      ],
+      "narration": "水結冰時，分子形成比較疏鬆的結構，所以同樣質量的冰，體積比水大，密度比較小。",
+      "visualAssetId": null
+    },
+    {
+      "id": 3,
+      "startFrame": 450,
+      "endFrame": 750,
+      "kind": "demonstrate",
+      "heading": "自己試試",
+      "lines": [
+        {
+          "text": "把冰塊放進水杯",
+          "role": "primary"
+        },
+        {
+          "text": "觀察冰塊浮在水面",
+          "role": "secondary"
+        }
+      ],
+      "narration": "把一塊冰放入水杯，觀察它是不是浮在水面。",
+      "visualAssetId": "ice-photo"
+    },
+    {
+      "id": 4,
+      "startFrame": 750,
+      "endFrame": 900,
+      "kind": "outro",
+      "heading": "再學一分鐘",
+      "lines": [
+        {
+          "text": "今天學會：密度與浮沉",
+          "role": "highlight"
+        }
+      ],
+      "narration": "每天多學一點，讓未來多一種可能。",
+      "visualAssetId": null
+    }
+  ]
+}

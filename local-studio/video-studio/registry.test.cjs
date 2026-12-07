@@ -1,0 +1,14 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),R=require('./engine/registry.js'),D=require('./contract-data.js'),V=require('./templates/daily-english/adapter.js');const reg=require('./templates/registry.json'),cfg=require('./templates/daily-english/template.json'),C=structuredClone;
+const entry=reg.templates[0],valid=x=>R.manifest(x,entry,D.template);
+test('registry loads daily as default',()=>a.equal(R.select(R.registry(reg)).id,'daily-english'));
+test('disabled templates excluded; unknown explicit ID fails',()=>{const r=C(reg);r.templates.push({id:'science',label:'科學',enabled:false});const x=R.registry(r);a.equal(x.templates.length,1);a.throws(()=>R.select(x,'science'));});
+test('new enabled template can be selected without registry code change',()=>{const r=C(reg);r.templates.push({id:'science',label:'科學',enabled:true});a.equal(R.select(R.registry(r),'science').id,'science');});
+test('duplicate registry blocked',()=>{const r=C(reg);r.templates.push(entry);a.throws(()=>R.registry(r));});
+test('unsafe registry id blocked',()=>{const r=C(reg);r.templates[0].id='../daily';a.throws(()=>R.registry(r));});
+test('disabled default blocked',()=>{const r=C(reg);r.templates[0].enabled=false;a.throws(()=>R.registry(r));});
+test('actual manifest valid',()=>a.equal(valid(cfg),cfg));
+test('manifest id mismatch blocked',()=>a.throws(()=>valid({...cfg,id:'science'})));
+test('unsafe module path blocked',()=>a.throws(()=>valid({...cfg,scripts:['../other.js']})));
+test('unsafe stylesheet path blocked',()=>a.throws(()=>valid({...cfg,layout:'https://bad.invalid/x.css'})));
+test('frame bounds mismatch blocked',()=>a.throws(()=>valid({...cfg,frameBounds:[0,150,360,660,930,1230,1469]})));
+test('contract remains v1 compatible and selected policy is exported',()=>{const r=V.makeRequest({topic:'test',episode:'EP1',requestId:'daily-test'});a.equal(r.templateId,'omm-knowledge-v1');const t=V.makeTask(r);a.equal(t.productionTemplate.id,cfg.id);a.deepEqual(t.productionTemplate.frameBounds,cfg.frameBounds);a.match(t.instruction,/0,150,360,660,930,1230,1470/);});

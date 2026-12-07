@@ -1,0 +1,183 @@
+{
+  "schema": "uvt-plan-v1",
+  "requestId": "real-english-ep001",
+  "templateId": "omm-knowledge-v1",
+  "series": "english",
+  "durationFrames": 1470,
+  "episode": "EP001",
+  "title": "「往好處想」英文怎麼說？｜REAL ENGLISH EP001 #Shorts",
+  "description": "今日片語：Look on the bright side. 往好處想。透過頻道首頁進入再學一分鐘互動學習網站。來源：The Economist 訪談教材第10段；未使用原片影音。",
+  "rights": "素材與引用之公開利用權待人工確認；旁白與畫面尚待驗收",
+  "scenes": [
+    {
+      "id": 1,
+      "startFrame": 0,
+      "endFrame": 150,
+      "kind": "hook",
+      "heading": "今日片語",
+      "lines": [
+        {
+          "text": "往好處想",
+          "role": "primary"
+        },
+        {
+          "text": "英文怎麼說？",
+          "role": "highlight"
+        },
+        {
+          "text": "一分鐘，學會日常實用片語。",
+          "role": "secondary"
+        },
+        {
+          "text": "馬斯克談 AI · The Economist 訪談素材",
+          "role": "secondary"
+        }
+      ],
+      "narration": "往好處想，英文怎麼說？馬斯克談 AI 時用過這個片語。",
+      "visualAssetId": null
+    },
+    {
+      "id": 2,
+      "startFrame": 150,
+      "endFrame": 360,
+      "kind": "demonstrate",
+      "heading": "01 / 英文朗讀",
+      "lines": [
+        {
+          "text": "Look on the",
+          "role": "primary"
+        },
+        {
+          "text": "bright side.",
+          "role": "highlight"
+        },
+        {
+          "text": "/lʊk ɑn ðə braɪt saɪd/",
+          "role": "secondary"
+        },
+        {
+          "text": "跟著念兩次",
+          "role": "secondary"
+        }
+      ],
+      "narration": "Look on the bright side. Look on the bright side.",
+      "visualAssetId": null
+    },
+    {
+      "id": 3,
+      "startFrame": 360,
+      "endFrame": 660,
+      "kind": "explain",
+      "heading": "02 / 片語解析",
+      "lines": [
+        {
+          "text": "bright side",
+          "role": "highlight"
+        },
+        {
+          "text": "事情好的一面",
+          "role": "secondary"
+        },
+        {
+          "text": "look on the bright side",
+          "role": "highlight"
+        },
+        {
+          "text": "往好處想",
+          "role": "primary"
+        },
+        {
+          "text": "即使遇到不順利的事，仍試著看見正面的一面。",
+          "role": "secondary"
+        }
+      ],
+      "narration": "Bright side 是事情好的一面。Look on the bright side，就是往好處想，不是叫你看著亮的地方。",
+      "visualAssetId": null
+    },
+    {
+      "id": 4,
+      "startFrame": 660,
+      "endFrame": 930,
+      "kind": "apply",
+      "heading": "03 / 生活應用",
+      "lines": [
+        {
+          "text": "事情不如預期時…",
+          "role": "secondary"
+        },
+        {
+          "text": "Things didn't go as planned, but",
+          "role": "primary"
+        },
+        {
+          "text": "look on the bright side.",
+          "role": "highlight"
+        },
+        {
+          "text": "事情沒有照計畫進行，但往好處想吧。",
+          "role": "secondary"
+        }
+      ],
+      "narration": "例如，事情不如預期時，你可以說：Things didn’t go as planned, but look on the bright side.",
+      "visualAssetId": null
+    },
+    {
+      "id": 5,
+      "startFrame": 930,
+      "endFrame": 1230,
+      "kind": "quiz",
+      "heading": "04 / 今日測驗",
+      "lines": [
+        {
+          "text": "往好處想，哪一句才對？",
+          "role": "primary"
+        },
+        {
+          "text": "A. Look in the bright side.",
+          "role": "option"
+        },
+        {
+          "text": "B. Look on the bright side.",
+          "role": "option"
+        },
+        {
+          "text": "先想一下，再看答案。",
+          "role": "secondary"
+        }
+      ],
+      "narration": "考考你，往好處想，是 A，還是 B？",
+      "visualAssetId": null
+    },
+    {
+      "id": 6,
+      "startFrame": 1230,
+      "endFrame": 1470,
+      "kind": "answer",
+      "heading": "05 / 今日答案",
+      "lines": [
+        {
+          "text": "往好處想，哪一句才對？",
+          "role": "primary"
+        },
+        {
+          "text": "A. Look in the bright side.",
+          "role": "option"
+        },
+        {
+          "text": "B. Look on the bright side.",
+          "role": "answer"
+        },
+        {
+          "text": "答案 B",
+          "role": "answer"
+        },
+        {
+          "text": "完整訪談・互動英文教材",
+          "role": "secondary"
+        }
+      ],
+      "narration": "答案是 B，Look on the bright side。到再學一分鐘網站，練習完整訪談。",
+      "visualAssetId": null
+    }
+  ]
+}

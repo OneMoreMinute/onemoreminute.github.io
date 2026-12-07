@@ -1,0 +1,35 @@
+{
+  "id": "daily-english",
+  "label": "每日英文",
+  "version": "1.0.0",
+  "series": "english",
+  "contractTemplateId": "omm-knowledge-v1",
+  "durationFrames": 1470,
+  "sceneKinds": [
+    "hook",
+    "demonstrate",
+    "explain",
+    "apply",
+    "quiz",
+    "answer"
+  ],
+  "frameBounds": [
+    0,
+    150,
+    360,
+    660,
+    930,
+    1230,
+    1470
+  ],
+  "previewBrand": "再學一分鐘 · REAL ENGLISH",
+  "filePrefix": "Daily_English",
+  "layout": "layout.css",
+  "view": "view.html",
+  "prompt": "prompt.txt",
+  "scripts": [
+    "course-source.js",
+    "adapter.js",
+    "ui.js"
+  ]
+}

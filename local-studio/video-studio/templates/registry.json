@@ -1,0 +1,11 @@
+{
+  "schema": "uvt-template-registry-v1",
+  "default": "daily-english",
+  "templates": [
+    {
+      "id": "daily-english",
+      "label": "每日英文",
+      "enabled": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+const {test}=require('node:test'),a=require('node:assert/strict'),D=require('./contract-data.js'),V=require('./templates/daily-english/adapter.js');
+const r=D.english.request,p=structuredClone(D.english.plan);p.scenes.at(-1).lines.forEach(l=>{if(l.role==='answer'&&!p.scenes.at(-2).lines.some(x=>x.role==='option'&&x.text===l.text))l.role='secondary';});
+test('only topic required',()=>{const x=V.makeRequest({topic:'exceed',episode:'EP-20261207',requestId:'daily-test'});a.equal(x.durationFrames,1470);a.equal(x.series,'english');a.match(x.sourceText,/exceed/);a.deepEqual(x.assets,[]);});
+test('blank topic blocked',()=>a.throws(()=>V.makeRequest({topic:' ',episode:'EP1',requestId:'daily-test'})));
+test('sample valid',()=>a.deepEqual(V.validateDaily(r,p),[]));
+test('wrong request blocked',()=>a.ok(V.validateDaily(r,{...p,requestId:'different'}).length));
+test('changed but continuous timeline blocked',()=>{const x=structuredClone(p);x.scenes[0].endFrame++;x.scenes[1].startFrame++;a.ok(V.validateDaily(r,x).length);});
+test('duplicate options blocked',()=>{const x=structuredClone(p);const opts=x.scenes[4].lines.filter(l=>l.role==='option');opts[0].text=opts[1].text;a.ok(V.validateDaily(r,x).length);});
+test('premature answer blocked',()=>{const x=structuredClone(p);x.scenes[4].lines.push({role:'answer',text:'B. Look on the bright side.'});a.ok(V.validateDaily(r,x).length);});
+test('task contains six stage prompt and schema',()=>{const t=V.makeTask(r);a.match(t.instruction,/0,150,360,660,930,1230,1470/);a.deepEqual(t.outputSchema,D.planSchema);});
+test('media names checked',()=>{const x={...r,assets:[{id:'asset-1',kind:'image',filename:'a.png',rights:'待確認'}]};a.throws(()=>V.requestEntries(x,[]));a.throws(()=>V.requestEntries(x,[{name:'b.png'}]));});
+test('unsafe zip path blocked',async()=>{await a.rejects(V.zip([{name:'../evil.txt',data:'x'}]));});
+test('duplicate zip path blocked',async()=>{await a.rejects(V.zip([{name:'x',data:'1'},{name:'x',data:'2'}]));});
+test('CRC32 known vector',()=>a.equal(V.crc32(new TextEncoder().encode('123456789')),0xcbf43926));
+test('editing bundle contains plan, subtitles, narration and publishing copy',()=>{const x=V.resultEntries(r,p,[],null);a.deepEqual(x.map(y=>y.name),['video_plan.json','narration.txt','subtitles.srt','youtube.txt','README.txt']);});

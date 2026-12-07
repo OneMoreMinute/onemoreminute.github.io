@@ -1,0 +1,19 @@
+{
+  "schema": "uvt-request-v1",
+  "requestId": "science-demo-001",
+  "templateId": "omm-knowledge-v1",
+  "series": "science",
+  "durationFrames": 900,
+  "topic": "為什麼冰會浮在水面？",
+  "episode": "DEMO001",
+  "sourceText": "一般壓力下，水結冰形成較疏鬆的晶體結構；冰的密度低於液態水，因此浮起來。示範使用一杯水與冰塊。",
+  "sourceReference": "自撰科學示例，非既有網站教材",
+  "assets": [
+    {
+      "id": "ice-photo",
+      "kind": "image",
+      "filename": "ice.jpg",
+      "rights": "示意檔名；未提供實際圖片，需自行拍攝或確認權利"
+    }
+  ]
+}
