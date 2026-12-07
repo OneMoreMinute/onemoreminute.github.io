@@ -3,6 +3,7 @@ Never edits the source package, installed projects, or CapCut registry.
 """
 import argparse, array, copy, json, math, os, re, shutil, subprocess, sys, tempfile, time, uuid, wave
 from pathlib import Path
+from runtime_env import resolve_tool
 from install import BASE, verify, read, put, digest
 RATE=48000; FPS=30; SPF=RATE//FPS; HOP=480
 
@@ -92,7 +93,7 @@ def main():
   if not a.media:
    raw=input('Voice-only CapCut export MP4/WAV (drag file here): ').strip().strip('"');a.media=Path(raw)
   if not a.media.is_file():raise ValueError('Input media not found')
-  ff=shutil.which(a.ffmpeg)
+  ff=resolve_tool('ffmpeg',a.ffmpeg)
   if not ff:raise ValueError('ffmpeg not found. Install separately or specify --ffmpeg path.')
   verify(BASE);plan=read(BASE/('timeline_plan.json' if (BASE/'timeline_plan.json').is_file() else 'video_plan.json'));samples=decode(a.media,ff,plan['durationFrames']/FPS);rows=retime(samples,plan['scenes'],a.threshold)
   out=a.out or BASE.with_name(BASE.name+'-synced-'+uuid.uuid4().hex[:8]);r=build(BASE,out,rows,a.media.name,a.threshold,digest(a.media));print(json.dumps(r,ensure_ascii=False,indent=2));print('SYNC_PACKAGE_CREATED:',out);return 0

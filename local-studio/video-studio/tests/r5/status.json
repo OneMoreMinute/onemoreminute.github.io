@@ -1,0 +1,278 @@
+{
+  "version": "UVT V1.6 R4.1",
+  "mode": "status",
+  "packageRoot": "C:\\UVT_TEST\\EP4",
+  "createdAt": "2026-12-07T13:38:27.599422+00:00",
+  "items": [
+    {
+      "requestId": "daily-83701fea-0ece-4978-9423-fd28b3eddf00",
+      "status": "TECHNICAL_PASS",
+      "originalPackages": [
+        "C:\\UVT_TEST\\EP4\\apart from\\Daily_English_apart_from_daily-83701fea-0ece-4978-9423-fd28b3eddf00_CapCut"
+      ],
+      "syncedPackages": [
+        "C:\\UVT_TEST\\EP4\\apart from\\UVT_SYNCED\\daily-83701fea-0ece-4978-9423-fd28b3eddf00-r3-c5123825"
+      ],
+      "installed": {
+        "original": false,
+        "synced": true
+      },
+      "ttsEvidence": "SYNC_PACKAGE_PRESENT",
+      "title": "OMM Daily daily-83701fea-0ece-4978-9423-fd28b3eddf00-r41-a6d18fb3",
+      "expectedSeconds": 37.2,
+      "mp4": "C:\\UVT_TEST\\EP4\\apart from\\OMM Daily daily-83701fea-0ece-4978-9423-fd28b.mp4",
+      "pairing": "UNIQUE_REQUEST_ID_PREFIX",
+      "evidence": {
+        "mp4SHA256": "25f603a5c05b09cdba0c2d042614578f0b5458f5354d52ffcfcdb941deec9e2e",
+        "manifestSHA256": "314a7e0b453c2c490cab9a1a49a1e19374bce0f855a8934a119257c62e9db304",
+        "timelineSHA256": "e4165ac4179ba587807b4940d9c712338627a99a6658e4bf714c9b5557d1a1df",
+        "draftId": "E7284EAE-F1B2-46E4-BD80-3F173C12E6D3"
+      },
+      "audit": {
+        "version": "UVT V1.6 R4.1",
+        "file": "OMM Daily daily-83701fea-0ece-4978-9423-fd28b.mp4",
+        "profile": "formal",
+        "status": "TECHNICAL_PASS",
+        "metrics": {
+          "durationSeconds": 37.220998,
+          "resolution": [
+            2160,
+            3840
+          ],
+          "fps": 60.0,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "integratedLUFS": -17.1,
+          "loudnessRangeLU": 7.0,
+          "truePeakDBTP": -4.0
+        },
+        "checks": {
+          "resolution": {
+            "status": "PASS",
+            "detail": "Formal target 2160x3840 (portrait 4K); does not prove native detail"
+          },
+          "fps": {
+            "status": "PASS",
+            "detail": "Formal target 60 fps (average); does not prove unique frames"
+          },
+          "video_codec": {
+            "status": "PASS",
+            "detail": "Formal target H.264"
+          },
+          "container": {
+            "status": "PASS",
+            "detail": "Formal target MP4"
+          },
+          "audio_present": {
+            "status": "PASS",
+            "detail": "Audio stream required"
+          },
+          "duration": {
+            "status": "PASS",
+            "detail": "Expected 37.200 s; tolerance 0.1 s"
+          },
+          "peak": {
+            "status": "PASS",
+            "detail": "Internal target <= -1 dBTP"
+          },
+          "loudness": {
+            "status": "PASS",
+            "detail": "Internal review target -20 to -12 LUFS (not platform standard)"
+          }
+        },
+        "notVerified": [
+          "TTS alignment",
+          "BGM-to-voice balance",
+          "countdown semantics",
+          "text legibility",
+          "CapCut playback"
+        ]
+      },
+      "reused": true
+    },
+    {
+      "requestId": "daily-a990b770-6450-4e9d-9aeb-6a8cf2077c1f",
+      "status": "TECHNICAL_PASS",
+      "originalPackages": [
+        "C:\\UVT_TEST\\EP4\\be headed for\\Daily_English_be_headed_for_daily-a990b770-6450-4e9d-9aeb-6a8cf2077c1f_CapCut"
+      ],
+      "syncedPackages": [
+        "C:\\UVT_TEST\\EP4\\be headed for\\UVT_SYNCED\\daily-a990b770-6450-4e9d-9aeb-6a8cf2077c1f-r3-24655a26"
+      ],
+      "installed": {
+        "original": false,
+        "synced": true
+      },
+      "ttsEvidence": "SYNC_PACKAGE_PRESENT",
+      "title": "OMM Daily daily-a990b770-6450-4e9d-9aeb-6a8cf2077c1f-r41-4e86c104",
+      "expectedSeconds": 35.2,
+      "mp4": "C:\\UVT_TEST\\EP4\\be headed for\\OMM Daily daily-a990b770-6450-4e9d-9aeb-6a8cf.mp4",
+      "pairing": "UNIQUE_REQUEST_ID_PREFIX",
+      "evidence": {
+        "mp4SHA256": "2b74fd0bda76fc61e3e6c35b5c9537ed52fef8ceee08c6fb39b99b5893380763",
+        "manifestSHA256": "b382f0919a6ac91c286449f37c3222ad51727f681c1f9a738d0f247974ac1581",
+        "timelineSHA256": "d8be840b028dd70f3fe404ead6fc5786c2a6f4e0e37b577c06b30b0a77a80809",
+        "draftId": "5FD0F881-01AF-490D-B2DE-C5D7BE505D5E"
+      },
+      "audit": {
+        "version": "UVT V1.6 R4.1",
+        "file": "OMM Daily daily-a990b770-6450-4e9d-9aeb-6a8cf.mp4",
+        "profile": "formal",
+        "status": "TECHNICAL_PASS",
+        "metrics": {
+          "durationSeconds": 35.200998,
+          "resolution": [
+            2160,
+            3840
+          ],
+          "fps": 60.0,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "integratedLUFS": -15.2,
+          "loudnessRangeLU": 8.0,
+          "truePeakDBTP": -4.1
+        },
+        "checks": {
+          "resolution": {
+            "status": "PASS",
+            "detail": "Formal target 2160x3840 (portrait 4K); does not prove native detail"
+          },
+          "fps": {
+            "status": "PASS",
+            "detail": "Formal target 60 fps (average); does not prove unique frames"
+          },
+          "video_codec": {
+            "status": "PASS",
+            "detail": "Formal target H.264"
+          },
+          "container": {
+            "status": "PASS",
+            "detail": "Formal target MP4"
+          },
+          "audio_present": {
+            "status": "PASS",
+            "detail": "Audio stream required"
+          },
+          "duration": {
+            "status": "PASS",
+            "detail": "Expected 35.200 s; tolerance 0.1 s"
+          },
+          "peak": {
+            "status": "PASS",
+            "detail": "Internal target <= -1 dBTP"
+          },
+          "loudness": {
+            "status": "PASS",
+            "detail": "Internal review target -20 to -12 LUFS (not platform standard)"
+          }
+        },
+        "notVerified": [
+          "TTS alignment",
+          "BGM-to-voice balance",
+          "countdown semantics",
+          "text legibility",
+          "CapCut playback"
+        ]
+      },
+      "reused": true
+    },
+    {
+      "requestId": "daily-c8281e48-b319-4926-9a90-a9c2ab2b5037",
+      "status": "TECHNICAL_PASS",
+      "originalPackages": [
+        "C:\\UVT_TEST\\EP4\\not a fan of\\Daily_English_not_a_fan_of_daily-c8281e48-b319-4926-9a90-a9c2ab2b5037_CapCut"
+      ],
+      "syncedPackages": [
+        "C:\\UVT_TEST\\EP4\\not a fan of\\UVT_SYNCED\\daily-c8281e48-b319-4926-9a90-a9c2ab2b5037-r3-561a9020"
+      ],
+      "installed": {
+        "original": false,
+        "synced": true
+      },
+      "ttsEvidence": "SYNC_PACKAGE_PRESENT",
+      "title": "OMM Daily daily-c8281e48-b319-4926-9a90-a9c2ab2b5037-r41-bcce7e03",
+      "expectedSeconds": 33.266666666666666,
+      "mp4": "C:\\UVT_TEST\\EP4\\not a fan of\\OMM Daily daily-c8281e48-b319-4926-9a90-a9c2a.mp4",
+      "pairing": "UNIQUE_REQUEST_ID_PREFIX",
+      "evidence": {
+        "mp4SHA256": "d97043c40697f8c0b3563f3c91c38af36c3578e80cd3ad25c2ddff0e2f5f9d49",
+        "manifestSHA256": "ca38cbe3587eb712da70a98b54c6fff9b73e2567951cd30084fd2bed717ab7c9",
+        "timelineSHA256": "6dc3027b7de4fb71a8c13bd119b99f3b4b4c9b1b914756ed181e41f75d933977",
+        "draftId": "883EF488-5D44-418E-B266-177177F3D491"
+      },
+      "audit": {
+        "version": "UVT V1.6 R4.1",
+        "file": "OMM Daily daily-c8281e48-b319-4926-9a90-a9c2a.mp4",
+        "profile": "formal",
+        "status": "TECHNICAL_PASS",
+        "metrics": {
+          "durationSeconds": 33.273991,
+          "resolution": [
+            2160,
+            3840
+          ],
+          "fps": 60.0,
+          "videoCodec": "h264",
+          "audioCodec": "aac",
+          "integratedLUFS": -16.1,
+          "loudnessRangeLU": 6.9,
+          "truePeakDBTP": -4.1
+        },
+        "checks": {
+          "resolution": {
+            "status": "PASS",
+            "detail": "Formal target 2160x3840 (portrait 4K); does not prove native detail"
+          },
+          "fps": {
+            "status": "PASS",
+            "detail": "Formal target 60 fps (average); does not prove unique frames"
+          },
+          "video_codec": {
+            "status": "PASS",
+            "detail": "Formal target H.264"
+          },
+          "container": {
+            "status": "PASS",
+            "detail": "Formal target MP4"
+          },
+          "audio_present": {
+            "status": "PASS",
+            "detail": "Audio stream required"
+          },
+          "duration": {
+            "status": "PASS",
+            "detail": "Expected 33.267 s; tolerance 0.1 s"
+          },
+          "peak": {
+            "status": "PASS",
+            "detail": "Internal target <= -1 dBTP"
+          },
+          "loudness": {
+            "status": "PASS",
+            "detail": "Internal review target -20 to -12 LUFS (not platform standard)"
+          }
+        },
+        "notVerified": [
+          "TTS alignment",
+          "BGM-to-voice balance",
+          "countdown semantics",
+          "text legibility",
+          "CapCut playback"
+        ]
+      },
+      "reused": true
+    }
+  ],
+  "notVerified": [
+    "TTS alignment",
+    "BGM-to-voice balance",
+    "countdown semantics",
+    "text legibility",
+    "CapCut playback",
+    "actual published content identity"
+  ],
+  "counts": {
+    "TECHNICAL_PASS": 3
+  },
+  "status": "PASS"
+}

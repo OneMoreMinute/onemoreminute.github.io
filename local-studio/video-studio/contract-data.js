@@ -236,6 +236,11 @@ const UVT_DATA = {
                       "option",
                       "answer"
                     ]
+                  },
+                  "highlightText": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 240
                   }
                 }
               },
@@ -259,6 +264,38 @@ const UVT_DATA = {
               ]
             },
             "focusRect": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "x",
+                "y",
+                "width",
+                "height"
+              ],
+              "properties": {
+                "x": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 10000
+                },
+                "y": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 10000
+                },
+                "width": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 10000
+                },
+                "height": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 10000
+                }
+              }
+            },
+            "focusContext": {
               "type": "object",
               "additionalProperties": false,
               "required": [

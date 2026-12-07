@@ -9,9 +9,20 @@ def digest(p):
  with p.open('rb') as f:
   for b in iter(lambda:f.read(1048576),b''):h.update(b)
  return h.hexdigest()
+def benign_extra(name):
+ return Path(name).name.casefold() in {'thumbs.db','desktop.ini','.ds_store'}
 def verify(base):
- manifest=read(base/'manifest.json');actual={p.relative_to(base/'Draft').as_posix() for p in (base/'Draft').rglob('*') if p.is_file()}
- if set(manifest)!=actual:raise RuntimeError('Draft file list mismatch')
+ manifest=read(base/'manifest.json');draft=base/'Draft'
+ if not isinstance(manifest,dict) or not manifest or not draft.is_dir():raise RuntimeError('Invalid or missing manifest/Draft folder. Extract the complete UVT work package into a new folder.')
+ for name,h in manifest.items():
+  if not isinstance(name,str) or not name or '\\' in name or ':' in name or any(x in ('','.','..') for x in name.split('/')) or not isinstance(h,str) or not __import__('re').fullmatch('[a-f0-9]{64}',h):raise RuntimeError('Invalid manifest entry: '+str(name))
+ files=list(draft.rglob('*'))
+ if draft.is_symlink() or any(p.is_symlink() for p in files):raise RuntimeError('Symlink in Draft is not supported')
+ actual={p.relative_to(draft).as_posix() for p in files if p.is_file()}
+ missing=set(manifest)-actual;extra=actual-set(manifest);ignored={x for x in extra if benign_extra(x)};unexpected=extra-ignored
+ if missing or unexpected:raise RuntimeError('Draft file list mismatch | Missing: '+(', '.join(sorted(missing)) or '(none)')+' | Unexpected: '+(', '.join(sorted(unexpected)) or '(none)')+' | Extract the original ZIP into a NEW empty folder; do not use an installed CapCut project as Draft.')
+ if ignored:print('Ignored OS metadata: '+', '.join(sorted(ignored)),file=sys.stderr)
+ actual=set(manifest)
  d=read(base/'Draft/draft_content.json');m=read(base/'Draft/draft_meta_info.json');t=read(base/'Draft/Timelines/project.json');
  if d['id']!=t['main_timeline_id'] or read(base/'Draft/Timelines'/d['id']/'draft_content.json')!=d:raise RuntimeError('Timeline mismatch')
  if d['name']!=m['draft_name'] or d['duration']!=m['tm_duration']:raise RuntimeError('Draft metadata mismatch')
@@ -91,13 +102,21 @@ def install(base,root,dry=False,check_closed=closed):
  if any(not isinstance(e,dict) for e in entries):raise RuntimeError('Unrecognized registry entries')
  def norm(x):return os.path.normcase(str(Path(x).resolve()))
  entry=registration_entry(meta,root,dest)
- if any(str(e.get('draft_id','')).lower()==entry['draft_id'].lower() or str(e.get('draft_name','')).casefold()==TITLE.casefold() or (isinstance(e.get('draft_fold_path'),str) and e['draft_fold_path'] and norm(e['draft_fold_path'])==norm(dest)) for e in entries):raise RuntimeError('Project already registered; no changes made.')
- if dry:return {'status':'DRY_RUN_PASS','target':str(dest),'existing_projects':len(entries),'source_assets_verified':True,'registration':'PACKAGE_METADATA_ONLY','entry_keys':sorted(entry)}
+ def conflicts(e):return str(e.get('draft_id','')).lower()==entry['draft_id'].lower() or str(e.get('draft_name','')).casefold()==TITLE.casefold() or (isinstance(e.get('draft_fold_path'),str) and e['draft_fold_path'] and norm(e['draft_fold_path'])==norm(dest))
+ stale=[]
+ for e in entries:
+  if not conflicts(e):continue
+  # Only replace a stale registry record pointing to this exact absent destination.
+  path=e.get('draft_fold_path')
+  if isinstance(path,str) and path and norm(path)==norm(dest) and not Path(path).exists():stale.append(e)
+  else:raise RuntimeError('Project already registered or ambiguous registry conflict; no changes made.')
+ if stale:entries[:]=[e for e in entries if not any(e is x for x in stale)]
+ if dry:return {'status':'DRY_RUN_PASS','target':str(dest),'existing_projects':len(entries),'stale_target_records':len(stale),'source_assets_verified':True,'registration':'PACKAGE_METADATA_ONLY','entry_keys':sorted(entry)}
  entries.insert(0,entry)
  appdir=Path(os.environ.get('LOCALAPPDATA',''))/'CapCut/Apps';fonts=list(appdir.glob('*/Resources/Font/SystemFont/en.ttf')) if appdir.is_dir() else [];font=max(fonts,key=lambda p:p.stat().st_mtime) if fonts else None
  stage=root/('.omm_stage_'+uuid.uuid4().hex);tmp=root/('.omm_index_'+uuid.uuid4().hex+'.tmp');backup=root/('root_meta_info.OMM_before_'+datetime.datetime.now().strftime('%Y%m%d_%H%M%S')+'_'+uuid.uuid4().hex[:8]+'.bak');registered=False;moved=False
  try:
-  shutil.copytree(base/'Draft',stage)
+  shutil.copytree(base/'Draft',stage,ignore=lambda folder,names:[n for n in names if (Path(folder)/n).is_file() and benign_extra(n) and (Path(folder)/n).relative_to(base/'Draft').as_posix() not in read(base/'manifest.json')])
   for p in stage.rglob('*.json'):
    put(p,patch(read(p),root,dest,font))
   d=read(stage/'draft_content.json');timeline=stage/'Timelines'/d['id']/'draft_content.json'
@@ -113,7 +132,7 @@ def install(base,root,dry=False,check_closed=closed):
   stage.rename(dest);moved=True
   if idx.read_bytes()!=before:raise RuntimeError('Root index changed during install; aborting.')
   os.replace(tmp,idx);registered=True
-  result={'status':'INSTALLED_UNVERIFIED_IN_CAPCUT','registration':'PACKAGE_METADATA_ONLY','target':str(dest),'backup':str(backup),'new_draft_id':meta['draft_id'],'existing_projects':len(entries)-1,'new_total_projects':len(entries),'font_fallback':str(font) if font else None}
+  result={'status':'INSTALLED_UNVERIFIED_IN_CAPCUT','registration':'PACKAGE_METADATA_ONLY','target':str(dest),'backup':str(backup),'new_draft_id':meta['draft_id'],'existing_projects':len(entries)-1,'new_total_projects':len(entries),'stale_target_records_removed':len(stale),'font_fallback':str(font) if font else None}
   put(dest/'OMM_install_result.json',result)
   return result
  except Exception:
