@@ -1,8 +1,0 @@
-UVT V1.4 R2 — production pacing, single-sample initial calibration
-Source: user-provided OMM Daily ... (2).mp4, 45.139002 s, 30 fps.
-FFmpeg silencedetect: -35 dB, 0.35 s minimum. This is signal-level evidence, not word-level alignment.
-Long low-level intervals (seconds): 2.868–5.645; 7.876–12.035; 19.446–22.417; 26.292–29.167; 31.858–37.518; 42.339–45.140. These include inter-scene gaps.
-Default settings: 5.5 Chinese characters/sec, 230 English words/min, base buffer 0.5 sec. Role-specific buffer plus teaching holds, 1s follow-along, 3s quiz. Estimate only, not a voice measurement.
-Original scene durations: 160,192,311,203,251,237 frames. Revised: 110,129,236,142,206,176 = 999 frames (33.30 s).
-Existing explicitly changed voice profile preserved; reset to revised defaults is available.
-Stable PNG layout + native narration track retained. Hook image larger, topic before image; answer title fit; role-specific mild zoom only hook/apply. Actual preview generated from same canvas. CapCut TTS, native animation playback, Live Server UI still need local verification.

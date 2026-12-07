@@ -7,3 +7,12 @@ __pycache__/
 !.env.example
 .vscode/
 /english/courses/.ult-recovery.json
+
+# Local authoring studio (not part of GitHub Pages)
+/local-studio/
+/START_UVT.cmd
+/SETUP_UVT.cmd
+/UVT_V1_7_R1_*
+/.venv/
+/.uvt-venv/
+*.pyc
