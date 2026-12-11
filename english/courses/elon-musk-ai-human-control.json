@@ -1,5 +1,5 @@
 {
-  "schema": "real-english-course-v1",
+  "schema": "real-english-public-course-v1",
   "id": "elon-musk-ai-human-control",
   "title": "Elon Musk on AI: humans will no longer be in control in ten years | The Economist",
   "subtitle": "Elon Musk on AI: humans will no longer be in control in ten years | The Economist",
@@ -136,8 +136,8 @@
       "end": 67,
       "speaker": "?",
       "chapter": 0,
-      "en": "So, this is, I guess, a message of of optimism and, uh, excitement about the future. 第 2 章節：Will humans be in control in ten years?",
-      "zh": "所以，我想這算是一則對未來充滿樂觀與期待的訊息。〔第 2 章節：十年後人類還能掌控局勢嗎？〕",
+      "en": "So, this is, I guess, a message of of optimism and, uh, excitement about the future.",
+      "zh": "所以，我想這算是一則對未來充滿樂觀與期待的訊息。",
       "words": [
         [
           "optimism",
@@ -149,7 +149,7 @@
         ]
       ],
       "grammar": "I guess 插入句中表示語氣保留；a message of... 用 of 說明訊息的性質；about the future 說明樂觀及期待的對象。",
-      "note": "時間暫估（cue 內依文字位置估算，未核音）。 原文含 YouTube 章節標記，保留但不視為講者發言。"
+      "note": "時間暫估（cue 內依文字位置估算，未核音）。"
     },
     {
       "id": 6,
@@ -532,8 +532,8 @@
       "end": 316,
       "speaker": "?",
       "chapter": 2,
-      "en": "Um I mean for the longest time I declined to participate in AI or was you 第 3 章節：Musk on why AI can’t be stopped know you know created open AI as a essentially a counterweight to to Google because at the time they were um they had more or less a monopoly on AI in creating open AI and then having anthropics spin out of that and now currently anthropics leader in AI. Um, I mean the these actions have actually resulted in knock-on effects that accelerated AI, which wasn't really my intention.",
-      "zh": "嗯，我的意思是，很長一段時間我都不願參與 AI。或者說，你知道，我創立 OpenAI 基本上是為了制衡 Google，因為當時他們幾乎壟斷了 AI。創立 OpenAI 後，又有 Anthropic 從中分離出來，而現在 Anthropic 成為 AI 領先者。嗯，我的意思是，這些行動實際上引發了一連串加速 AI 發展的連鎖效應，而那並非我的本意。〔第 3 章節：馬斯克談為何 AI 無法被阻止；原標記插在句中。〕",
+      "en": "Um I mean for the longest time I declined to participate in AI or was you know you know created open AI as a essentially a counterweight to to Google because at the time they were um they had more or less a monopoly on AI in creating open AI and then having anthropics spin out of that and now currently anthropics leader in AI. Um, I mean the these actions have actually resulted in knock-on effects that accelerated AI, which wasn't really my intention.",
+      "zh": "嗯，我的意思是，很長一段時間我都不願參與 AI。或者說，你知道，我創立 OpenAI 基本上是為了制衡 Google，因為當時他們幾乎壟斷了 AI。創立 OpenAI 後，又有 Anthropic 從中分離出來，而現在 Anthropic 成為 AI 領先者。嗯，我的意思是，這些行動實際上引發了一連串加速 AI 發展的連鎖效應，而那並非我的本意。",
       "words": [
         [
           "decline",
@@ -573,7 +573,7 @@
         ]
       ],
       "grammar": "decline to do 表示婉拒或不願做某事；participate in 表參與；as a counterweight to 說明制衡作用；more or less 表示大致如此。 having + 名詞 + 原形動詞 表示使或讓某事發生；result in 引出結果；that accelerated AI 修飾 effects；which 補充說明前述結果並非本意。",
-      "note": "時間暫估（cue 內依文字位置估算，未核音）。公司創立背景與壟斷情況是講者的陳述。 原文含 YouTube 章節標記，保留但不視為講者發言。 時間暫估（cue 內依文字位置估算，未核音）。anthropics 及 open AI 為固定字幕拼法，譯文使用公司通行名稱。 為保留相連的條件、因果或口語重述，本段較長。"
+      "note": "時間暫估（cue 內依文字位置估算，未核音）。公司創立背景與壟斷情況是講者的陳述。 時間暫估（cue 內依文字位置估算，未核音）。anthropics 及 open AI 為固定字幕拼法，譯文使用公司通行名稱。 為保留相連的條件、因果或口語重述，本段較長。"
     },
     {
       "id": 22,
@@ -631,8 +631,8 @@
       "end": 342.83,
       "speaker": "?",
       "chapter": 3,
-      "en": "You know, a number of the other leaders of of 第 4 章節：How AI bosses could regulate themselves model makers have been pushing for different ways to try and minimize the risks.",
-      "zh": "你知道，其他一些 AI 模型開發公司的領導人，一直在推動各種方法，試圖降低風險。〔第 4 章節：AI 企業負責人如何自我監管。〕",
+      "en": "You know, a number of the other leaders of of model makers have been pushing for different ways to try and minimize the risks.",
+      "zh": "你知道，其他一些 AI 模型開發公司的領導人，一直在推動各種方法，試圖降低風險。",
       "words": [
         [
           "a number of",
@@ -641,14 +641,10 @@
         [
           "push for",
           "積極推動；倡議"
-        ],
-        [
-          "regulate",
-          "監管"
         ]
       ],
       "grammar": "a number of + 複數名詞 表示若干；have been pushing for 是現在完成進行式，表示持續倡議；ways to... 表達方法。",
-      "note": "時間暫估（cue 內依文字位置估算，未核音）。 原文含 YouTube 章節標記，保留但不視為講者發言。"
+      "note": "時間暫估（cue 內依文字位置估算，未核音）。"
     },
     {
       "id": 25,
@@ -990,8 +986,8 @@
       "end": 532,
       "speaker": "?",
       "chapter": 3,
-      "en": "Yeah. I I I would recommend that we at least have some sort of informal g um you know weekly or bi-weekly um call and and and that like I said just that that there's that that um there's maybe a week or two weeks of of early access by competitors and this is why I think the incentives work is because if if you know competing companies I think are likely to understand if something is a security risk and they're not going to be shy about highlighting that that their competitor's models should be delayed in release. 第 5 章節：Elon Musk on working with Sam Altman",
-      "zh": "對，我會建議至少安排某種非正式的每週或每兩週電話會議。然後，就像我說過的，讓競爭對手能提前一到兩週取得模型的使用或測試權限。而我認為這些誘因之所以有效，是因為競爭公司很可能知道某項技術是否構成安全風險，也不會不好意思指出競爭對手的模型應該延後發布。〔第 5 章節：馬斯克談與 Sam Altman 合作。〕",
+      "en": "Yeah. I I I would recommend that we at least have some sort of informal g um you know weekly or bi-weekly um call and and and that like I said just that that there's that that um there's maybe a week or two weeks of of early access by competitors and this is why I think the incentives work is because if if you know competing companies I think are likely to understand if something is a security risk and they're not going to be shy about highlighting that that their competitor's models should be delayed in release.",
+      "zh": "對，我會建議至少安排某種非正式的每週或每兩週電話會議。然後，就像我說過的，讓競爭對手能提前一到兩週取得模型的使用或測試權限。而我認為這些誘因之所以有效，是因為競爭公司很可能知道某項技術是否構成安全風險，也不會不好意思指出競爭對手的模型應該延後發布。",
       "words": [
         [
           "informal",
@@ -1027,7 +1023,7 @@
         ]
       ],
       "grammar": "recommend that + 主詞 + 原形動詞 是建議句型；at least 表最低要求；early access by competitors 中 by 指取得權限的一方。 be likely to 表很可能；understand if 此處的 if 表是否；be shy about + V-ing 表對做某事有所顧忌；should be delayed 是情態動詞加被動語態。原文 this is why... is because 有口語重疊。",
-      "note": "時間暫估（cue 內依文字位置估算，未核音）。bi-weekly 也可能指每週兩次，本段依 weekly or bi-weekly 的語境譯為每兩週。 時間暫估（cue 內依文字位置估算，未核音）。 原文含 YouTube 章節標記，保留但不視為講者發言。 為保留相連的條件、因果或口語重述，本段較長。"
+      "note": "時間暫估（cue 內依文字位置估算，未核音）。bi-weekly 也可能指每週兩次，本段依 weekly or bi-weekly 的語境譯為每兩週。 時間暫估（cue 內依文字位置估算，未核音）。 為保留相連的條件、因果或口語重述，本段較長。"
     },
     {
       "id": 40,
@@ -1256,530 +1252,6 @@
       ],
       "grammar": "at the end of the day 是總結觀點的慣用語；if + 現在式、will + 原形動詞 表真實可能的條件與結果；set aside 表暫時擱置；for the good of 表為了某方福祉。",
       "note": "時間暫估（cue 內依文字位置估算，未核音）。"
-    }
-  ],
-  "raw": [
-    {
-      "id": 1,
-      "start": 0,
-      "end": 7,
-      "en": "I think AI may exceed the sum of human intelligence in about in around five years."
-    },
-    {
-      "id": 2,
-      "start": 7,
-      "end": 15,
-      "en": "In five years, roughly five years is my guess. Um, so there really won't be anything that"
-    },
-    {
-      "id": 3,
-      "start": 15,
-      "end": 20,
-      "en": "AI can't do better than humans apart from being human perhaps."
-    },
-    {
-      "id": 4,
-      "start": 20,
-      "end": 25,
-      "en": "In a more prosaic level, what will life be like?"
-    },
-    {
-      "id": 5,
-      "start": 25,
-      "end": 34,
-      "en": "The most likely outcome is an age of amazing abundance uh where"
-    },
-    {
-      "id": 6,
-      "start": 34,
-      "end": 37,
-      "en": "anyone can have anything they can think of."
-    },
-    {
-      "id": 7,
-      "start": 37,
-      "end": 43,
-      "en": "This is this is this may sound preposterous but well here we are in 2026."
-    },
-    {
-      "id": 8,
-      "start": 43,
-      "end": 51,
-      "en": "Let's see where we stand in 2036. Now of course there are things that could derail this like a a massive global thermonuclear war or something like"
-    },
-    {
-      "id": 9,
-      "start": 51,
-      "end": 59,
-      "en": "that. Um, but assuming that there's not World War II, uh, I think I think we're headed for an"
-    },
-    {
-      "id": 10,
-      "start": 59,
-      "end": 67,
-      "en": "age of amazing abundance. So, this is, I guess, a message of of optimism and, uh, excitement about the future. 第 2 章節：Will humans be in control in ten years?"
-    },
-    {
-      "id": 11,
-      "start": 67,
-      "end": 72,
-      "en": "You're sure that humans will no longer be in control in 10 years time?"
-    },
-    {
-      "id": 12,
-      "start": 72,
-      "end": 80,
-      "en": "I think it is unlikely. Um, in the same way that if you had a vastly more like,"
-    },
-    {
-      "id": 13,
-      "start": 80,
-      "end": 90,
-      "en": "you know, the like like if if if the difference in intelligence between AI and humans is"
-    },
-    {
-      "id": 14,
-      "start": 90,
-      "end": 98,
-      "en": "vastly greater than the difference in intelligence between AI and chimpanzees, it's hard to imagine that the chimpanzees would be in charge."
-    },
-    {
-      "id": 15,
-      "start": 98,
-      "end": 107,
-      "en": "I'm really sorry. We are essentially um an evolved form of chimpanzee. So it wasn't that long ago that we're swinging"
-    },
-    {
-      "id": 16,
-      "start": 107,
-      "end": 113,
-      "en": "through the trees eating bananas um in the jungle and we still eat bananas."
-    },
-    {
-      "id": 17,
-      "start": 113,
-      "end": 117,
-      "en": "You said there was a 10 to 20% chance of killer robots wiping out humanity."
-    },
-    {
-      "id": 18,
-      "start": 117,
-      "end": 123,
-      "en": "So you sounded worried then. Now you seem very relaxed about it. Have you changed your view?"
-    },
-    {
-      "id": 19,
-      "start": 123,
-      "end": 132,
-      "en": "I still think there's risk associated with AI and robots. It's not zero. Um, I' I guess I've come to"
-    },
-    {
-      "id": 20,
-      "start": 132,
-      "end": 141,
-      "en": "my my sort of philosophical conclusion is to look on the bright side. Um, I like I I can't see any way to really"
-    },
-    {
-      "id": 21,
-      "start": 141,
-      "end": 149,
-      "en": "stop this incredible momentum of AI and robots. Um, and and at times I sort of"
-    },
-    {
-      "id": 22,
-      "start": 149,
-      "end": 158,
-      "en": "think, well, perhaps, you know, even if there was a stop button, we probably shouldn't press it. uh because"
-    },
-    {
-      "id": 23,
-      "start": 158,
-      "end": 165,
-      "en": "because the most likely outcome is incredible abundance for for all."
-    },
-    {
-      "id": 24,
-      "start": 165,
-      "end": 171,
-      "en": "That's what I thought actually. It struck me that now you seem to have decided it's inevitable."
-    },
-    {
-      "id": 25,
-      "start": 171,
-      "end": 174,
-      "en": "Let's hope for the best and go for the ride."
-    },
-    {
-      "id": 26,
-      "start": 174,
-      "end": 182,
-      "en": "Yeah. I mean, yes, pretty much. Let's uh let's enjoy the ride is is is I think my"
-    },
-    {
-      "id": 27,
-      "start": 182,
-      "end": 188,
-      "en": "philosophy at this point because I mean honestly this there's it's it's there there seems to be just an inexurable"
-    },
-    {
-      "id": 28,
-      "start": 188,
-      "end": 195,
-      "en": "uh progress here in in AI and and in robots that um"
-    },
-    {
-      "id": 29,
-      "start": 195,
-      "end": 207,
-      "en": "but you even if I wanted to stop it I don't I couldn't um do you think there's still a 10 to 20% chance that killer robots mean the end of humanity?"
-    },
-    {
-      "id": 30,
-      "start": 207,
-      "end": 210,
-      "en": "That's a high P doom as they say."
-    },
-    {
-      "id": 31,
-      "start": 210,
-      "end": 216,
-      "en": "Well, in the long run, we're all dead of course. Um, you know, um, so I mean, so"
-    },
-    {
-      "id": 32,
-      "start": 216,
-      "end": 222,
-      "en": "I mean like according to the standard model of physics, the end of the"
-    },
-    {
-      "id": 33,
-      "start": 222,
-      "end": 227,
-      "en": "universe is um a long boring sort of"
-    },
-    {
-      "id": 34,
-      "start": 227,
-      "end": 236,
-      "en": "thin gray soup of uh gradual cooling. um meaning the sort of the heat death of"
-    },
-    {
-      "id": 35,
-      "start": 236,
-      "end": 243,
-      "en": "the universe it's called. So now if if the heat death of the universe is in fact the outcome for our reality, then"
-    },
-    {
-      "id": 36,
-      "start": 243,
-      "end": 247,
-      "en": "it really is all about the journey because the destination is terrible."
-    },
-    {
-      "id": 37,
-      "start": 247,
-      "end": 252,
-      "en": "But 10 years is not very Yeah, I get that. But that could be a long way and you're basically very long way."
-    },
-    {
-      "id": 38,
-      "start": 252,
-      "end": 261,
-      "en": "If it's 10 to 20% in 10 years, you know, would you go into one of your rockets if you thought there was a 10 to 20% chance of it blowing up and killing you?"
-    },
-    {
-      "id": 39,
-      "start": 261,
-      "end": 267,
-      "en": "Yes. But but let's say there's you can't do anything about it. Mhm."
-    },
-    {
-      "id": 40,
-      "start": 267,
-      "end": 278,
-      "en": "that I guess the only thing we can try to do is minimize the probability of the bad outcome. Um but trying to stop the intelligence in robots."
-    },
-    {
-      "id": 41,
-      "start": 278,
-      "end": 287,
-      "en": "Um I mean for the longest time I declined to participate in AI or was you 第 3 章節：Musk on why AI can’t be stopped"
-    },
-    {
-      "id": 42,
-      "start": 287,
-      "end": 295,
-      "en": "know you know created open AI as a essentially a counterweight to to Google because at the time they were um they"
-    },
-    {
-      "id": 43,
-      "start": 295,
-      "end": 301,
-      "en": "had more or less a monopoly on AI in creating open AI and then having anthropics spin out of that and now"
-    },
-    {
-      "id": 44,
-      "start": 301,
-      "end": 310,
-      "en": "currently anthropics leader in AI. Um, I mean the these actions have actually resulted in"
-    },
-    {
-      "id": 45,
-      "start": 310,
-      "end": 316,
-      "en": "knock-on effects that accelerated AI, which wasn't really my intention."
-    },
-    {
-      "id": 46,
-      "start": 316,
-      "end": 322,
-      "en": "So, it just seems like all roads lead to acceleration of AI."
-    },
-    {
-      "id": 47,
-      "start": 322,
-      "end": 330,
-      "en": "So, then I'm like, okay, well, you can just sort of be sad about it or join the club, I suppose. Well, you've certainly joined the club."
-    },
-    {
-      "id": 48,
-      "start": 330,
-      "end": 338,
-      "en": "Yeah, you definitely joined the club. If you can't beat him, join them. You know, a number of the other leaders of of 第 4 章節：How AI bosses could regulate themselves"
-    },
-    {
-      "id": 49,
-      "start": 338,
-      "end": 347,
-      "en": "model makers have been pushing for different ways to try and minimize the risks. Um, you know, just last week, Demises came out with a proposal for a"
-    },
-    {
-      "id": 50,
-      "start": 347,
-      "end": 356,
-      "en": "private public regulator. Do you think you guys should be working more actively to get something in place to control the"
-    },
-    {
-      "id": 51,
-      "start": 356,
-      "end": 364,
-      "en": "risks or do you think that's impossible too? Yeah, my recommendation to Dennis because we I talked to him for a few hours before he published his his piece"
-    },
-    {
-      "id": 52,
-      "start": 364,
-      "end": 373,
-      "en": "was that um the most immediate thing that we could do is to have the leading AI companies um at least just meet uh or"
-    },
-    {
-      "id": 53,
-      "start": 373,
-      "end": 383,
-      "en": "have a some sort of call once every few weeks um and just uh discuss any safety and security issues."
-    },
-    {
-      "id": 54,
-      "start": 383,
-      "end": 392,
-      "en": "But why why haven't you done that yet? I mean you don't all like each other very much. Yeah. But you're not all you're not all I mean you're also all competing right? You all want to be first."
-    },
-    {
-      "id": 55,
-      "start": 392,
-      "end": 401,
-      "en": "Yes. But that's that's where I think um the competitors can keep it keep each other honest. So meaning meaning like if"
-    },
-    {
-      "id": 56,
-      "start": 401,
-      "end": 410,
-      "en": "um like I think it's quite difficult for someone in the government who doesn't have a deep technical understanding and isn't driving the frontier of of AI to"
-    },
-    {
-      "id": 57,
-      "start": 410,
-      "end": 418,
-      "en": "know whether something should be released or not. Um however the competitors I think will can you know if"
-    },
-    {
-      "id": 58,
-      "start": 418,
-      "end": 426,
-      "en": "given sort of a week or two to review a new model um can highlight issues and uh and have an incentive to keep all all"
-    },
-    {
-      "id": 59,
-      "start": 426,
-      "end": 429,
-      "en": "the competitors have an incentive to keep the others honest."
-    },
-    {
-      "id": 60,
-      "start": 429,
-      "end": 436,
-      "en": "So you'd have a system where the model makers would check each other's work. If there was something that worried them, you'd tell the government. Yeah. The government would then think, okay,"
-    },
-    {
-      "id": 61,
-      "start": 436,
-      "end": 444,
-      "en": "if there's something that was worrisome and that company was not doing anything to address that risk, then that would be the the moment for government to step in"
-    },
-    {
-      "id": 62,
-      "start": 444,
-      "end": 451,
-      "en": "and take action, which is literally what just what does all this have to happen?"
-    },
-    {
-      "id": 63,
-      "start": 451,
-      "end": 457,
-      "en": "Well, I think it would be good to do that I think immediately really."
-    },
-    {
-      "id": 64,
-      "start": 457,
-      "end": 465,
-      "en": "Yeah, that's what people keep telling me. we we have to get this some kind of system in the next 6 months because of the pace at which the models are improving."
-    },
-    {
-      "id": 65,
-      "start": 465,
-      "end": 472,
-      "en": "Yeah, 6 months is a long time. Um, so you think shorter than that?"
-    },
-    {
-      "id": 66,
-      "start": 472,
-      "end": 481,
-      "en": "Well, I mean there there's so many AI breakthrough announcements, sometimes multiple per day. I mean, how many were there last week?"
-    },
-    {
-      "id": 67,
-      "start": 481,
-      "end": 484,
-      "en": "A lot. I lost track, you know. Yeah, a lot."
-    },
-    {
-      "id": 68,
-      "start": 484,
-      "end": 491,
-      "en": "Um, so, so you you basically, you know, whether it's Demis' proposal or others, you need to get together and get this"
-    },
-    {
-      "id": 69,
-      "start": 491,
-      "end": 494,
-      "en": "set up kind of now. It sounds like you're telling me."
-    },
-    {
-      "id": 70,
-      "start": 494,
-      "end": 501,
-      "en": "Yeah. I I I would recommend that we at least have some sort of informal g um"
-    },
-    {
-      "id": 71,
-      "start": 501,
-      "end": 508,
-      "en": "you know weekly or bi-weekly um call and and and that like I said just that that"
-    },
-    {
-      "id": 72,
-      "start": 508,
-      "end": 517,
-      "en": "there's that that um there's maybe a week or two weeks of of early access by competitors and this"
-    },
-    {
-      "id": 73,
-      "start": 517,
-      "end": 525,
-      "en": "is why I think the incentives work is because if if you know competing companies I think are likely to understand if something is a security risk"
-    },
-    {
-      "id": 74,
-      "start": 525,
-      "end": 532,
-      "en": "and they're not going to be shy about highlighting that that their competitor's models should be delayed in release. 第 5 章節：Elon Musk on working with Sam Altman"
-    },
-    {
-      "id": 75,
-      "start": 532,
-      "end": 540,
-      "en": "You guys don't much like each other and you don't much trust each other. You're insulting each other on on social media constantly. So, do you do you think you"
-    },
-    {
-      "id": 76,
-      "start": 540,
-      "end": 547,
-      "en": "can do that with people that you dislike that that where there seems to be such kind of personal vitrial between some of these leaders?"
-    },
-    {
-      "id": 77,
-      "start": 547,
-      "end": 556,
-      "en": "Um, yes. Well, I'm I'm not a fan of Sam album because if you started a nonprofit that was meant to be an open-source AI"
-    },
-    {
-      "id": 78,
-      "start": 556,
-      "end": 563,
-      "en": "company and um you know owned by the world uh and it somehow got turned into"
-    },
-    {
-      "id": 79,
-      "start": 563,
-      "end": 572,
-      "en": "an $800 billion for-profit company with closed source. I think you'd be like well wait a second that's uh the exact opposite of what I donated the money"
-    },
-    {
-      "id": 80,
-      "start": 572,
-      "end": 580,
-      "en": "for. That that's my issue. I think it's a legitimate one. Um, and then Daario I think also is not a fan of Sam Alman"
-    },
-    {
-      "id": 81,
-      "start": 580,
-      "end": 589,
-      "en": "because he felt uh, in fact the reason the anthropic team left OpenAI is because they they didn't trust Sam Alman otherwise anthropic wouldn't exist. They"
-    },
-    {
-      "id": 82,
-      "start": 589,
-      "end": 598,
-      "en": "would still be at OpenAI. Um, I I think Dario is a very principled person. He cares about things a lot. uh"
-    },
-    {
-      "id": 83,
-      "start": 598,
-      "end": 606,
-      "en": "cares about the future of the world. And I I think everyone I've met at Anthropic so far has been I'm like no one set off"
-    },
-    {
-      "id": 84,
-      "start": 606,
-      "end": 610,
-      "en": "my evil detector. You know, they always seem seem like they're well-intentioned."
-    },
-    {
-      "id": 85,
-      "start": 610,
-      "end": 617,
-      "en": "Um and uh the road to hell is I think mostly paved with bad intentions. There are a few well-intentioned paving stones"
-    },
-    {
-      "id": 86,
-      "start": 617,
-      "end": 624,
-      "en": "in there, so we we don't want to be complacent. Um but uh you at the end of the day, if we have to talk, we'll talk."
-    },
-    {
-      "id": 87,
-      "start": 624,
-      "end": null,
-      "en": "I mean, set aside our personal differences for the good of the world type of thing."
     }
   ],
   "ipa": {
@@ -2065,10 +1537,6 @@
       [
         "about the future.",
         "介系詞片語"
-      ],
-      [
-        "第 2 章節：Will humans be in control in ten years?",
-        "章節標記"
       ]
     ],
     "6": [
@@ -2419,10 +1887,6 @@
         "口語重啟"
       ],
       [
-        "第 3 章節：Musk on why AI can’t be stopped",
-        "章節標記"
-      ],
-      [
         "know you know created open AI",
         "口語承接：動詞"
       ],
@@ -2511,10 +1975,6 @@
       [
         "You know, a number of the other leaders of of",
         "主詞：口語鋪陳"
-      ],
-      [
-        "第 4 章節：How AI bosses could regulate themselves",
-        "章節標記"
       ],
       [
         "model makers",
@@ -2873,10 +2333,6 @@
       [
         "that that their competitor's models should be delayed in release.",
         "名詞子句：被動語態"
-      ],
-      [
-        "第 5 章節：Elon Musk on working with Sam Altman",
-        "章節標記"
       ]
     ],
     "40": [
