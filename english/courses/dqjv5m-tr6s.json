@@ -1,0 +1,572 @@
+{
+  "schema": "real-english-public-course-v1",
+  "id": "dqjv5m-tr6s",
+  "title": "GPT-6.3 Astra 介紹｜AI 模型與專業應用",
+  "subtitle": "Introducing GPT-6.3 Astra",
+  "videoId": "DqJv5m-Tr6s",
+  "category": "AI 科技",
+  "rights": "公開利用權待人工確認；時間尚未核音",
+  "chapters": [
+    "模型定位與視覺能力",
+    "專業應用與程式開發",
+    "多模態感知與創意實現",
+    "協作與工程設計",
+    "AI 能力與創意願景"
+  ],
+  "speakers": {
+    "?": "講者待核對"
+  },
+  "lesson": [
+    {
+      "id": 1,
+      "start": 5,
+      "end": 24,
+      "speaker": "?",
+      "chapter": 0,
+      "en": "Built for your hardest projects across professional work and coding. It's our best visual model ever. In fact, everything you're seeing was created by GPT 6.3 Astra using code and animation software.",
+      "zh": "專為你在專業工作和程式開發中最具挑戰性的專案打造。這是我們迄今最出色的視覺模型。事實上，你現在看到的一切，都是 GPT 6.3 Astra 使用程式碼與動畫軟體製作的。",
+      "words": [
+        [
+          "built for",
+          "專為……打造"
+        ],
+        [
+          "visual model",
+          "視覺模型"
+        ],
+        [
+          "in fact",
+          "事實上"
+        ],
+        [
+          "animation software",
+          "動畫軟體"
+        ]
+      ],
+      "grammar": "Built for 是省略主詞與 be 動詞的宣傳式片段；ever 強調歷來最佳；everything 後接省略關係代名詞的子句，was created by 為被動語態。",
+      "note": ""
+    },
+    {
+      "id": 2,
+      "start": 24,
+      "end": 32.5,
+      "speaker": "?",
+      "chapter": 1,
+      "en": "GPT 6.3 Astra excels at solving complex problems for businesses from law to finance to data science.",
+      "zh": "GPT 6.3 Astra 擅長為企業解決複雜問題，領域涵蓋法律、金融到資料科學。",
+      "words": [
+        [
+          "excel at",
+          "擅長"
+        ],
+        [
+          "complex",
+          "複雜的"
+        ],
+        [
+          "data science",
+          "資料科學"
+        ]
+      ],
+      "grammar": "excel at 後接動名詞；from A to B to C 表示涵蓋多個領域。",
+      "note": "時間暫估"
+    },
+    {
+      "id": 3,
+      "start": 32.5,
+      "end": 39.55,
+      "speaker": "?",
+      "chapter": 1,
+      "en": "It's better at keeping track of important details over long projects and connecting information across different sources.",
+      "zh": "它更擅長在長期專案中掌握重要細節，並串聯不同來源的資訊。",
+      "words": [
+        [
+          "keep track of",
+          "持續掌握、追蹤"
+        ],
+        [
+          "detail",
+          "細節"
+        ],
+        [
+          "connect",
+          "串聯"
+        ],
+        [
+          "source",
+          "來源"
+        ]
+      ],
+      "grammar": "better at 為比較級；keeping 與 connecting 是並列的動名詞片語，共同作 at 的補語。",
+      "note": "時間暫估"
+    },
+    {
+      "id": 4,
+      "start": 39.55,
+      "end": 52.14,
+      "speaker": "?",
+      "chapter": 1,
+      "en": "It's also our best coding model ever, especially for code migration and front-end development, creating websites and apps that are as stylistically creative as they are functional.",
+      "zh": "它也是我們迄今最出色的程式開發模型，尤其擅長程式碼遷移和前端開發，能打造兼具創意風格與實用功能的網站及應用程式。",
+      "words": [
+        [
+          "code migration",
+          "程式碼遷移"
+        ],
+        [
+          "front-end development",
+          "前端開發"
+        ],
+        [
+          "stylistically",
+          "在風格上"
+        ],
+        [
+          "functional",
+          "具實用功能的"
+        ]
+      ],
+      "grammar": "especially for 補充適用領域；creating 為分詞片語；that 引導關係子句，as ... as ... 表示兩種特質程度相當。",
+      "note": "時間暫估"
+    },
+    {
+      "id": 5,
+      "start": 52.14,
+      "end": 66,
+      "speaker": "?",
+      "chapter": 2,
+      "en": "And for the first time ever, the model is able to perceive motion and sound natively simultaneously capturing what words alone can miss.",
+      "zh": "而且，這個模型首度能以原生方式感知動態與聲音，同時捕捉僅靠文字可能遺漏的資訊。",
+      "words": [
+        [
+          "perceive",
+          "感知"
+        ],
+        [
+          "motion",
+          "動態"
+        ],
+        [
+          "natively",
+          "以原生方式"
+        ],
+        [
+          "simultaneously",
+          "同時"
+        ],
+        [
+          "capture",
+          "捕捉"
+        ]
+      ],
+      "grammar": "for the first time ever 強調首次；be able to 表能力；capturing 是補充動作的分詞，what 引導名詞子句，alone 修飾 words。",
+      "note": "時間暫估；原文未在 natively 後加標點，依語意理解。"
+    },
+    {
+      "id": 6,
+      "start": 68,
+      "end": 81,
+      "speaker": "?",
+      "chapter": 2,
+      "en": "Its multimodal capabilities combined with advances in coding and computer use mean it can bring your ideas to life more accurately and vividly than ever before.",
+      "zh": "它的多模態能力，加上程式開發與電腦操作方面的進展，意味著它能比以往更準確、更生動地將你的構想化為現實。",
+      "words": [
+        [
+          "multimodal",
+          "多模態的"
+        ],
+        [
+          "capability",
+          "能力"
+        ],
+        [
+          "advance",
+          "進展"
+        ],
+        [
+          "bring to life",
+          "使……成為現實"
+        ],
+        [
+          "vividly",
+          "生動地"
+        ]
+      ],
+      "grammar": "combined with 是修飾主詞的過去分詞片語；mean 後接省略 that 的名詞子句；bring ... to life 為慣用語，more ... than 表比較。",
+      "note": ""
+    },
+    {
+      "id": 7,
+      "start": 81,
+      "end": 93,
+      "speaker": "?",
+      "chapter": 3,
+      "en": "GPT 6.3 Astra is also a better collaborator. It communicates clearly, uses your context effectively, and gets what you need.",
+      "zh": "GPT 6.3 Astra 也是更好的合作夥伴。它能清楚溝通、有效運用你提供的背景資訊，並理解你的需求。",
+      "words": [
+        [
+          "collaborator",
+          "合作夥伴"
+        ],
+        [
+          "communicate",
+          "溝通"
+        ],
+        [
+          "context",
+          "背景資訊、語境"
+        ],
+        [
+          "effectively",
+          "有效地"
+        ],
+        [
+          "get",
+          "理解"
+        ]
+      ],
+      "grammar": "第一句以 better 修飾 collaborator；第二句三個動詞 communicates、uses、gets 共用主詞 It；what you need 為名詞子句，get 在此表示理解。",
+      "note": ""
+    },
+    {
+      "id": 8,
+      "start": 93,
+      "end": 105,
+      "speaker": "?",
+      "chapter": 3,
+      "en": "It's also stronger at engineering mode, turning ideas into detailed designs that you can continue to refine.",
+      "zh": "它在工程模式下也更強大，能將構想轉化為可持續完善的詳細設計。",
+      "words": [
+        [
+          "engineering mode",
+          "工程模式"
+        ],
+        [
+          "turn into",
+          "轉化為"
+        ],
+        [
+          "detailed",
+          "詳細的"
+        ],
+        [
+          "refine",
+          "完善、精進"
+        ]
+      ],
+      "grammar": "stronger at 為比較級；turning ... into ... 補充說明能力；that you can continue to refine 修飾 designs，continue to 後接原形動詞。",
+      "note": "engineering mode 依原字幕保留，不推定為正式功能名稱。"
+    },
+    {
+      "id": 9,
+      "start": 105,
+      "end": 117,
+      "speaker": "?",
+      "chapter": 4,
+      "en": "You see, GPT 6.3 Astra expands what people can accomplish with AI.",
+      "zh": "你看，GPT 6.3 Astra 擴展了人們借助 AI 所能完成的事情。",
+      "words": [
+        [
+          "you see",
+          "你看、你知道"
+        ],
+        [
+          "expand",
+          "擴展"
+        ],
+        [
+          "accomplish",
+          "完成、達成"
+        ]
+      ],
+      "grammar": "You see 是引導聽眾理解的話語標記；what people can accomplish with AI 是 expands 的名詞子句受詞。",
+      "note": ""
+    },
+    {
+      "id": 10,
+      "start": 117,
+      "end": 127,
+      "speaker": "?",
+      "chapter": 4,
+      "en": "It's where the things you know, the things you've always wanted to build. Just bring your ideas.",
+      "zh": "這就是你所知道的事、你一直想打造的事物所在之處。只要帶著你的構想來就好。",
+      "words": [
+        [
+          "always wanted to",
+          "一直想要"
+        ],
+        [
+          "build",
+          "打造"
+        ],
+        [
+          "bring",
+          "帶來"
+        ]
+      ],
+      "grammar": "where 引導的片段在原文中未形成完整的常規句法；兩個 the things 後皆接省略關係代名詞的修飾子句；Just bring your ideas 是祈使句。",
+      "note": "原字幕首句語意未完足，翻譯保留片段性，不自行補入動詞或改寫英文。"
+    }
+  ],
+  "ipa": {
+    "built for": "/bɪlt fɔr/",
+    "visual model": "/ˈvɪʒuəl ˈmɑdəl/",
+    "in fact": "/ɪn fækt/",
+    "animation software": "/ˌænəˈmeɪʃən ˈsɔftwer/",
+    "excel at": "/ɪkˈsɛl æt/",
+    "complex": "/ˈkɑmplɛks/",
+    "data science": "/ˈdeɪtə ˈsaɪəns/",
+    "keep track of": "/kip træk əv/",
+    "detail": "/ˈdiːteɪl/",
+    "connect": "/kəˈnɛkt/",
+    "source": "/sɔrs/",
+    "code migration": "/koʊd maɪˈɡreɪʃən/",
+    "front-end development": "/ˈfrʌnt ɛnd dɪˈvɛləpmənt/",
+    "stylistically": "/staɪˈlɪstɪkli/",
+    "functional": "/ˈfʌŋkʃənəl/",
+    "perceive": "/pərˈsiv/",
+    "motion": "/ˈmoʊʃən/",
+    "natively": "/ˈneɪtɪvli/",
+    "simultaneously": "/ˌsaɪməlˈteɪniəsli/",
+    "capture": "/ˈkæptʃər/",
+    "multimodal": "/ˌmʌltiˈmoʊdəl/",
+    "capability": "/ˌkeɪpəˈbɪləti/",
+    "advance": "/ədˈvæns/",
+    "bring to life": "/brɪŋ tə laɪf/",
+    "vividly": "/ˈvɪvɪdli/",
+    "collaborator": "/kəˈlæbəˌreɪtər/",
+    "communicate": "/kəˈmjunəˌkeɪt/",
+    "context": "/ˈkɑntɛkst/",
+    "effectively": "/ɪˈfɛktɪvli/",
+    "get": "/ɡɛt/",
+    "engineering mode": "/ˌɛndʒəˈnɪrɪŋ moʊd/",
+    "turn into": "/tɝn ˈɪntu/",
+    "detailed": "/dɪˈteɪld/",
+    "refine": "/rɪˈfaɪn/",
+    "you see": "/ju si/",
+    "expand": "/ɪkˈspænd/",
+    "accomplish": "/əˈkɑmplɪʃ/",
+    "always wanted to": "/ˈɔlweɪz ˈwɑntɪd tə/",
+    "build": "/bɪld/",
+    "bring": "/brɪŋ/"
+  },
+  "chunks": {
+    "1": [
+      [
+        "Built for",
+        "過去分詞片語"
+      ],
+      [
+        "your hardest projects",
+        "對象"
+      ],
+      [
+        "across professional work and coding.",
+        "範圍"
+      ],
+      [
+        "It's our best visual model ever.",
+        "主詞＋連綴動詞＋最高級補語"
+      ],
+      [
+        "In fact,",
+        "轉折補充語"
+      ],
+      [
+        "everything you're seeing",
+        "主詞及修飾子句"
+      ],
+      [
+        "was created by GPT 6.3 Astra",
+        "被動述語"
+      ],
+      [
+        "using code and animation software.",
+        "方式分詞片語"
+      ]
+    ],
+    "2": [
+      [
+        "GPT 6.3 Astra",
+        "主詞"
+      ],
+      [
+        "excels at",
+        "述語"
+      ],
+      [
+        "solving complex problems",
+        "動名詞補語"
+      ],
+      [
+        "for businesses",
+        "服務對象"
+      ],
+      [
+        "from law to finance to data science.",
+        "範圍"
+      ]
+    ],
+    "3": [
+      [
+        "It's better at",
+        "主詞＋比較級補語"
+      ],
+      [
+        "keeping track of important details",
+        "第一個動名詞片語"
+      ],
+      [
+        "over long projects",
+        "時間範圍"
+      ],
+      [
+        "and connecting information",
+        "並列動名詞片語"
+      ],
+      [
+        "across different sources.",
+        "來源範圍"
+      ]
+    ],
+    "4": [
+      [
+        "It's also our best coding model ever,",
+        "主句"
+      ],
+      [
+        "especially for code migration and front-end development,",
+        "適用領域"
+      ],
+      [
+        "creating websites and apps",
+        "分詞片語"
+      ],
+      [
+        "that are as stylistically creative as they are functional.",
+        "關係子句及同級比較"
+      ]
+    ],
+    "5": [
+      [
+        "And for the first time ever,",
+        "連接詞及時間副詞片語"
+      ],
+      [
+        "the model is able to perceive",
+        "主詞及能力述語"
+      ],
+      [
+        "motion and sound natively",
+        "受詞及方式副詞"
+      ],
+      [
+        "simultaneously capturing",
+        "分詞補充動作"
+      ],
+      [
+        "what words alone can miss.",
+        "名詞子句"
+      ]
+    ],
+    "6": [
+      [
+        "Its multimodal capabilities",
+        "主詞"
+      ],
+      [
+        "combined with advances in coding and computer use",
+        "過去分詞修飾語"
+      ],
+      [
+        "mean",
+        "主要動詞"
+      ],
+      [
+        "it can bring your ideas to life",
+        "名詞子句"
+      ],
+      [
+        "more accurately and vividly than ever before.",
+        "比較級副詞片語"
+      ]
+    ],
+    "7": [
+      [
+        "GPT 6.3 Astra",
+        "主詞"
+      ],
+      [
+        "is also a better collaborator.",
+        "連綴動詞及補語"
+      ],
+      [
+        "It communicates clearly,",
+        "第一個並列述語"
+      ],
+      [
+        "uses your context effectively,",
+        "第二個並列述語"
+      ],
+      [
+        "and gets",
+        "第三個並列動詞"
+      ],
+      [
+        "what you need.",
+        "名詞子句"
+      ]
+    ],
+    "8": [
+      [
+        "It's also stronger at engineering mode,",
+        "主句及比較級補語"
+      ],
+      [
+        "turning ideas into detailed designs",
+        "分詞片語"
+      ],
+      [
+        "that you can continue to refine.",
+        "關係子句"
+      ]
+    ],
+    "9": [
+      [
+        "You see,",
+        "話語標記"
+      ],
+      [
+        "GPT 6.3 Astra",
+        "主詞"
+      ],
+      [
+        "expands",
+        "動詞"
+      ],
+      [
+        "what people can accomplish with AI.",
+        "名詞子句受詞"
+      ]
+    ],
+    "10": [
+      [
+        "It's where",
+        "主句及 where 引導語"
+      ],
+      [
+        "the things you know,",
+        "名詞片語及關係子句"
+      ],
+      [
+        "the things you've always wanted to build.",
+        "名詞片語及關係子句（原文未完足）"
+      ],
+      [
+        "Just bring your ideas.",
+        "祈使句"
+      ]
+    ]
+  },
+  "sourceUrl": "https://www.youtube.com/watch?v=DqJv5m-Tr6s"
+}
