@@ -1,0 +1,2025 @@
+{
+  "schema": "real-english-public-course-v1",
+  "id": "fngzqzll9kk",
+  "title": "聽證會英語｜華倫追問出口管制責任：你只坐在小孩桌嗎？",
+  "subtitle": "‘Do You Just Sit At The Kiddie Table?’: Warren Mercilessly Insults Howard Lutnick To His Face",
+  "videoId": "fNgZQzll9kk",
+  "category": "時事英語｜中級 B1–B2",
+  "rights": "公開利用權待人工確認；時間尚未核音",
+  "chapters": [
+    "誰主管對中出口管制？",
+    "從追問到引述：誰該負責？",
+    "黑名單、晶片許可與跨部會說法",
+    "小孩桌的反諷與團隊分工",
+    "企業自律和政府執法有何不同？",
+    "實體清單的效力與最後答辯"
+  ],
+  "speakers": {
+    "W": "Elizabeth Warren（美國聯邦參議員）",
+    "L": "Howard Lutnick（美國商務部長）",
+    "?": "講者待確認"
+  },
+  "lesson": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 15,
+      "speaker": "W",
+      "chapter": 0,
+      "en": "Thank you very much, Mr. Chairman. I just want to reiterate something important that the chairman said right at the beginning, and that is that Republicans and Democrats on this committee are trying to get the bottom of a massive national security scandal.",
+      "zh": "非常感謝您，主席先生。我想重申主席一開始就說過的一個重點。我們委員會裡的共和黨和民主黨議員都在設法查清這起重大國安醜聞的真相。",
+      "words": [
+        [
+          "reiterate",
+          "重申"
+        ],
+        [
+          "committee",
+          "委員會"
+        ],
+        [
+          "scandal",
+          "醜聞"
+        ]
+      ],
+      "grammar": "第一個 that 引導關係子句，說明主席說過什麼。that is that 中，前一個 that 指剛提到的重點，後一個引出具體內容。",
+      "note": "2026 年 12 月 17 日美國參議院銀行委員會聽證會。全課英文照錄來稿，譯文中的質疑與答辯代表各自立場。字幕的 get the bottom of 少了 to，慣用語為 get to the bottom of。"
+    },
+    {
+      "id": 2,
+      "start": 15,
+      "end": 31.17,
+      "speaker": "W",
+      "chapter": 0,
+      "en": "And it is a massive scandal because under your watch, China's military got its hands on billions of dollars worth of advanced chips. And that puts our security at risk.",
+      "zh": "之所以說這是重大醜聞，是因為在您任內，中國軍方取得了價值數十億美元的先進晶片。這讓我們的國家安全面臨風險。",
+      "words": [
+        [
+          "under your watch",
+          "在您主責期間"
+        ],
+        [
+          "got its hands on",
+          "弄到、取得"
+        ],
+        [
+          "at risk",
+          "面臨風險"
+        ]
+      ],
+      "grammar": "because 引出理由。第二句的 that 指軍方取得晶片這件事，put 加受詞再接 at risk，說明誰或什麼受到威脅。",
+      "note": "時間暫估（終點）。自測：its hands 中的 its 指誰？答案：中國軍方。解析：主詞是 China’s military，整個片語表示取得晶片。"
+    },
+    {
+      "id": 3,
+      "start": 31.17,
+      "end": 46.38,
+      "speaker": "W",
+      "chapter": 0,
+      "en": "So I have a question, Secretary Ludneck, and I just like to clarify this. Yes or no? Do you agree that the Department of Commerce is the primary federal agency responsible for managing export controls?",
+      "zh": "所以我有個問題，Lutnick 部長。我只想把這點弄清楚。是還是不是？您是否同意，商務部是負責管理出口管制的主要聯邦機關？",
+      "words": [
+        [
+          "clarify",
+          "釐清"
+        ],
+        [
+          "primary",
+          "主要的"
+        ],
+        [
+          "federal agency",
+          "聯邦機關"
+        ]
+      ],
+      "grammar": "Do you agree 後的 that 引出要對方確認的命題。responsible for 修飾 agency，介系詞 for 後用動名詞 managing。",
+      "note": "時間暫估（起點、終點）。字幕的 Secretary Ludneck 指美國商務部長 Howard Lutnick。問題問的是主管機關，接下來的回答談對中政策分工。字幕 I just like 在參議院紀錄中為 I’d just like，表示委婉提出要求。"
+    },
+    {
+      "id": 4,
+      "start": 46.38,
+      "end": 49.62,
+      "speaker": "L",
+      "chapter": 0,
+      "en": "With respect to China, the president said",
+      "zh": "至於中國，總統說……",
+      "words": [
+        [
+          "with respect to",
+          "關於、就……而言"
+        ]
+      ],
+      "grammar": "with respect to 後接名詞，用來限定回答範圍。the president said 引出轉述，但此處發言中斷。",
+      "note": "時間暫估（起點、終點）。參議院紀錄在總統的稱謂處中斷，字幕多出 said，確切斷點待確認。"
+    },
+    {
+      "id": 5,
+      "start": 49.62,
+      "end": 51,
+      "speaker": "W",
+      "chapter": 0,
+      "en": "yes or no.",
+      "zh": "是還是不是？",
+      "words": [
+        [
+          "yes or no",
+          "是或不是"
+        ]
+      ],
+      "grammar": "用 or 連接兩個選項，省略已經問過的完整問題，催促對方直接回答。",
+      "note": "時間暫估（起點）。字幕把追問接在 said 後。依聽證會逐字稿分開，問句標點只在譯文呈現。"
+    },
+    {
+      "id": 6,
+      "start": 51,
+      "end": 69.64,
+      "speaker": "L",
+      "chapter": 0,
+      "en": "The president of the United States said the China trade team led by secretary Bessant would be charge of China export control policy and I am an implement. He was in charge and ambassador Greer in charge of export control policy given to them directly by the president of United States.",
+      "zh": "美國總統說，對中出口管制政策由財政部長 Bessent 領導的對中貿易團隊負責，我負責執行。Bessent 部長和 Greer 大使負責這項政策，這是美國總統直接交給他們的任務。",
+      "words": [
+        [
+          "trade team",
+          "貿易談判團隊"
+        ],
+        [
+          "led by",
+          "由……領導"
+        ],
+        [
+          "directly",
+          "直接地"
+        ]
+      ],
+      "grammar": "led by 是過去分詞片語，修飾 team。先略過這段，就能看清 said 後面談的是哪個團隊負責哪項政策。",
+      "note": "時間暫估（終點）。Bessant 指財政部長 Scott Bessent。Jamieson Greer 是美國貿易代表。字幕 would be charge of 在參議院紀錄中為 would be charged with（受命負責），implement 應理解為 implementer。自測：部長把自己定位為決策者還是執行者？答案：執行者。解析：他把政策決策歸給貿易團隊。"
+    },
+    {
+      "id": 7,
+      "start": 69.64,
+      "end": 83.24,
+      "speaker": "W",
+      "chapter": 1,
+      "en": "many many words but you can't add up just what the law itself says that commerce is the primary agency responsible and the reason I'm asking that was shown just in the answer you gave",
+      "zh": "說了這麼多，您卻連法律明文規定的重點都說不清楚，也就是商務部負主要責任。您剛才的回答，正好說明了我為什麼要這樣問。",
+      "words": [
+        [
+          "itself",
+          "本身，用於強調"
+        ],
+        [
+          "responsible",
+          "負有責任的"
+        ],
+        [
+          "reason",
+          "原因"
+        ]
+      ],
+      "grammar": "what the law itself says 作前面動詞的受詞。the reason 後的 I'm asking that 修飾 reason，主句的被動動詞是 was shown。",
+      "note": "時間暫估（起點、終點）。參議院紀錄同樣使用 add up，此處依上下文譯為把話說清楚。這是 Warren 對法律責任的主張。"
+    },
+    {
+      "id": 8,
+      "start": 83.24,
+      "end": 95.75,
+      "speaker": "W",
+      "chapter": 1,
+      "en": "we've been sitting here for nearly three hours we have asked you questions about what you have been doing because it's an investigation we got to get people in here see what each one of them has been doing",
+      "zh": "我們坐在這裡已經快要三個小時了。我們一直問您都做了些什麼，因為這是場調查。我們得把人請到這裡來，看看每個人這段時間都在做什麼。",
+      "words": [
+        [
+          "nearly",
+          "將近"
+        ],
+        [
+          "investigation",
+          "調查"
+        ],
+        [
+          "each one of them",
+          "他們每一個人"
+        ]
+      ],
+      "grammar": "have been sitting 用現在完成進行式，表示從稍早持續到現在。兩處 what 引導間接問句，主詞都排在助動詞前面。",
+      "note": "時間暫估（起點、終點）。將近三小時是對整場聽證會時長的描述，並非本片播放時間。"
+    },
+    {
+      "id": 9,
+      "start": 95.75,
+      "end": 106,
+      "speaker": "W",
+      "chapter": 1,
+      "en": "what have you been doing in your job over the last two years and your response has been to whine and complain. You've said that the questions are mean.",
+      "zh": "過去兩年，您在這個職位上究竟做了什麼？而您的回應就是發牢騷、抱怨。您說這些問題很刻薄。",
+      "words": [
+        [
+          "over the last two years",
+          "過去兩年來"
+        ],
+        [
+          "whine",
+          "發牢騷"
+        ],
+        [
+          "mean",
+          "刻薄的"
+        ]
+      ],
+      "grammar": "直接問句把 have 放在 you 前，和上一段的間接問句比較。has been 後接不定詞，說明回應的內容，whine 和 complain 共用 to。",
+      "note": "時間暫估（起點）。"
+    },
+    {
+      "id": 10,
+      "start": 106,
+      "end": 123.5,
+      "speaker": "W",
+      "chapter": 1,
+      "en": "You've pointed uh fingers at everyone else in the administration, including President Trump, saying they are all responsible for your failures. You even said, quote, \"The fact that you're blaming me for it seems patently unfair.\"",
+      "zh": "您把矛頭指向政府裡的其他所有人，包括川普總統，說他們都該為您的失敗負責。您甚至說過，我引用您的原話：「您為此責怪我，顯然很不公平。」",
+      "words": [
+        [
+          "pointed",
+          "指向（與 fingers at 連用表示指責）"
+        ],
+        [
+          "administration",
+          "政府團隊"
+        ],
+        [
+          "patently",
+          "顯然地"
+        ]
+      ],
+      "grammar": "saying 補充指出別人時說了什麼。引言裡的主詞是 The fact 加上整個 that 子句，因此動詞用單數 seems。",
+      "note": "時間暫估（終點）。point fingers at 表示指責。引號內是 Warren 引述對方先前的發言，me 指被她引用的部長。"
+    },
+    {
+      "id": 11,
+      "start": 123.5,
+      "end": 133.68,
+      "speaker": "W",
+      "chapter": 2,
+      "en": "But here's what you did. You did. You delayed the affiliates rule cracking down on Chinese subsidiaries trying to get chips.",
+      "zh": "可是來看看您做了什麼。您做的事……您延後實施關係企業規則，這項規則要嚴查試圖取得晶片的中國子公司。",
+      "words": [
+        [
+          "delayed",
+          "延後實施"
+        ],
+        [
+          "cracking down on",
+          "嚴加查緝"
+        ],
+        [
+          "subsidiaries",
+          "子公司"
+        ]
+      ],
+      "grammar": "here's what you did 用 what 子句預告下文。cracking down on 修飾 rule，trying to get chips 則修飾 subsidiaries，兩個分詞片語各有不同的修飾對象。",
+      "note": "時間暫估（起點、終點）。"
+    },
+    {
+      "id": 12,
+      "start": 133.68,
+      "end": 145.42,
+      "speaker": "W",
+      "chapter": 2,
+      "en": "And here's what you told Senator Tillis and Secretary Rickettts was responsible. You said the trade team, which is made up of Secretary Besson and Ambassador Gre Greer.",
+      "zh": "那麼，您告訴 Tillis 參議員和 Ricketts 參議員，該由誰負責？您說是貿易團隊，也就是由 Bessent 部長和 Greer 大使組成的團隊。",
+      "words": [
+        [
+          "is made up of",
+          "由……組成"
+        ],
+        [
+          "ambassador",
+          "大使"
+        ]
+      ],
+      "grammar": "which 接在逗號後，補充說明 trade team 的組成。is made up of 從團隊說到成員，主詞 team 是單數。",
+      "note": "時間暫估（起點、終點）。參議院紀錄將此處整理為詢問負責人。Thom Tillis 和 Pete Ricketts 均為參議員。Besson 指 Bessent，Gre Greer 為重起。這兩句都是 Warren 轉述。"
+    },
+    {
+      "id": 13,
+      "start": 145.42,
+      "end": 156.5,
+      "speaker": "W",
+      "chapter": 2,
+      "en": "You delayed putting mega speed on the government's blacklist for months. Secretary Bessant said so himself, but you told me that Bessant was wrong.",
+      "zh": "您把 Megaspeed 列入政府黑名單的事拖了好幾個月。Bessent 部長自己就是這麼說的，您卻告訴我，Bessent 說錯了。",
+      "words": [
+        [
+          "blacklist",
+          "黑名單"
+        ],
+        [
+          "for months",
+          "長達數月"
+        ],
+        [
+          "himself",
+          "他本人"
+        ]
+      ],
+      "grammar": "delay 後接動名詞 putting，表示延後某個行動。said so 的 so 代替前述說法，himself 強調是本人說的。",
+      "note": "時間暫估（起點、終點）。字幕的 mega speed 和 Bessant 分別指 Megaspeed、Bessent。數月是說話者概述，確切起訖日待確認。"
+    },
+    {
+      "id": 14,
+      "start": 156.5,
+      "end": 173,
+      "speaker": "W",
+      "chapter": 2,
+      "en": "You authorized the sale of advanced H200 chips to China. You told Secretary Tillis that this was something quote oh the president was positive for. You also said the departments of defense and energy quote also approved the licenses.",
+      "zh": "您批准把先進的 H200 晶片賣到中國。您告訴 Tillis 參議員，這件事，呃，用您的話來說，「總統是支持的」。您也說國防部和能源部「同樣批准了這些許可證」。",
+      "words": [
+        [
+          "authorized",
+          "核准"
+        ],
+        [
+          "approved",
+          "批准"
+        ],
+        [
+          "licenses",
+          "許可證"
+        ]
+      ],
+      "grammar": "authorize 後接名詞 sale 表示批准交易。told 後先接受話者，再用 that 引出內容。quote 提醒聽者後面將引用說過的話。",
+      "note": "時間暫估（起點）。Secretary Tillis 依參議院紀錄更正為 Tillis 參議員。positive for 是此處的口語原文，譯文依上下文表達支持。"
+    },
+    {
+      "id": 15,
+      "start": 173,
+      "end": 187.65,
+      "speaker": "W",
+      "chapter": 2,
+      "en": "You told Senator Cortez Masto in reference to your approving H200 licenses for all four companies on the Pentagon's Chinese military list that the Pentagon quote saw the license. We worked together as a team.",
+      "zh": "五角大廈中國軍事企業名單上的那四家公司，您全都核發了 H200 許可證。談到這件事時，您告訴 Cortez Masto 參議員，五角大廈「看過許可證。我們是以團隊方式合作的」。",
+      "words": [
+        [
+          "in reference to",
+          "談到、關於"
+        ],
+        [
+          "military",
+          "軍事的"
+        ],
+        [
+          "as a team",
+          "以團隊方式"
+        ]
+      ],
+      "grammar": "先讀 You told … that …，再放回 in reference to 引出的長片語。your approving 裡的 your 點明核准這個動作由誰執行。",
+      "note": "時間暫估（終點）。Catherine Cortez Masto 是參議員。參議院文字紀錄用 work，固定字幕用 worked，時態待確認。自測：saw the license 能否單獨證明已核准？答案：不能。解析：saw 只表示看過，上一段的 approved 才表示批准。"
+    },
+    {
+      "id": 16,
+      "start": 187.65,
+      "end": 206,
+      "speaker": "W",
+      "chapter": 2,
+      "en": "And you said the State Department was touting your department's work to crack down on chip smuggling to China when in fact the State Department's own cable warned quote no US export control enforcement. No fear.",
+      "zh": "您還說，國務院大力稱讚貴部打擊晶片走私到中國的工作，然而國務院自己的電報卻警告：「美國不執行出口管制，就沒人會怕。」",
+      "words": [
+        [
+          "touting",
+          "大力宣揚"
+        ],
+        [
+          "when in fact",
+          "然而事實上"
+        ],
+        [
+          "cable",
+          "外交電報"
+        ],
+        [
+          "enforcement",
+          "執法"
+        ]
+      ],
+      "grammar": "was touting 是過去進行式，描述當時的宣傳。when in fact 在這裡引出與前述說法相反的資訊。引言後半省去了主詞和動詞，語氣簡短有力。",
+      "note": "時間暫估（起點）。電報內容為 Warren 當場引述，未取得電報原件，原件措辭待確認。"
+    },
+    {
+      "id": 17,
+      "start": 206,
+      "end": 215.04,
+      "speaker": "W",
+      "chapter": 3,
+      "en": "So obviously it's inconsistent. So let me ask you a second question. You keep saying that the administration works as a team.",
+      "zh": "所以，這顯然前後不一致。那我再問您第二個問題。您一直說，政府是以團隊方式運作的。",
+      "words": [
+        [
+          "inconsistent",
+          "前後不一致的"
+        ],
+        [
+          "keep saying",
+          "反覆說"
+        ]
+      ],
+      "grammar": "let me 後用原形動詞 ask，用於轉換提問方向。keep 後接 saying，強調同樣的說法一再出現。",
+      "note": "時間暫估（終點）。"
+    },
+    {
+      "id": 18,
+      "start": 215.04,
+      "end": 227,
+      "speaker": "W",
+      "chapter": 3,
+      "en": "Are you on that team? Are you responsible for anything that that team does or do you just sit at the kitty table?",
+      "zh": "您算是這個團隊的一員嗎？這個團隊做的事，有哪一件是您要負責的？還是您只能坐在小孩那一桌？",
+      "words": [
+        [
+          "on that team",
+          "是那個團隊的一員"
+        ],
+        [
+          "responsible for",
+          "為……負責"
+        ]
+      ],
+      "grammar": "anything 後第一個 that 引導關係子句，第二個 that 是限定詞，指「那個團隊」。or 連接兩個選項，後一個用反諷質疑對方有沒有決策權。",
+      "note": "時間暫估（起點）。固定字幕寫 kitty table，影片標題和參議院紀錄均作 kiddie table（小孩桌）。自測：她在詢問座位安排嗎？答案：沒有。解析：前兩問談的是團隊成員和責任，小孩桌暗指無權參與重要決定。"
+    },
+    {
+      "id": 19,
+      "start": 227,
+      "end": 234.86,
+      "speaker": "L",
+      "chapter": 3,
+      "en": "With respect to Chinese export, China related export control policy. I am a coordinator and implement. The president of United States,",
+      "zh": "關於中國出口……關於對中出口管制政策，我負責協調和執行。美國總統……",
+      "words": [
+        [
+          "coordinator",
+          "協調人"
+        ],
+        [
+          "policy",
+          "政策"
+        ]
+      ],
+      "grammar": "前面先用 With respect to 限定話題，說到一半改用更精確的說法。I am 後的名詞用來交代自己的角色。",
+      "note": "時間暫估（終點）。同第 6 段，implement 依美聯社報導解為 implementer。回答說明分工，沒有逐項回答責任問題。"
+    },
+    {
+      "id": 20,
+      "start": 234.86,
+      "end": 236,
+      "speaker": "W",
+      "chapter": 3,
+      "en": "you're just the hostess.",
+      "zh": "所以您只是負責招待的女主人囉？",
+      "words": [
+        [
+          "hostess",
+          "負責接待的女主人"
+        ]
+      ],
+      "grammar": "just 放在名詞片語前，把對方的角色縮小為接待工作，用來反諷對方不做決策。",
+      "note": "時間暫估（起點）。延續小孩桌的比喻。這裡是譏諷，並非正式職稱。"
+    },
+    {
+      "id": 21,
+      "start": 236,
+      "end": 241.33,
+      "speaker": "L",
+      "chapter": 3,
+      "en": "The president runs it and the trade team makes decisions. They chose",
+      "zh": "由總統主導，貿易團隊做決定。他們選了……",
+      "words": [
+        [
+          "runs",
+          "主導、掌管"
+        ],
+        [
+          "makes decisions",
+          "做決定"
+        ]
+      ],
+      "grammar": "and 並列兩個主詞不同的子句。runs 在這裡表示主導事務，makes decisions 表示做決策。They 指前面談到的團隊成員，chose 後的受詞未說完。",
+      "note": "時間暫估（終點）。"
+    },
+    {
+      "id": 22,
+      "start": 241.33,
+      "end": 244,
+      "speaker": "W",
+      "chapter": 3,
+      "en": "and and you provide the refreshments.",
+      "zh": "那、那您就負責提供茶點嗎？",
+      "words": [
+        [
+          "provide",
+          "提供"
+        ],
+        [
+          "refreshments",
+          "茶點、飲料"
+        ]
+      ],
+      "grammar": "重複 and 後換成 you 作主詞。參議院紀錄把這句標成問句，用直述句語序反問，延續接待客人的比喻。",
+      "note": "時間暫估（起點）。依參議院紀錄，前段的 They chose 由 Lutnick 說，Warren 接著以茶點呼應 hostess。"
+    },
+    {
+      "id": 23,
+      "start": 244,
+      "end": 249.8,
+      "speaker": "L",
+      "chapter": 3,
+      "en": "I am a coordinating member of the team. I did the Taiwan deal. I did the Japan deal.",
+      "zh": "我是團隊裡負責協調的成員。台灣的協議是我談的。日本的協議也是我談的。",
+      "words": [
+        [
+          "coordinating",
+          "負責協調的"
+        ],
+        [
+          "deal",
+          "協議"
+        ]
+      ],
+      "grammar": "coordinating 修飾 member，交代分工。接著反覆用 I did 加上不同協議，藉由具體例子強調親自參與。",
+      "note": "時間暫估（終點）。"
+    },
+    {
+      "id": 24,
+      "start": 249.8,
+      "end": 254,
+      "speaker": "L",
+      "chapter": 3,
+      "en": "I did the Korea deal. I did the Europe deal. I did the UK deal.",
+      "zh": "韓國的協議是我談的。歐洲的協議是我談的。英國的協議也是我談的。",
+      "words": [
+        [
+          "did",
+          "經手、負責談成"
+        ],
+        [
+          "deal",
+          "協議"
+        ]
+      ],
+      "grammar": "三句共用 I did the … deal 的句型，只換地名。這種排比讓聽者把注意力放在列舉的項目上。",
+      "note": "時間暫估（起點）。這是部長列舉自己參與的協議。Europe 依原詞譯為歐洲，未自行指定締約機構。"
+    },
+    {
+      "id": 25,
+      "start": 254,
+      "end": 258.26,
+      "speaker": "W",
+      "chapter": 4,
+      "en": "So if it turns out it was But you didn't have any responsibility otherwise",
+      "zh": "所以，結果好的話，功勞就是您的，否則您就一點責任都沒有嗎？",
+      "words": [
+        [
+          "turns out",
+          "結果是"
+        ],
+        [
+          "otherwise",
+          "除此之外"
+        ]
+      ],
+      "grammar": "if 引出條件，otherwise 指結果不如預期的情況。But 把好的結果和其他結果拿來對照。",
+      "note": "時間暫估（終點）。字幕在 turns out 與 it was 附近缺字。譯文依參議院紀錄補足反問的對比，原片換人秒數待確認。"
+    },
+    {
+      "id": 26,
+      "start": 258.26,
+      "end": 268.64,
+      "speaker": "L",
+      "chapter": 4,
+      "en": "by the trade team. It was given to them by President Trump at the end of April 2025 and I support them and they've done a job negotiating with China.",
+      "zh": "但對中貿易協議由貿易團隊負責。川普總統在 2025 年 4 月底把這項任務交給他們。我支持他們，他們也承擔了與中國談判的工作。",
+      "words": [
+        [
+          "at the end of",
+          "在……末尾"
+        ],
+        [
+          "support",
+          "支持"
+        ],
+        [
+          "negotiating with",
+          "與……談判"
+        ]
+      ],
+      "grammar": "It was given to them 是被動式。to them 指接受任務的一方，by 後面指出交付任務的人，at the end of 補上時間。",
+      "note": "時間暫估（起點、終點）。日期為 Lutnick 在聽證會上的說法。開頭依參議院紀錄補足所指的協議，確切授權日待確認。自測：them 指誰？答案：貿易團隊成員。解析：前文提到 trade team，by 後的總統是交付任務的人。"
+    },
+    {
+      "id": 27,
+      "start": 268.64,
+      "end": 281,
+      "speaker": "W",
+      "chapter": 4,
+      "en": "problem we've got today. Your testimony today under her oath has blamed the president, blamed Secretary Bessant, blamed Secretary Rubio, blamed Secretary Hegsth, and has blamed Ambassador Greer.",
+      "zh": "……這就是我們今天面臨的問題。您今天宣誓作證時，把責任推給總統、Bessent 部長、Rubio 部長、Hegseth 部長和 Greer 大使。",
+      "words": [
+        [
+          "testimony",
+          "證詞"
+        ],
+        [
+          "oath",
+          "宣誓、誓言"
+        ],
+        [
+          "blamed",
+          "把責任歸給"
+        ]
+      ],
+      "grammar": "主詞是 Your testimony。連續重複 blamed，讓每一位被點名的人都受到強調。最後的 and has blamed 收束列舉。",
+      "note": "時間暫估（起點）。依聽證會紀錄，under her oath 此處為 under oath（宣誓後），Bessant、Hegsth 分別指 Bessent、Hegseth。責任歸屬是 Warren 對證詞的評價。"
+    },
+    {
+      "id": 28,
+      "start": 281,
+      "end": 300.2,
+      "speaker": "W",
+      "chapter": 4,
+      "en": "I want to know if you have any responsibility for the fact that we have seen industrialcale advanced chip diversion to China, not everybody else. We're here to ask you those questions, the commerce secretary, and whether or not you just sit around your office while other people do your job for you.",
+      "zh": "我們看到先進晶片被大規模轉運到中國。我想知道您對此有沒有責任。我問的是您，別老提其他人。我們今天是要向您這位商務部長問清楚，也要問您，是不是別人在替您工作，您自己卻坐在辦公室裡無所事事？",
+      "words": [
+        [
+          "diversion",
+          "轉往非原定目的地"
+        ],
+        [
+          "whether or not",
+          "是否"
+        ],
+        [
+          "sit around",
+          "閒坐、無所事事"
+        ]
+      ],
+      "grammar": "know 後的 if 和 ask 後的 whether or not 都引導「是否」問句，使用主詞在動詞前的語序。while 對照同時發生的兩種行為。",
+      "note": "時間暫估（終點）。industrialcale 依逐字稿讀作 industrial-scale，表示規模龐大。轉運情節是質詢者的說法。"
+    },
+    {
+      "id": 29,
+      "start": 300.2,
+      "end": 319.89,
+      "speaker": "W",
+      "chapter": 4,
+      "en": "You seem incredibly ignorant about what your own agency is responsible for and what it is doing, particularly on national security. You testified today that at best you sat around waiting for someone else to suggest putting mega speed on the blacklist for chip sales.",
+      "zh": "您似乎非常不了解自己的機關負責什麼、正在做什麼，尤其是在國安方面。您今天作證時說，往好處想，您也只是坐等別人建議把 Megaspeed 列入晶片銷售黑名單。",
+      "words": [
+        [
+          "ignorant about",
+          "不了解"
+        ],
+        [
+          "at best",
+          "往好處說、充其量"
+        ],
+        [
+          "testified",
+          "作證"
+        ]
+      ],
+      "grammar": "about 後並列兩個 what 子句，分別談職責和行動。wait for someone to do something 表示等某人採取行動，這裡 suggest 後再用動名詞 putting。",
+      "note": "時間暫估（起點、終點）。at best 帶有批評意味。此段是 Warren 概述她對證詞的理解。"
+    },
+    {
+      "id": 30,
+      "start": 319.89,
+      "end": 338.1,
+      "speaker": "W",
+      "chapter": 4,
+      "en": "About 10 different senators have told you that Nvidia's private decision not to sell chips to Megape is completely different from the commerce department doing its job and blocking any chip sales to Mega Speed under criminal penalties.",
+      "zh": "大約有十位參議員跟您說過，輝達自行決定不把晶片賣給 Megaspeed，和商務部履行職責、以刑罰為後盾禁止任何人向 Megaspeed 銷售晶片，是完全不同的兩件事。",
+      "words": [
+        [
+          "private decision",
+          "企業自行做的決定"
+        ],
+        [
+          "different from",
+          "與……不同"
+        ],
+        [
+          "criminal penalties",
+          "刑事處罰"
+        ]
+      ],
+      "grammar": "先抓出 A is completely different from B。A 的核心是 decision，後面用不定詞交代決定的內容。B 裡的 doing 和 blocking 並列，描述商務部的兩個動作。",
+      "note": "時間暫估（起點、終點）。Megape、Mega Speed 均依聽證會紀錄指 Megaspeed。自測：兩種做法的差別在哪裡？答案：一項是企業自己不賣，另一項是政府以刑罰約束銷售行為。解析：private decision 和 criminal penalties 點出性質不同。"
+    },
+    {
+      "id": 31,
+      "start": 338.1,
+      "end": 350.62,
+      "speaker": "W",
+      "chapter": 4,
+      "en": "But over and over, you keep repeating the same lie that the Commerce Department has no responsibility to enforce the law if you get a pinky promise from a CEO not to let these chips go to China.",
+      "zh": "可是您一再重複同一個謊言，說只要執行長跟您打個勾勾，保證不讓這些晶片流到中國，商務部就沒有執法責任。",
+      "words": [
+        [
+          "over and over",
+          "一再地"
+        ],
+        [
+          "enforce the law",
+          "執法"
+        ],
+        [
+          "pinky promise",
+          "打勾勾的承諾"
+        ]
+      ],
+      "grammar": "that 後面交代 lie 的內容。if 引出條件，not to let 說明承諾不做的事。let 後面接受詞 these chips 和原形動詞 go。",
+      "note": "時間暫估（起點、終點）。pinky promise 原指勾小指做約定。Warren 藉此質疑口頭保證的效力，並非描述真的勾了手指。"
+    },
+    {
+      "id": 32,
+      "start": 350.62,
+      "end": 369.1,
+      "speaker": "W",
+      "chapter": 4,
+      "en": "I just want to say, do you think it is really acceptable for the Secretary of Commerce to have no idea how the export control laws work and to have no idea whether his own agency is enforcing that law in the middle of the biggest national security scandal in decades?",
+      "zh": "我只想問，身為商務部長，完全不知道出口管制法怎麼運作，也不知道在數十年來最大的國安醜聞當中，自己的機關到底有沒有執行這項法律，您覺得這樣真的可以接受嗎？",
+      "words": [
+        [
+          "acceptable",
+          "可以接受的"
+        ],
+        [
+          "have no idea",
+          "完全不知道"
+        ],
+        [
+          "in decades",
+          "數十年來"
+        ]
+      ],
+      "grammar": "it 是形式主詞，真正要評價的是後面兩個並列的 to have no idea。how 問運作方式，whether 問有沒有執行，兩者不能互換。",
+      "note": "時間暫估（起點、終點）。自測：哪個詞引出可用是或否回答的問題？答案：whether。解析：問題是機關有沒有執法，how 則要求說明運作方式。"
+    },
+    {
+      "id": 33,
+      "start": 369.1,
+      "end": 382,
+      "speaker": "W",
+      "chapter": 4,
+      "en": "I agree with Secretary Kennedy. You seem to be a liability to our national security and I do not understand why you are still Secretary of Commerce. I am very glad this is an ongoing investment.",
+      "zh": "我同意 Kennedy 參議員的看法。您似乎已經成了國家安全的負擔，我不明白您為什麼還在當商務部長。我很高興這項調查還在進行。",
+      "words": [
+        [
+          "agree with",
+          "同意……的看法"
+        ],
+        [
+          "a liability",
+          "一項負擔、隱患"
+        ],
+        [
+          "ongoing",
+          "仍在進行的"
+        ]
+      ],
+      "grammar": "a liability to 表示對某人或某事造成負擔或威脅。why you are still … 是 understand 的受詞，間接問句用 you are 的語序。",
+      "note": "時間暫估（起點）。John Kennedy 為參議員。依公開問答紀錄，末尾指 ongoing investigation（持續中的調查）。字幕 investment 本義是投資，不宜學成調查。"
+    },
+    {
+      "id": 34,
+      "start": 382,
+      "end": 396.09,
+      "speaker": "L",
+      "chapter": 5,
+      "en": "The entity list is one company in one name and it's ineffective. So any company can just create another entity and another entity and another entity and a corporate lawyer can do it in five minutes.",
+      "zh": "實體清單只列一家公司的一個名稱，這樣沒有效用。任何公司都能另外成立一個實體，再成立一個、再一個，企業律師五分鐘就能辦到。",
+      "words": [
+        [
+          "entity list",
+          "實體清單"
+        ],
+        [
+          "ineffective",
+          "沒有效用的"
+        ],
+        [
+          "corporate lawyer",
+          "企業律師"
+        ]
+      ],
+      "grammar": "any 加單數名詞 company 表示任何一家公司。another entity 重複三次，強調這個做法可以反覆進行。do it 指前面的成立新實體。",
+      "note": "時間暫估（終點）。「五分鐘」是 Lutnick 舉例時的說法，表示手續在他看來很快。"
+    },
+    {
+      "id": 35,
+      "start": 396.09,
+      "end": 402.29,
+      "speaker": "L",
+      "chapter": 5,
+      "en": "And the answer is Nvidia must enforce its own rules. The entity list needs to happen",
+      "zh": "所以，解決辦法是輝達必須執行自己的規定。實體清單還需要納入關係企業條款……",
+      "words": [
+        [
+          "enforce",
+          "落實、執行"
+        ],
+        [
+          "its own rules",
+          "它自己的規定"
+        ]
+      ],
+      "grammar": "The answer is 後面接完整子句說明解法。must 後面用原形動詞 enforce，own 強調是輝達自己的規定。",
+      "note": "時間暫估（起點、終點）。字幕在 happen 前後有缺漏。依參議院紀錄，Lutnick 主張清單要有關係企業條款，接著由 Warren 反駁。譯文補足原意，精確換人秒數待確認。"
+    },
+    {
+      "id": 36,
+      "start": 402.29,
+      "end": 415,
+      "speaker": "W",
+      "chapter": 5,
+      "en": "does not have the legal responsibility. You do. And if you're telling me it is too hard for you, If this job is too hard for you, why don't you move over and let somebody take the job and do it?",
+      "zh": "輝達沒有這項法律責任。您才有。要是您告訴我這對您來說太難了，要是這份工作對您來說太難了，何不讓位，讓別人接手去做呢？",
+      "words": [
+        [
+          "legal responsibility",
+          "法律責任"
+        ],
+        [
+          "move over",
+          "讓位"
+        ],
+        [
+          "take the job",
+          "接下工作"
+        ]
+      ],
+      "grammar": "You do 的 do 代替前面的 have the legal responsibility。if 子句重起後，why don't you 接原形動詞提出帶有挑戰意味的建議。somebody 是 let 的受詞，也是 take 和 do 這兩個動作的執行者。",
+      "note": "時間暫估（起點）。句首欠缺的主詞依參議院紀錄為輝達。固定字幕略去部長插話，紀錄中他主張雙方都有責任。自測：You do 是同意前一句嗎？答案：不是。解析：Warren 把主詞換成 you，主張應由部長承擔責任。這是她的主張。"
+    },
+    {
+      "id": 37,
+      "start": 415,
+      "end": null,
+      "speaker": "L",
+      "chapter": 5,
+      "en": "Right. That's just false.",
+      "zh": "不對。這根本不是真的。",
+      "words": [
+        [
+          "false",
+          "不正確的"
+        ]
+      ],
+      "grammar": "That's 是 That is 的縮寫。just 在形容詞 false 前加強否定語氣，表示直接反駁前面的說法。",
+      "note": "字幕首句只剩 Right.，參議院紀錄為 That’s not right.，譯文依紀錄恢復否定。末筆字幕結束時間待確認。"
+    }
+  ],
+  "ipa": {
+    "reiterate": "/riˈɪtəˌreɪt/",
+    "committee": "/kəˈmɪti/",
+    "scandal": "/ˈskændəl/",
+    "under your watch": "/ˈʌndɚ jʊr wɑtʃ/",
+    "got its hands on": "/ɡɑt ɪts hændz ɑn/",
+    "at risk": "/æt rɪsk/",
+    "clarify": "/ˈklærəˌfaɪ/",
+    "primary": "/ˈpraɪˌmɛri/",
+    "federal agency": "/ˈfɛdərəl ˈeɪdʒənsi/",
+    "with respect to": "/wɪð rɪˈspɛkt tə/",
+    "yes or no": "/jɛs ɔr noʊ/",
+    "trade team": "/treɪd tim/",
+    "led by": "/lɛd baɪ/",
+    "directly": "/dəˈrɛktli/",
+    "itself": "/ɪtˈsɛlf/",
+    "responsible": "/rɪˈspɑnsəbəl/",
+    "reason": "/ˈrizən/",
+    "nearly": "/ˈnɪrli/",
+    "investigation": "/ɪnˌvɛstəˈɡeɪʃən/",
+    "each one of them": "/itʃ wʌn əv ðɛm/",
+    "over the last two years": "/ˈoʊvɚ ðə læst tu jɪrz/",
+    "whine": "/waɪn/",
+    "mean": "/min/",
+    "pointed": "/ˈpɔɪntɪd/",
+    "administration": "/ədˌmɪnəˈstreɪʃən/",
+    "patently": "/ˈpeɪtəntli/",
+    "delayed": "/dɪˈleɪd/",
+    "cracking down on": "/ˈkrækɪŋ daʊn ɑn/",
+    "subsidiaries": "/səbˈsɪdiˌɛriz/",
+    "is made up of": "/ɪz meɪd ʌp əv/",
+    "ambassador": "/æmˈbæsədɚ/",
+    "blacklist": "/ˈblækˌlɪst/",
+    "for months": "/fɚ mʌnθs/",
+    "himself": "/hɪmˈsɛlf/",
+    "authorized": "/ˈɔθəˌraɪzd/",
+    "approved": "/əˈpruvd/",
+    "licenses": "/ˈlaɪsənsɪz/",
+    "in reference to": "/ɪn ˈrɛfərəns tə/",
+    "military": "/ˈmɪləˌtɛri/",
+    "as a team": "/æz ə tim/",
+    "touting": "/ˈtaʊtɪŋ/",
+    "when in fact": "/wɛn ɪn fækt/",
+    "cable": "/ˈkeɪbəl/",
+    "enforcement": "/ɪnˈfɔrsmənt/",
+    "inconsistent": "/ˌɪnkənˈsɪstənt/",
+    "keep saying": "/kip ˈseɪɪŋ/",
+    "on that team": "/ɑn ðæt tim/",
+    "responsible for": "/rɪˈspɑnsəbəl fɔr/",
+    "coordinator": "/koʊˈɔrdəˌneɪtɚ/",
+    "policy": "/ˈpɑləsi/",
+    "hostess": "/ˈhoʊstəs/",
+    "runs": "/rʌnz/",
+    "makes decisions": "/meɪks dɪˈsɪʒənz/",
+    "provide": "/prəˈvaɪd/",
+    "refreshments": "/rɪˈfrɛʃmənts/",
+    "coordinating": "/koʊˈɔrdəˌneɪtɪŋ/",
+    "deal": "/dil/",
+    "did": "/dɪd/",
+    "turns out": "/tɝnz aʊt/",
+    "otherwise": "/ˈʌðɚˌwaɪz/",
+    "at the end of": "/æt ði ɛnd əv/",
+    "support": "/səˈpɔrt/",
+    "negotiating with": "/nɪˈɡoʊʃiˌeɪtɪŋ wɪð/",
+    "testimony": "/ˈtɛstəˌmoʊni/",
+    "oath": "/oʊθ/",
+    "blamed": "/bleɪmd/",
+    "diversion": "/daɪˈvɝʒən/",
+    "whether or not": "/ˈwɛðɚ ɔr nɑt/",
+    "sit around": "/sɪt əˈraʊnd/",
+    "ignorant about": "/ˈɪɡnərənt əˈbaʊt/",
+    "at best": "/æt bɛst/",
+    "testified": "/ˈtɛstəˌfaɪd/",
+    "private decision": "/ˈpraɪvət dɪˈsɪʒən/",
+    "different from": "/ˈdɪfrənt frəm/",
+    "criminal penalties": "/ˈkrɪmənəl ˈpɛnəltiz/",
+    "over and over": "/ˈoʊvɚ ænd ˈoʊvɚ/",
+    "enforce the law": "/ɪnˈfɔrs ðə lɔ/",
+    "pinky promise": "/ˈpɪŋki ˈprɑmɪs/",
+    "acceptable": "/əkˈsɛptəbəl/",
+    "have no idea": "/hæv noʊ aɪˈdiə/",
+    "in decades": "/ɪn ˈdɛkeɪdz/",
+    "agree with": "/əˈɡri wɪð/",
+    "a liability": "/ə ˌlaɪəˈbɪləti/",
+    "ongoing": "/ˈɑnˌɡoʊɪŋ/",
+    "entity list": "/ˈɛntəti lɪst/",
+    "ineffective": "/ˌɪnɪˈfɛktɪv/",
+    "corporate lawyer": "/ˈkɔrpərət ˈlɔjɚ/",
+    "enforce": "/ɪnˈfɔrs/",
+    "its own rules": "/ɪts oʊn rulz/",
+    "legal responsibility": "/ˈliɡəl rɪˌspɑnsəˈbɪləti/",
+    "move over": "/muv ˈoʊvɚ/",
+    "take the job": "/teɪk ðə dʒɑb/",
+    "false": "/fɔls/"
+  },
+  "chunks": {
+    "1": [
+      [
+        "Thank you very much,",
+        "致謝"
+      ],
+      [
+        "Mr. Chairman.",
+        "稱呼"
+      ],
+      [
+        "I just want to reiterate something important",
+        "表明發言目的"
+      ],
+      [
+        "that the chairman said",
+        "關係子句修飾重點"
+      ],
+      [
+        "right at the beginning,",
+        "時間片語"
+      ],
+      [
+        "and that is that",
+        "引出重點內容"
+      ],
+      [
+        "Republicans and Democrats",
+        "並列主詞"
+      ],
+      [
+        "on this committee",
+        "限定議員範圍"
+      ],
+      [
+        "are trying to get the bottom of",
+        "說明努力的方向"
+      ],
+      [
+        "a massive national security scandal.",
+        "調查對象"
+      ]
+    ],
+    "2": [
+      [
+        "And it is a massive scandal",
+        "主句評價"
+      ],
+      [
+        "because under your watch,",
+        "引出原因與責任期間"
+      ],
+      [
+        "China's military",
+        "原因子句主詞"
+      ],
+      [
+        "got its hands on",
+        "取得的動詞片語"
+      ],
+      [
+        "billions of dollars worth of",
+        "表示價值"
+      ],
+      [
+        "advanced chips.",
+        "取得的物品"
+      ],
+      [
+        "And that puts our security",
+        "指回事態並指出影響對象"
+      ],
+      [
+        "at risk.",
+        "受詞所處狀態"
+      ]
+    ],
+    "3": [
+      [
+        "So I have a question,",
+        "提出問題"
+      ],
+      [
+        "Secretary Ludneck,",
+        "稱呼"
+      ],
+      [
+        "and I just like to clarify this.",
+        "說明提問目的"
+      ],
+      [
+        "Yes or no?",
+        "限定回答形式"
+      ],
+      [
+        "Do you agree",
+        "一般疑問句"
+      ],
+      [
+        "that the Department of Commerce",
+        "子句連接詞與主詞"
+      ],
+      [
+        "is the primary federal agency",
+        "連綴動詞與主詞補語"
+      ],
+      [
+        "responsible for",
+        "後置修飾責任範圍"
+      ],
+      [
+        "managing export controls?",
+        "動名詞片語作介系詞受詞"
+      ]
+    ],
+    "4": [
+      [
+        "With respect to China,",
+        "限定話題"
+      ],
+      [
+        "the president said",
+        "主詞與轉述動詞"
+      ]
+    ],
+    "5": [
+      [
+        "yes",
+        "肯定選項"
+      ],
+      [
+        "or no.",
+        "並列否定選項"
+      ]
+    ],
+    "6": [
+      [
+        "The president of the United States",
+        "主詞"
+      ],
+      [
+        "said",
+        "轉述動詞"
+      ],
+      [
+        "the China trade team",
+        "轉述內容的主詞"
+      ],
+      [
+        "led by secretary Bessant",
+        "過去分詞片語修飾團隊"
+      ],
+      [
+        "would be charge of China export control policy",
+        "說明政策分工"
+      ],
+      [
+        "and I am an implement.",
+        "並列說明自身角色"
+      ],
+      [
+        "He was in charge",
+        "重申負責者"
+      ],
+      [
+        "and ambassador Greer",
+        "並列另一位負責者"
+      ],
+      [
+        "in charge of export control policy",
+        "說明責任範圍"
+      ],
+      [
+        "given to them directly",
+        "過去分詞片語說明授權"
+      ],
+      [
+        "by the president of United States.",
+        "授權者"
+      ]
+    ],
+    "7": [
+      [
+        "many many words",
+        "重複強調話多"
+      ],
+      [
+        "but you can't add up",
+        "轉折與否定"
+      ],
+      [
+        "just what the law itself says",
+        "名詞子句交代法律內容"
+      ],
+      [
+        "that commerce is the primary agency responsible",
+        "進一步解釋內容"
+      ],
+      [
+        "and the reason",
+        "下一分句主詞"
+      ],
+      [
+        "I'm asking that",
+        "修飾原因的子句"
+      ],
+      [
+        "was shown",
+        "被動述語"
+      ],
+      [
+        "just in the answer you gave",
+        "指出原因顯現在哪裡"
+      ]
+    ],
+    "8": [
+      [
+        "we've been sitting here",
+        "持續至今的動作"
+      ],
+      [
+        "for nearly three hours",
+        "持續時間"
+      ],
+      [
+        "we have asked you questions",
+        "主詞、動詞與雙受詞"
+      ],
+      [
+        "about what you have been doing",
+        "介系詞後接間接問句"
+      ],
+      [
+        "because it's an investigation",
+        "原因子句"
+      ],
+      [
+        "we got to get people in here",
+        "口語表達必要行動"
+      ],
+      [
+        "see",
+        "說明目的"
+      ],
+      [
+        "what each one of them has been doing",
+        "間接問句作受詞"
+      ]
+    ],
+    "9": [
+      [
+        "what have you been doing",
+        "直接詢問持續的行動"
+      ],
+      [
+        "in your job",
+        "職務範圍"
+      ],
+      [
+        "over the last two years",
+        "時間範圍"
+      ],
+      [
+        "and your response has been",
+        "主詞與完成式連綴動詞"
+      ],
+      [
+        "to whine and complain.",
+        "並列動詞說明回應"
+      ],
+      [
+        "You've said",
+        "引出轉述"
+      ],
+      [
+        "that the questions are mean.",
+        "受詞子句作出評價"
+      ]
+    ],
+    "10": [
+      [
+        "You've pointed uh fingers",
+        "慣用語中的動作與受詞"
+      ],
+      [
+        "at everyone else in the administration,",
+        "指出責難對象"
+      ],
+      [
+        "including President Trump,",
+        "舉例"
+      ],
+      [
+        "saying",
+        "引出補充說明"
+      ],
+      [
+        "they are all responsible for your failures.",
+        "轉述責任歸屬"
+      ],
+      [
+        "You even said, quote,",
+        "標示直接引言"
+      ],
+      [
+        "\"The fact",
+        "引言主詞核心"
+      ],
+      [
+        "that you're blaming me for it",
+        "子句說明事實內容"
+      ],
+      [
+        "seems patently unfair.\"",
+        "連綴動詞與評價"
+      ]
+    ],
+    "11": [
+      [
+        "But here's what you did.",
+        "預告具體行動"
+      ],
+      [
+        "You did.",
+        "重起並強調"
+      ],
+      [
+        "You delayed the affiliates rule",
+        "延後的措施"
+      ],
+      [
+        "cracking down on Chinese subsidiaries",
+        "規則的查緝對象"
+      ],
+      [
+        "trying to get chips.",
+        "修飾子公司的行動"
+      ]
+    ],
+    "12": [
+      [
+        "And here's what you told",
+        "引出先前答覆"
+      ],
+      [
+        "Senator Tillis and Secretary Rickettts",
+        "兩位聽話者"
+      ],
+      [
+        "was responsible.",
+        "所問的責任歸屬"
+      ],
+      [
+        "You said the trade team,",
+        "轉述答覆"
+      ],
+      [
+        "which is made up of",
+        "關係子句說明組成"
+      ],
+      [
+        "Secretary Besson and Ambassador Gre Greer.",
+        "並列團隊成員"
+      ]
+    ],
+    "13": [
+      [
+        "You delayed",
+        "主詞與動詞"
+      ],
+      [
+        "putting mega speed",
+        "動名詞及其受詞"
+      ],
+      [
+        "on the government's blacklist",
+        "列入的名單"
+      ],
+      [
+        "for months.",
+        "持續時間"
+      ],
+      [
+        "Secretary Bessant said so himself,",
+        "強調消息來源"
+      ],
+      [
+        "but you told me",
+        "轉折與轉述對象"
+      ],
+      [
+        "that Bessant was wrong.",
+        "受詞子句"
+      ]
+    ],
+    "14": [
+      [
+        "You authorized the sale",
+        "主詞、核准動作與受詞"
+      ],
+      [
+        "of advanced H200 chips",
+        "說明出售的產品"
+      ],
+      [
+        "to China.",
+        "銷售目的地"
+      ],
+      [
+        "You told Secretary Tillis",
+        "轉述對象"
+      ],
+      [
+        "that this was something",
+        "引出所談事項"
+      ],
+      [
+        "quote oh",
+        "引言標記與停頓"
+      ],
+      [
+        "the president was positive for.",
+        "轉述總統的態度"
+      ],
+      [
+        "You also said",
+        "再引述"
+      ],
+      [
+        "the departments of defense and energy",
+        "子句的並列機關"
+      ],
+      [
+        "quote",
+        "引言標記"
+      ],
+      [
+        "also approved the licenses.",
+        "引述批准動作"
+      ]
+    ],
+    "15": [
+      [
+        "You told Senator Cortez Masto",
+        "轉述動詞與對象"
+      ],
+      [
+        "in reference to",
+        "引出討論範圍"
+      ],
+      [
+        "your approving H200 licenses",
+        "動名詞片語表核准事項"
+      ],
+      [
+        "for all four companies",
+        "核准涉及的公司"
+      ],
+      [
+        "on the Pentagon's Chinese military list",
+        "限定公司所屬名單"
+      ],
+      [
+        "that the Pentagon",
+        "受詞子句的主詞"
+      ],
+      [
+        "quote",
+        "引言標記"
+      ],
+      [
+        "saw the license.",
+        "引述看過許可證"
+      ],
+      [
+        "We worked together as a team.",
+        "引述合作方式"
+      ]
+    ],
+    "16": [
+      [
+        "And you said",
+        "轉述動詞"
+      ],
+      [
+        "the State Department was touting your department's work",
+        "轉述國務院的態度"
+      ],
+      [
+        "to crack down on chip smuggling to China",
+        "不定詞說明工作目的"
+      ],
+      [
+        "when in fact",
+        "轉折"
+      ],
+      [
+        "the State Department's own cable",
+        "強調電報來源"
+      ],
+      [
+        "warned quote",
+        "警告與引言標記"
+      ],
+      [
+        "no US export control enforcement.",
+        "指出缺乏執法"
+      ],
+      [
+        "No fear.",
+        "簡略說出後果"
+      ]
+    ],
+    "17": [
+      [
+        "So obviously it's inconsistent.",
+        "歸納矛盾"
+      ],
+      [
+        "So let me ask",
+        "引出下一問"
+      ],
+      [
+        "you a second question.",
+        "提問對象與內容"
+      ],
+      [
+        "You keep saying",
+        "強調反覆陳述"
+      ],
+      [
+        "that the administration works as a team.",
+        "受詞子句轉述運作方式"
+      ]
+    ],
+    "18": [
+      [
+        "Are you on that team?",
+        "詢問成員身分"
+      ],
+      [
+        "Are you responsible for anything",
+        "詢問責任範圍"
+      ],
+      [
+        "that that team does",
+        "關係子句限定所做的事"
+      ],
+      [
+        "or do you just sit",
+        "提出另一種可能"
+      ],
+      [
+        "at the kitty table?",
+        "地點片語帶出反諷"
+      ]
+    ],
+    "19": [
+      [
+        "With respect to Chinese export,",
+        "提出後又修正的話題"
+      ],
+      [
+        "China related export control policy.",
+        "重新界定範圍"
+      ],
+      [
+        "I am a coordinator and implement.",
+        "主詞與角色說明"
+      ],
+      [
+        "The president of United States,",
+        "下一句開頭遭打斷"
+      ]
+    ],
+    "20": [
+      [
+        "you're just",
+        "主詞、連綴動詞與限縮語氣"
+      ],
+      [
+        "the hostess.",
+        "比喻角色的主詞補語"
+      ]
+    ],
+    "21": [
+      [
+        "The president",
+        "第一個主詞"
+      ],
+      [
+        "runs it",
+        "動作與受詞"
+      ],
+      [
+        "and the trade team",
+        "連接詞與第二個主詞"
+      ],
+      [
+        "makes decisions.",
+        "動詞與受詞搭配"
+      ],
+      [
+        "They chose",
+        "中斷的陳述"
+      ]
+    ],
+    "22": [
+      [
+        "and and",
+        "重複連接詞"
+      ],
+      [
+        "you provide the refreshments.",
+        "新主詞、動詞與受詞"
+      ]
+    ],
+    "23": [
+      [
+        "I am a coordinating member of the team.",
+        "主詞與身分補語"
+      ],
+      [
+        "I did the Taiwan deal.",
+        "第一項協議"
+      ],
+      [
+        "I did the Japan deal.",
+        "第二項協議"
+      ]
+    ],
+    "24": [
+      [
+        "I did the Korea deal.",
+        "列舉韓國協議"
+      ],
+      [
+        "I did the Europe deal.",
+        "列舉歐洲協議"
+      ],
+      [
+        "I did the UK deal.",
+        "列舉英國協議"
+      ]
+    ],
+    "25": [
+      [
+        "So if it turns out it was",
+        "未完的假設"
+      ],
+      [
+        "But you didn't have any responsibility",
+        "轉折後質疑責任"
+      ],
+      [
+        "otherwise",
+        "限定其他情況"
+      ]
+    ],
+    "26": [
+      [
+        "by the trade team.",
+        "承接前文的殘句"
+      ],
+      [
+        "It was given to them",
+        "被動式與接受者"
+      ],
+      [
+        "by President Trump",
+        "行動者"
+      ],
+      [
+        "at the end of April 2025",
+        "交付時間"
+      ],
+      [
+        "and I support them",
+        "表明支持"
+      ],
+      [
+        "and they've done a job",
+        "並列現在完成式"
+      ],
+      [
+        "negotiating with China.",
+        "補充工作內容"
+      ]
+    ],
+    "27": [
+      [
+        "problem",
+        "承接前文的名詞"
+      ],
+      [
+        "we've got today.",
+        "關係子句修飾問題"
+      ],
+      [
+        "Your testimony today",
+        "主詞與時間"
+      ],
+      [
+        "under her oath",
+        "說明宣誓情境"
+      ],
+      [
+        "has blamed the president,",
+        "第一項責難對象"
+      ],
+      [
+        "blamed Secretary Bessant,",
+        "第二項"
+      ],
+      [
+        "blamed Secretary Rubio,",
+        "第三項"
+      ],
+      [
+        "blamed Secretary Hegsth,",
+        "第四項"
+      ],
+      [
+        "and has blamed Ambassador Greer.",
+        "最後一項"
+      ]
+    ],
+    "28": [
+      [
+        "I want to know",
+        "表明想知道的事"
+      ],
+      [
+        "if you have any responsibility",
+        "間接問句"
+      ],
+      [
+        "for the fact",
+        "責任所涉事實"
+      ],
+      [
+        "that we have seen industrialcale advanced chip diversion to China,",
+        "子句具體說明事件"
+      ],
+      [
+        "not everybody else.",
+        "排除其他人"
+      ],
+      [
+        "We're here to ask you those questions,",
+        "說明在場目的"
+      ],
+      [
+        "the commerce secretary,",
+        "同位語點明對象"
+      ],
+      [
+        "and whether or not",
+        "引出是否問句"
+      ],
+      [
+        "you just sit around your office",
+        "詢問行為與地點"
+      ],
+      [
+        "while other people do your job for you.",
+        "時間子句形成對照"
+      ]
+    ],
+    "29": [
+      [
+        "You seem incredibly ignorant about",
+        "提出對熟悉程度的評價"
+      ],
+      [
+        "what your own agency is responsible for",
+        "第一個間接問句"
+      ],
+      [
+        "and what it is doing,",
+        "並列第二個間接問句"
+      ],
+      [
+        "particularly on national security.",
+        "特別限定主題"
+      ],
+      [
+        "You testified today",
+        "引出當日證詞"
+      ],
+      [
+        "that at best",
+        "限定評價"
+      ],
+      [
+        "you sat around",
+        "描述消極行為"
+      ],
+      [
+        "waiting for someone else",
+        "分詞片語指出等待對象"
+      ],
+      [
+        "to suggest",
+        "不定詞指出期待的行動"
+      ],
+      [
+        "putting mega speed on the blacklist for chip sales.",
+        "動名詞片語作建議內容"
+      ]
+    ],
+    "30": [
+      [
+        "About 10 different senators",
+        "約略人數與主詞"
+      ],
+      [
+        "have told you that",
+        "轉述動詞與連接詞"
+      ],
+      [
+        "Nvidia's private decision",
+        "比較的第一項"
+      ],
+      [
+        "not to sell chips to Megape",
+        "不定詞說明決定內容"
+      ],
+      [
+        "is completely different from",
+        "比較結構"
+      ],
+      [
+        "the commerce department doing its job",
+        "比較的第二項"
+      ],
+      [
+        "and blocking any chip sales to Mega Speed",
+        "並列說明禁止的交易"
+      ],
+      [
+        "under criminal penalties.",
+        "指出制裁方式"
+      ]
+    ],
+    "31": [
+      [
+        "But over and over,",
+        "轉折並強調頻率"
+      ],
+      [
+        "you keep repeating the same lie",
+        "主句提出指責"
+      ],
+      [
+        "that the Commerce Department has no responsibility",
+        "說明所指的主張"
+      ],
+      [
+        "to enforce the law",
+        "不定詞界定責任"
+      ],
+      [
+        "if you get a pinky promise from a CEO",
+        "條件與承諾來源"
+      ],
+      [
+        "not to let these chips",
+        "否定不定詞與使役受詞"
+      ],
+      [
+        "go to China.",
+        "原形動詞與目的地"
+      ]
+    ],
+    "32": [
+      [
+        "I just want to say,",
+        "提問前的引導語"
+      ],
+      [
+        "do you think",
+        "詢問判斷"
+      ],
+      [
+        "it is really acceptable",
+        "形式主詞與評價"
+      ],
+      [
+        "for the Secretary of Commerce",
+        "不定詞的行動主體"
+      ],
+      [
+        "to have no idea",
+        "第一個不定詞"
+      ],
+      [
+        "how the export control laws work",
+        "問運作方式"
+      ],
+      [
+        "and to have no idea",
+        "並列第二個不定詞"
+      ],
+      [
+        "whether his own agency is enforcing that law",
+        "問是否執法"
+      ],
+      [
+        "in the middle of the biggest national security scandal in decades?",
+        "交代背景與時間範圍"
+      ]
+    ],
+    "33": [
+      [
+        "I agree with Secretary Kennedy.",
+        "表達認同的對象"
+      ],
+      [
+        "You seem to be a liability",
+        "對人的評價"
+      ],
+      [
+        "to our national security",
+        "說明影響的對象"
+      ],
+      [
+        "and I do not understand",
+        "並列表示不解"
+      ],
+      [
+        "why you are still Secretary of Commerce.",
+        "間接問句說明疑惑"
+      ],
+      [
+        "I am very glad",
+        "表達感受"
+      ],
+      [
+        "this is an ongoing investment.",
+        "子句交代原因，末字有異文"
+      ]
+    ],
+    "34": [
+      [
+        "The entity list",
+        "主詞"
+      ],
+      [
+        "is one company in one name",
+        "描述列名方式"
+      ],
+      [
+        "and it's ineffective.",
+        "並列評價"
+      ],
+      [
+        "So any company",
+        "引出結果與主體"
+      ],
+      [
+        "can just create another entity",
+        "說明可採取的動作"
+      ],
+      [
+        "and another entity",
+        "重複列舉"
+      ],
+      [
+        "and another entity",
+        "再次強調"
+      ],
+      [
+        "and a corporate lawyer can do it",
+        "並列另一位行動者與動作"
+      ],
+      [
+        "in five minutes.",
+        "所需時間"
+      ]
+    ],
+    "35": [
+      [
+        "And the answer is",
+        "引出解法"
+      ],
+      [
+        "Nvidia must",
+        "子句主詞與情態動詞"
+      ],
+      [
+        "enforce its own rules.",
+        "要求執行的事項"
+      ],
+      [
+        "The entity list",
+        "下一句主詞"
+      ],
+      [
+        "needs to happen",
+        "字幕殘句，說明需求"
+      ]
+    ],
+    "36": [
+      [
+        "does not have the legal responsibility.",
+        "缺少主詞的否定句"
+      ],
+      [
+        "You do.",
+        "助動詞替代前文動作"
+      ],
+      [
+        "And if you're telling me",
+        "初次提出條件"
+      ],
+      [
+        "it is too hard for you,",
+        "轉述所說的困難"
+      ],
+      [
+        "If this job is too hard for you,",
+        "重新表達條件"
+      ],
+      [
+        "why don't you move over",
+        "反問式建議"
+      ],
+      [
+        "and let somebody take the job",
+        "使役動詞與接手行動"
+      ],
+      [
+        "and do it?",
+        "並列第二個行動"
+      ]
+    ],
+    "37": [
+      [
+        "Right.",
+        "殘句，完整語意為否定"
+      ],
+      [
+        "That's just false.",
+        "指回事態並否定"
+      ]
+    ]
+  },
+  "sourceUrl": "https://www.youtube.com/watch?v=fNgZQzll9kk"
+}

@@ -1,0 +1,2048 @@
+{
+  "schema": "real-english-public-course-v1",
+  "id": "fc89mxf7dua",
+  "title": "聽證會英語｜從輝達晶片走私爭議學追問與澄清",
+  "subtitle": "Jim Banks Shows Zero Mercy To Howard Lutnick Grilling Him About Nvidia And Jensen Huang",
+  "videoId": "fc89Mxf7DuA",
+  "category": "時事英語｜中級 B1–B2",
+  "rights": "公開利用權待人工確認；時間尚未核音",
+  "chapters": [
+    "晶片銷售的獲利與責任",
+    "起訴的預期與調查進度",
+    "從「國寶」談到是否應該調查",
+    "政府實體清單與企業內部名單",
+    "銀行如何查核客戶，企業如何負責",
+    "國會是否應加強出口管制"
+  ],
+  "speakers": {
+    "?": "混合發言或講者待確認",
+    "B": "Jim Banks（美國聯邦參議員）",
+    "L": "Howard Lutnick（美國商務部長）"
+  },
+  "lesson": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 29,
+      "speaker": "?",
+      "chapter": 0,
+      "en": "Senator Banks, uh, Secretary Lutnik, you spent a very successful career on Wall Street and, uh, you did very well. Your your your expertise and history there is well known. You would agree that Nvidia benefited from literally billions of dollars of illegal chip smuggling to China. I mean, as well as has been well reported, that was good for the bottom line of Nvidia and Jensen Wong. That I mean, that's fair to say.",
+      "zh": "Jim Banks 參議員。——呃，Howard Lutnick 商務部長，您在華爾街的職涯非常成功，成績斐然。您的專業和資歷有目共睹。您也會同意吧，光是非法走私到中國的晶片，價值就高達數十億美元，輝達也從中受益。我的意思是，正如許多報導所說，這對輝達和 Jensen Huang 的獲利有利。這麼說很公允吧？",
+      "words": [
+        [
+          "expertise",
+          "專業知識"
+        ],
+        [
+          "benefited from",
+          "從……受益"
+        ],
+        [
+          "smuggling",
+          "走私"
+        ],
+        [
+          "bottom line",
+          "最終獲利"
+        ]
+      ],
+      "grammar": "You would agree that 後面接希望對方認同的說法。句尾再用 fair to say 徵求認同，讓陳述帶有追問的語氣。",
+      "note": "2026 年 12 月 17 日美國參議院銀行委員會聽證會。開頭點名者待確認，接著由 Jim Banks 質詢 Howard Lutnick。字幕的 Lutnik 和 Jensen Wong 分別指 Lutnick 和輝達執行長 Jensen Huang。全課英文照錄字幕，中文採核對後的姓名。指控僅代表發言者的說法。"
+    },
+    {
+      "id": 2,
+      "start": 29,
+      "end": 45,
+      "speaker": "?",
+      "chapter": 0,
+      "en": "I guess technically if they sold something to a smuggler, they still made the sale. Although their liability in that if they knew it would be vastly higher. That's why you have know your customer rules. That's why you liability would be vast if they That's a good point about liability. But",
+      "zh": "我想，嚴格來說，如果他們把東西賣給走私者，這筆生意確實還是做成了。不過，如果他們知情，得負的責任就大得多。這就是為什麼要有「認識你的客戶」規定。這就是為什麼你……責任會很大，如果他們……。您提到責任，這點說得好。不過……",
+      "words": [
+        [
+          "technically",
+          "嚴格來說"
+        ],
+        [
+          "smuggler",
+          "走私者"
+        ],
+        [
+          "liability",
+          "應負的法律責任"
+        ],
+        [
+          "vastly",
+          "大幅地"
+        ]
+      ],
+      "grammar": "if they knew it 插在主詞與 would be 之間。先找主詞 their liability 和述語 would be vastly higher，再看「如果知情」如何限定責任。",
+      "note": "字幕有交錯發言，殘句的逐字內容與換人位置待確認。"
+    },
+    {
+      "id": 3,
+      "start": 45,
+      "end": 55,
+      "speaker": "B",
+      "chapter": 0,
+      "en": "the bo the bottom line is that billions of dollars of chips sold anywhere, let alone being smuggled illegally to China, was good for the bottom line.",
+      "zh": "關鍵是，價值數十億美元的晶片，無論賣到哪裡，都對獲利有好處，更別說非法走私到中國了。",
+      "words": [
+        [
+          "the bottom line is",
+          "關鍵在於"
+        ],
+        [
+          "let alone",
+          "更不用說"
+        ],
+        [
+          "illegally",
+          "非法地"
+        ]
+      ],
+      "grammar": "第一次 bottom line 指討論的重點，後面用 that 接完整說法。第二次放在 good for 後，指財務上的獲利。",
+      "note": "承接上一段的 But。"
+    },
+    {
+      "id": 4,
+      "start": 55,
+      "end": 69,
+      "speaker": "?",
+      "chapter": 0,
+      "en": "Well, again, that's a balance. If they make a sale illegally and they have liability thousands of times more, that would be really bad for them. So, I don't think they would do that. But that's why you have the banking rules in KYC. You understand well enough. You you broke news at the beginning of the",
+      "zh": "嗯，還是得權衡。如果他們違法做成一筆交易，卻要承擔高出幾千倍的責任，那對他們會非常不利。所以我不認為他們會這麼做。銀行業之所以有 KYC 這些規定，就是這個道理。您很清楚這一點。——您透露了新消息，就在……",
+      "words": [
+        [
+          "balance",
+          "利弊間的權衡"
+        ],
+        [
+          "make a sale",
+          "做成一筆交易"
+        ],
+        [
+          "broke news",
+          "透露新消息"
+        ]
+      ],
+      "grammar": "If 引出兩個用 and 串起的條件，that 指前面整個情況。I don't think they would 表示說話者判斷對方不太可能這樣做。",
+      "note": "KYC 指「認識你的客戶」。末句轉為 Banks 提問，換人秒數待確認。時間片語延續至下一段的 hearing。"
+    },
+    {
+      "id": 5,
+      "start": 69,
+      "end": 74,
+      "speaker": "?",
+      "chapter": 1,
+      "en": "hearing and you told us that Alice Wong will be indicted. I expect her to be indicted.",
+      "zh": "……聽證會一開始。您還告訴我們，Alice Huang 將會被起訴。——我預期她會被起訴。",
+      "words": [
+        [
+          "hearing",
+          "聽證會"
+        ],
+        [
+          "indicted",
+          "遭起訴"
+        ],
+        [
+          "expect",
+          "預期"
+        ]
+      ],
+      "grammar": "will be indicted 是轉述中的未來被動式。回答改用 expect 加受詞 her 和被動不定詞 to be indicted，明確表示這是個人預期。",
+      "note": "同筆字幕包含轉述與回應，破折號標示語意轉換。字幕的 Alice Wong 依本場聽證會報導譯為 Alice Huang。Banks 轉述先前說法，Lutnick 回答的是個人預期，未證實已起訴。"
+    },
+    {
+      "id": 6,
+      "start": 74,
+      "end": 96,
+      "speaker": "?",
+      "chapter": 1,
+      "en": "Uh I I I take it from how how you said that and announced that that you were informed by the Department of Justice or the attorney general that that would happen. No, I said from what I know, I expect her to be indicted, but I'll leave it to the Department of Justice to do their work. But as far as I know, I think this is really good. So, I'm I'm glad to I'm glad to hear that announcement. Why Why is Alice Wong likely to be indicted?",
+      "zh": "呃，聽您剛才那樣說、那樣宣布，我推想是司法部或司法部長通知您，說事情會這樣發展。——沒有。我說的是，據我所知，我預期她會被起訴，但我會讓司法部去做他們該做的事。就我所知……——我覺得這很好。所以，我很高興聽到這項宣布。為什麼 Alice Huang 很可能被起訴？",
+      "words": [
+        [
+          "take it",
+          "理解、推斷"
+        ],
+        [
+          "attorney general",
+          "司法部長"
+        ],
+        [
+          "as far as i know",
+          "據我所知"
+        ],
+        [
+          "likely to",
+          "很可能會"
+        ]
+      ],
+      "grammar": "I take it from … that … 表示「我從……推斷……」。from 後的 how 子句交代推斷依據，that you were informed 才是推斷的內容。",
+      "note": "問答交界落在字幕內，破折號依語意分隔。預期起訴並不表示已接獲通知。字幕的 Alice Wong 依本場聽證會報導譯為 Alice Huang。第 7 段回答的是為何如此預期。as far as I know 附近的接話依聽證會逐字稿分隔，精確位置待確認。"
+    },
+    {
+      "id": 7,
+      "start": 96,
+      "end": 104,
+      "speaker": "L",
+      "chapter": 1,
+      "en": "I think she participated in chip smuggling. I think she did. I think the BIS group did an amazing job finding it.",
+      "zh": "我認為她參與了晶片走私。我認為她確實有參與。我覺得 BIS 團隊能查出這件事，表現非常出色。",
+      "words": [
+        [
+          "participated in",
+          "參與了"
+        ],
+        [
+          "did an amazing job",
+          "做得非常出色"
+        ]
+      ],
+      "grammar": "第二句的 did 代替 participated in chip smuggling，避免重複。第三句的 did 則和 an amazing job 搭配，後面的 finding it 說明哪件事做得好。",
+      "note": "三次 I think 都保留了個人判斷的語氣。"
+    },
+    {
+      "id": 8,
+      "start": 104,
+      "end": 120,
+      "speaker": "L",
+      "chapter": 1,
+      "en": "We know Alice Wong's name because of BIS's police work, right? And now this will lead to justice. So there is nothing about the investigation of mega speed that is other than wonderful with respect to BIS. They found it, they pursued it and they are leading it to",
+      "zh": "我們之所以知道 Alice Huang 的名字，是靠 BIS 的偵查工作，對吧？現在，這會讓正義得以伸張。所以就 BIS 而言，Megaspeed 這起案子的調查各方面都很出色。他們查出了問題，追查下去，現在正推動……",
+      "words": [
+        [
+          "because of",
+          "由於"
+        ],
+        [
+          "lead to",
+          "促成"
+        ],
+        [
+          "with respect to",
+          "就……而言"
+        ],
+        [
+          "pursued",
+          "追查"
+        ]
+      ],
+      "grammar": "nothing … other than wonderful 用否定排除其他評價，意思是「各方面都很出色」。with respect to BIS 限定評價的對象。",
+      "note": "下一段首字 indictments 是 leading it to 的結果。字幕的 Alice Wong 依本場聽證會報導譯為 Alice Huang。"
+    },
+    {
+      "id": 9,
+      "start": 120,
+      "end": 133,
+      "speaker": "L",
+      "chapter": 1,
+      "en": "indictments which is their job. This is great police work and somehow this has turned into that we did at commerce did something wrong. The end use review committee makes these decisions, works with law enforcement and does it correctly.",
+      "zh": "……起訴，這正是他們的職責。這是很出色的偵查工作，怎麼到頭來卻變成好像是我們商務部做錯了事？這些決定由最終使用者審查委員會做出，委員會也與執法單位合作，並且都照規定辦理。",
+      "words": [
+        [
+          "indictments",
+          "起訴"
+        ],
+        [
+          "somehow",
+          "不知怎麼回事"
+        ],
+        [
+          "law enforcement",
+          "執法單位"
+        ]
+      ],
+      "grammar": "委員會是單數主詞，後面並列 makes、works 和 does 三個動詞。聽到 and 時，可以往前找這三個動作共用的主詞。",
+      "note": "美國商務部工業與安全局（BIS）列出的正式名稱為 End-User Review Committee。字幕寫作 end use review committee，實際用詞待確認。"
+    },
+    {
+      "id": 10,
+      "start": 133,
+      "end": 142,
+      "speaker": "B",
+      "chapter": 2,
+      "en": "Good. You you um you've famously said that Jensen Wong is an American treasure. You're obviously you know him very well. You've spent a great deal of time. I understand he's criticizing.",
+      "zh": "好。您曾公開說過 Jensen Huang 是美國的瑰寶，這話很有名。您顯然……您很了解他。您花了很多時間。據我了解，他正在批評……",
+      "words": [
+        [
+          "treasure",
+          "珍寶，比喻珍貴人才"
+        ],
+        [
+          "obviously",
+          "顯然"
+        ],
+        [
+          "a great deal of",
+          "大量的"
+        ]
+      ],
+      "grammar": "you've famously said 用現在完成式，把過去的發言帶到當下討論。副詞 famously 放在助動詞與過去分詞之間。a great deal of 後接不可數名詞 time，表示時間很多。",
+      "note": "字幕未交代批評的對象。開場與末尾的短句依原時間保留。字幕的 Jensen Wong 指輝達執行長 Jensen Huang。末句其他逐字稿用詞不同，原話待確認。"
+    },
+    {
+      "id": 11,
+      "start": 142,
+      "end": 144,
+      "speaker": "L",
+      "chapter": 2,
+      "en": "Nvidia was a national treasure.",
+      "zh": "輝達當時是國寶。",
+      "words": [
+        [
+          "national treasure",
+          "國寶"
+        ]
+      ],
+      "grammar": "was 是過去式連綴動詞。a national treasure 作主詞補語，這裡把公司比喻為國寶。",
+      "note": "前段是 Banks 轉述對人的稱讚。本段 Lutnick 回應時說的是輝達，兩句的主詞不同。"
+    },
+    {
+      "id": 12,
+      "start": 145,
+      "end": 155,
+      "speaker": "B",
+      "chapter": 2,
+      "en": "Uh Nvidia, a a great American company that makes the very best chips and we want them to continue to do that. We just want them to follow the rules and not sell us out to our biggest adversary. I know you agree with that.",
+      "zh": "呃，輝達是一家很棒的美國公司，生產最頂尖的晶片。我們希望他們繼續這麼做。我們只是希望他們遵守規定，別把我們出賣給最大的對手。我知道您也同意這一點。",
+      "words": [
+        [
+          "the very best",
+          "最頂尖的"
+        ],
+        [
+          "follow the rules",
+          "遵守規定"
+        ],
+        [
+          "sell us out",
+          "出賣我們"
+        ],
+        [
+          "adversary",
+          "對手"
+        ]
+      ],
+      "grammar": "want them to 後面並列 follow 和 not sell。否定詞 not 只否定第二個動作，所以兩個要求分別是遵守規定和別出賣我們。",
+      "note": ""
+    },
+    {
+      "id": 13,
+      "start": 155,
+      "end": 161,
+      "speaker": "?",
+      "chapter": 2,
+      "en": "Totally. Shouldn't Jensen Wong be investigated? Sure. What would be bad about investigating?",
+      "zh": "完全同意。——難道不該調查 Jensen Huang 嗎？——當然該。調查一下有什麼不好？",
+      "words": [
+        [
+          "totally",
+          "完全同意"
+        ],
+        [
+          "be investigated",
+          "接受調查"
+        ]
+      ],
+      "grammar": "Shouldn't …? 是帶有預期的否定問句。Sure 和隨後的反問表示認同調查的合理性，沒有說調查已展開。",
+      "note": "同一筆字幕含多個問答，未另設時間點。字幕的 Jensen Wong 指輝達執行長 Jensen Huang。"
+    },
+    {
+      "id": 14,
+      "start": 161,
+      "end": 169,
+      "speaker": "?",
+      "chapter": 2,
+      "en": "If if we have suspicion of anything, we should investigate, right? Trust but verify. We all the DOJ investigate Jensen Wong. Oh, I don't know.",
+      "zh": "只要有任何可疑之處，我們就該調查，對吧？要信任，也要查證。——司法部……調查 Jensen Huang……？——喔，我不知道。",
+      "words": [
+        [
+          "suspicion",
+          "懷疑"
+        ],
+        [
+          "verify",
+          "查證"
+        ],
+        [
+          "investigate",
+          "調查"
+        ]
+      ],
+      "grammar": "If 子句提出條件，主句用 should 表達應採取的行動。Trust 和 verify 都是原形動詞，構成兩個省略主詞的祈使句。",
+      "note": "We all 附近有交錯發言，問句起首待確認。Banks 問及司法部調查，Lutnick 表示不知道。字幕的 Jensen Wong 指 Jensen Huang。"
+    },
+    {
+      "id": 15,
+      "start": 169,
+      "end": 177,
+      "speaker": "?",
+      "chapter": 2,
+      "en": "Was he in on it? I that I don't know. You realize how crazy this is.",
+      "zh": "他也有份嗎？——這個我不知道。——您知道這件事有多離譜吧。",
+      "words": [
+        [
+          "in on it",
+          "知情或參與其中"
+        ],
+        [
+          "realize",
+          "意識到"
+        ]
+      ],
+      "grammar": "be in on it 是知情或參與某事。how crazy this is 放在 realize 後面作受詞，使用主詞 this 在動詞 is 前的語序。",
+      "note": "Banks 追問是否知情或參與。Lutnick 表示不知道，不能據此判斷當事人是否涉案。"
+    },
+    {
+      "id": 16,
+      "start": 177,
+      "end": 194,
+      "speaker": "B",
+      "chapter": 2,
+      "en": "The biggest corporation in the world, maybe the most powerful CEO in the world, has an affair with the CEO of Mega Speed, who's illegally trafficking billions of dollars of chips that he makes to China, our biggest adversary.",
+      "zh": "全球最大的企業……可能是全球最有權勢的執行長，和 Megaspeed 的執行長有婚外情，而後者把價值數十億美元、由他製造的晶片非法走私到中國，也就是我們最大的對手那裡。",
+      "words": [
+        [
+          "corporation",
+          "企業"
+        ],
+        [
+          "has an affair with",
+          "和……有婚外情"
+        ],
+        [
+          "trafficking",
+          "非法販運"
+        ]
+      ],
+      "grammar": "who's 在這裡是 who is，後接 trafficking 描述前面提到的人。that he makes 修飾 chips。讀長句時，先找出這兩個關係子句各自修飾的名詞。",
+      "note": "這是 Banks 的指控。涉事者當時的職稱、代名詞 he 的指涉及指控本身均待確認。"
+    },
+    {
+      "id": 17,
+      "start": 194,
+      "end": 198,
+      "speaker": "B",
+      "chapter": 2,
+      "en": "Why would we not Why would the DOJ not investigate that?",
+      "zh": "我們為什麼不……司法部為什麼不調查這件事？",
+      "words": [
+        [
+          "the doj",
+          "美國司法部"
+        ],
+        [
+          "investigate",
+          "調查"
+        ]
+      ],
+      "grammar": "Why would … not …? 在此用來質疑不採取行動的理由。說話者說到一半，把主詞 we 換成 the DOJ。",
+      "note": ""
+    },
+    {
+      "id": 18,
+      "start": 198,
+      "end": 201,
+      "speaker": "L",
+      "chapter": 2,
+      "en": "Sounds suspicious and worthy of investigation.",
+      "zh": "聽起來很可疑，值得調查。",
+      "words": [
+        [
+          "suspicious",
+          "可疑的"
+        ],
+        [
+          "worthy of",
+          "值得……的"
+        ],
+        [
+          "investigation",
+          "調查"
+        ]
+      ],
+      "grammar": "口語省去主詞，Sounds 後接 suspicious 和 worthy 兩個並列形容詞。worthy of 後用名詞說明值得做的事。",
+      "note": "回應第 17 段的反問。認為值得調查，並未認定違法。"
+    },
+    {
+      "id": 19,
+      "start": 201,
+      "end": 215,
+      "speaker": "B",
+      "chapter": 3,
+      "en": "Yeah, I um I I I'm glad Alice Wong is likely to be indicted and that you've informed us of that today and I hope that that Jensen Wong's activities will be investigated. My my biggest takeaway from today that I want to get to is the",
+      "zh": "是的，呃，我很高興 Alice Huang 很可能會被起訴，也很高興您今天告訴我們這件事。我希望 Jensen Huang 的活動也會受到調查。今天我最想談的一點是……",
+      "words": [
+        [
+          "informed",
+          "告知"
+        ],
+        [
+          "takeaway",
+          "從討論中得到的重點"
+        ],
+        [
+          "get to",
+          "談到、切入"
+        ]
+      ],
+      "grammar": "I'm glad 後接兩個並列子句。第一個省略 that，第二個用 and that 接回 glad。I hope 後則改談尚未實現的期望。",
+      "note": "下段接續說明 takeaway 的內容。字幕的 Alice Wong 依本場聽證會報導譯為 Alice Huang。字幕的 Jensen Wong 指輝達執行長 Jensen Huang。"
+    },
+    {
+      "id": 20,
+      "start": 215,
+      "end": 247,
+      "speaker": "B",
+      "chapter": 3,
+      "en": "the you equating the entity list with a private corporation, a very powerful corporation with a powerful CEO with an army of lobbyists on Capitol Hill that I become uh very well aware of who opposes important legislation that this committee has worked very hard to try to pass that you would equate the entity list that you control with internal corporate list that Nvidia controls.",
+      "zh": "……您竟然把實體清單和一家民營企業相提並論。這家公司勢力很大，執行長很有權勢，在國會山莊還有大批遊說人士，這點我已經很清楚了。有人反對本委員會一直努力推動通過的重要法案。您竟然把您掌管的實體清單和輝達掌管的公司內部名單畫上等號。",
+      "words": [
+        [
+          "equate",
+          "將兩者等同看待"
+        ],
+        [
+          "entity list",
+          "實體清單"
+        ],
+        [
+          "lobbyists",
+          "遊說人士"
+        ],
+        [
+          "legislation",
+          "法案、立法"
+        ]
+      ],
+      "grammar": "聽到 equate 時，先找出被比較的兩項。後半句的 equate A with B 中，that you control 修飾 A，that Nvidia controls 修飾 B，點出兩份名單由誰掌管。",
+      "note": "who opposes 的先行詞待確認，無法單憑這句判斷反對法案的是誰。"
+    },
+    {
+      "id": 21,
+      "start": 247,
+      "end": 251,
+      "speaker": "B",
+      "chapter": 3,
+      "en": "Why? Why would we ever trust after all of this? Why would we ever trust Nvidia?",
+      "zh": "為什麼？出了這麼多事，我們怎麼還會信任他們？我們怎麼還會信任輝達？",
+      "words": [
+        [
+          "after all of this",
+          "經過這一切之後"
+        ],
+        [
+          "trust",
+          "信任"
+        ]
+      ],
+      "grammar": "Why would we ever …? 裡的 ever 加強反問語氣。末句重複相同句型，這次把信任的對象直接說出來。",
+      "note": ""
+    },
+    {
+      "id": 22,
+      "start": 251,
+      "end": 257,
+      "speaker": "L",
+      "chapter": 4,
+      "en": "Oh, because the liability to Nvidia, right? Mega Speed is a small company.",
+      "zh": "喔，因為輝達得負責任，對吧？Megaspeed 是家小公司。",
+      "words": [
+        [
+          "liability",
+          "應負的法律責任"
+        ],
+        [
+          "company",
+          "公司"
+        ]
+      ],
+      "grammar": "because 後只說出名詞片語，是口語簡答。第二句用 a small company 作主詞補語，為後面的公司規模比較做準備。",
+      "note": "接續第 21 段。答覆著重違規可能承擔的責任，第 23 段再舉假設情境。"
+    },
+    {
+      "id": 23,
+      "start": 257,
+      "end": 276,
+      "speaker": "L",
+      "chapter": 4,
+      "en": "They go out of business and all you can do is find the people and indict them, right? But if Nvidia sold them chips and failed their red flag, KYC, know your customer stuff, we are going to hold them, you know, civily liable for huge amounts of money. Huge amounts of money.",
+      "zh": "他們一倒閉，你能做的就只有找到相關人員，起訴他們，對吧？但如果輝達賣晶片給他們，卻沒有做好風險警訊和 KYC，也就是「認識你的客戶」這方面的查核，我們就會要求輝達承擔金額龐大的民事責任。金額非常龐大。",
+      "words": [
+        [
+          "go out of business",
+          "倒閉"
+        ],
+        [
+          "indict",
+          "起訴"
+        ],
+        [
+          "red flag",
+          "風險警訊"
+        ],
+        [
+          "liable",
+          "須負法律責任的"
+        ]
+      ],
+      "grammar": "all you can do is 後面用原形動詞 find 和 indict 說明僅剩的選擇。hold 加受詞 them 和形容詞 liable，表示要對方負責。",
+      "note": "字幕寫作 civily，標準拼法為 civilly。英文原文保留來稿拼法。"
+    },
+    {
+      "id": 24,
+      "start": 276,
+      "end": 299,
+      "speaker": "?",
+      "chapter": 4,
+      "en": "They are, this is what you do in the banking system. You turn down clients all the time who try to open an account, but if the bank opens them and either is willfully blind or doesn't do their job, you're going to hold that giant institution liable. And that's why I like these rules. These are the rules and they are the problem with this",
+      "zh": "他們……銀行體系就是這麼做的。想開戶的客戶，銀行常常會拒絕。可是如果銀行讓他們開了戶，卻刻意視而不見，或是沒盡到職責，你就會追究那家大型金融機構的責任。這就是我喜歡這些規定的原因。規定就是這些，而它們……——這場……",
+      "words": [
+        [
+          "turn down",
+          "拒絕"
+        ],
+        [
+          "open an account",
+          "開戶"
+        ],
+        [
+          "willfully blind",
+          "刻意視而不見的"
+        ],
+        [
+          "institution",
+          "金融機構"
+        ]
+      ],
+      "grammar": "who try to open an account 修飾前面的 clients，中間隔著 all the time。if 子句中的 either … or … 列出兩種可能的疏失，任一種都可能引出後面的結果。",
+      "note": "段末有交錯發言，These are the rules 之後的銜接及換人秒數待確認。this 接下段的 entire conversation。"
+    },
+    {
+      "id": 25,
+      "start": 299,
+      "end": 322,
+      "speaker": "B",
+      "chapter": 4,
+      "en": "entire conversation today equating the entity list which you failed to act more quickly to put mega speed on with the internal processes and review of a powerful company controlled by a powerful CEO with powerful connections and and lobbyists all over the place who spend lots of money to lobby on their behalf. And yet Tim Teter, the general",
+      "zh": "……今天整場討論的問題在於，您把實體清單和一家勢力龐大的公司的內部流程與審查等同看待，卻沒能更快把 Megaspeed 列入這份清單。這家公司由一位權勢很大的執行長掌控，他人脈廣，到處都有遊說人士花大錢替他們遊說。然而，Tim Teter，也就是……",
+      "words": [
+        [
+          "failed to",
+          "未能做到"
+        ],
+        [
+          "internal",
+          "內部的"
+        ],
+        [
+          "connections",
+          "人脈"
+        ],
+        [
+          "on their behalf",
+          "代表他們"
+        ]
+      ],
+      "grammar": "which 引導的關係子句插在 equating A with B 中間。讀到 put mega speed on 時，回頭找 on 的受詞，就能看出 which 指前面的 entity list。",
+      "note": "the general 與下段的 counsel 合為職稱，這裡的 general 不能單獨解作將軍。"
+    },
+    {
+      "id": 26,
+      "start": 322,
+      "end": 344,
+      "speaker": "B",
+      "chapter": 4,
+      "en": "counsel of Nvidia, testified under oath here two weeks ago that their internal processes didn't work, that he never alerted the their own manufacturing partners who was on their know your customer list. Why would we ever trust this? Why would you trust this company so much that you failed to put mega speed on the entity list?",
+      "zh": "……輝達的法務長，兩週前就在這裡宣誓作證，說他們的內部流程沒起作用，也說他從未告知自家的製造合作夥伴，哪些人列在他們的「認識你的客戶」名單上。我們怎麼可能相信這套做法？您為什麼這麼信任這家公司，竟然沒把 Megaspeed 列入實體清單？",
+      "words": [
+        [
+          "testified under oath",
+          "宣誓作證"
+        ],
+        [
+          "alerted",
+          "提醒、通知"
+        ],
+        [
+          "manufacturing partners",
+          "製造合作夥伴"
+        ]
+      ],
+      "grammar": "testified 後接兩個 that 子句，分別交代流程失效和未通知夥伴。末句 so much that 表示程度高到造成某個結果。",
+      "note": "前段的 Tim Teter 是輝達法務長。two weeks ago 是 Banks 在 2026 年 12 月 17 日的相對說法，該次證詞的確切日期與逐字內容待確認。"
+    },
+    {
+      "id": 27,
+      "start": 344,
+      "end": 353,
+      "speaker": "?",
+      "chapter": 4,
+      "en": "Well, you know, like when a bank would do that, you would hold that company liable. That's why that's why we fall in love with the rules of BIS.",
+      "zh": "嗯，你知道，就像銀行要是這樣做，你就會追究那家公司的責任。這就是我們會愛上 BIS 這些規定的原因。",
+      "words": [
+        [
+          "hold",
+          "使某人承擔責任"
+        ],
+        [
+          "fall in love with",
+          "愛上、非常喜歡"
+        ]
+      ],
+      "grammar": "hold that company liable 中的 liable 說明公司須承擔責任。That's why 用來引出結果，後半句有重複起句。",
+      "note": "其他逐字稿將後半句分給不同講者，代名詞及換人位置待確認。"
+    },
+    {
+      "id": 28,
+      "start": 353,
+      "end": 355,
+      "speaker": "L",
+      "chapter": 4,
+      "en": "You're going to fall in love with the rules of BIS.",
+      "zh": "您也會愛上 BIS 的規定。",
+      "words": [
+        [
+          "going to",
+          "將會"
+        ],
+        [
+          "fall in love with",
+          "愛上、非常喜歡"
+        ]
+      ],
+      "grammar": "You're going to 加原形動詞，預測對方日後的態度。you 指聽話的人。",
+      "note": ""
+    },
+    {
+      "id": 29,
+      "start": 355,
+      "end": 370,
+      "speaker": "B",
+      "chapter": 5,
+      "en": "Senator Rickus was right. Mr. Chairman, we have got to do our job. Step up and do our part to pass stronger export control laws like my AI overwatch. The gain AI bill that I introduced last year that your department opposed you. They",
+      "zh": "Ricketts 參議員說得對。主席先生，我們得盡自己的職責。大家要挺身而出，盡一份力，通過更嚴格的出口管制法，像是我提出的《Overwatch Act》。還有我去年提出、貴部門反對的《GAIN AI Act》，您……他們……",
+      "words": [
+        [
+          "step up",
+          "挺身而出"
+        ],
+        [
+          "do our part",
+          "盡我們的一份力"
+        ],
+        [
+          "export control",
+          "出口管制"
+        ],
+        [
+          "bill",
+          "法案"
+        ]
+      ],
+      "grammar": "have got to 表示非做不可。Step up 和 do our part 是並列的祈使語氣，後面用 to pass 表達目的。兩個 that 子句都修飾 bill。",
+      "note": "字幕的 Rickus 在兩份聽證會逐字稿中均作 Ricketts。法案採提案人公布的名稱。last year 指 2025 年，GAIN AI Act 於該年 11 月 6 日提出。They 接下段。"
+    },
+    {
+      "id": 30,
+      "start": 370,
+      "end": 383,
+      "speaker": "B",
+      "chapter": 5,
+      "en": "opposed it and they told me the commerce department has this under control. We don't need new export control laws from Congress because the Commerce Department has this under control. And Mr. Chairman, clearly that wasn't the case.",
+      "zh": "……他們反對那項法案，還告訴我，商務部已經掌握了情況。我們不需要國會再制定新的出口管制法，因為商務部已經掌握了情況。主席先生，事情顯然不是這樣。",
+      "words": [
+        [
+          "opposed",
+          "反對"
+        ],
+        [
+          "under control",
+          "在掌握之中"
+        ],
+        [
+          "that wasn't the case",
+          "實情並非如此"
+        ]
+      ],
+      "grammar": "have something under control 表示能掌控局面。末句 that wasn't the case 用 that 回指先前的說法，表示實際情況與說法不符。",
+      "note": "中間一句轉述先前的立場。最後一句用 that wasn’t the case 反駁「情況已受控」的說法。"
+    },
+    {
+      "id": 31,
+      "start": 383,
+      "end": null,
+      "speaker": "?",
+      "chapter": 5,
+      "en": "We've got to do our job. We need to pass the strongest export control laws in American history and pass them now before it's too late and we see something like this happen again. I yield back. Senator.",
+      "zh": "我們得盡到職責。我們必須通過美國史上最嚴格的出口管制法，而且現在就得通過，免得為時已晚，又看到這種事發生。我的發言到此，剩餘時間交還主席。——參議員。",
+      "words": [
+        [
+          "we've got to",
+          "我們必須"
+        ],
+        [
+          "before it's too late",
+          "趁還來得及"
+        ],
+        [
+          "yield back",
+          "交還剩餘發言時間"
+        ]
+      ],
+      "grammar": "need to 後並列 pass … 和 pass them now，重複 pass 強調急迫性。see 加受詞 something like this 再接原形動詞 happen，表示目睹事情發生。",
+      "note": "Banks 以 I yield back 結束發言。字幕僅錄到下一句稱呼 Senator，未補寫姓名。換人秒數與結束時間待確認。"
+    }
+  ],
+  "ipa": {
+    "expertise": "/ˌɛkspɚˈtiz/",
+    "benefited from": "/ˈbɛnəfɪtɪd frəm/",
+    "smuggling": "/ˈsmʌɡlɪŋ/",
+    "bottom line": "/ˈbɑtəm laɪn/",
+    "technically": "/ˈtɛknɪkli/",
+    "smuggler": "/ˈsmʌɡlɚ/",
+    "liability": "/ˌlaɪəˈbɪləti/",
+    "vastly": "/ˈvæstli/",
+    "the bottom line is": "/ðə ˈbɑtəm laɪn ɪz/",
+    "let alone": "/lɛt əˈloʊn/",
+    "illegally": "/ɪˈliɡəli/",
+    "balance": "/ˈbæləns/",
+    "make a sale": "/meɪk ə seɪl/",
+    "broke news": "/broʊk nuz/",
+    "hearing": "/ˈhɪrɪŋ/",
+    "indicted": "/ɪnˈdaɪtɪd/",
+    "expect": "/ɪkˈspɛkt/",
+    "take it": "/teɪk ɪt/",
+    "attorney general": "/əˈtɝni ˈdʒɛnərəl/",
+    "as far as i know": "/əz fɑr əz aɪ noʊ/",
+    "likely to": "/ˈlaɪkli tə/",
+    "participated in": "/pɑrˈtɪsəpeɪtɪd ɪn/",
+    "did an amazing job": "/dɪd ən əˈmeɪzɪŋ dʒɑb/",
+    "because of": "/bɪˈkʌz əv/",
+    "lead to": "/lid tə/",
+    "with respect to": "/wɪð rɪˈspɛkt tə/",
+    "pursued": "/pɚˈsud/",
+    "indictments": "/ɪnˈdaɪtmənts/",
+    "somehow": "/ˈsʌmhaʊ/",
+    "law enforcement": "/lɔ ɪnˈfɔrsmənt/",
+    "treasure": "/ˈtrɛʒɚ/",
+    "obviously": "/ˈɑbviəsli/",
+    "a great deal of": "/ə ɡreɪt dil əv/",
+    "national treasure": "/ˈnæʃənəl ˈtrɛʒɚ/",
+    "the very best": "/ðə ˈvɛri bɛst/",
+    "follow the rules": "/ˈfɑloʊ ðə rulz/",
+    "sell us out": "/sɛl ʌs aʊt/",
+    "adversary": "/ˈædvɚˌsɛri/",
+    "totally": "/ˈtoʊtəli/",
+    "be investigated": "/bi ɪnˈvɛstəˌɡeɪtɪd/",
+    "suspicion": "/səˈspɪʃən/",
+    "verify": "/ˈvɛrəˌfaɪ/",
+    "investigate": "/ɪnˈvɛstəˌɡeɪt/",
+    "in on it": "/ɪn ɑn ɪt/",
+    "realize": "/ˈriəˌlaɪz/",
+    "corporation": "/ˌkɔrpəˈreɪʃən/",
+    "has an affair with": "/hæz ən əˈfɛr wɪð/",
+    "trafficking": "/ˈtræfɪkɪŋ/",
+    "the doj": "/ðə ˌdi oʊ ˈdʒeɪ/",
+    "suspicious": "/səˈspɪʃəs/",
+    "worthy of": "/ˈwɝði əv/",
+    "investigation": "/ɪnˌvɛstəˈɡeɪʃən/",
+    "informed": "/ɪnˈfɔrmd/",
+    "takeaway": "/ˈteɪkəˌweɪ/",
+    "get to": "/ɡɛt tə/",
+    "equate": "/ɪˈkweɪt/",
+    "entity list": "/ˈɛntəti lɪst/",
+    "lobbyists": "/ˈlɑbiɪsts/",
+    "legislation": "/ˌlɛdʒəˈsleɪʃən/",
+    "after all of this": "/ˈæftɚ ɔl əv ðɪs/",
+    "trust": "/trʌst/",
+    "company": "/ˈkʌmpəni/",
+    "go out of business": "/ɡoʊ aʊt əv ˈbɪznəs/",
+    "indict": "/ɪnˈdaɪt/",
+    "red flag": "/rɛd flæɡ/",
+    "liable": "/ˈlaɪəbəl/",
+    "turn down": "/tɝn daʊn/",
+    "open an account": "/ˈoʊpən ən əˈkaʊnt/",
+    "willfully blind": "/ˈwɪlfəli blaɪnd/",
+    "institution": "/ˌɪnstəˈtuʃən/",
+    "failed to": "/feɪld tə/",
+    "internal": "/ɪnˈtɝnəl/",
+    "connections": "/kəˈnɛkʃənz/",
+    "on their behalf": "/ɑn ðɛr bɪˈhæf/",
+    "testified under oath": "/ˈtɛstəˌfaɪd ˈʌndɚ oʊθ/",
+    "alerted": "/əˈlɝtɪd/",
+    "manufacturing partners": "/ˌmænjəˈfæktʃɚɪŋ ˈpɑrtnɚz/",
+    "hold": "/hoʊld/",
+    "fall in love with": "/fɔl ɪn lʌv wɪð/",
+    "going to": "/ˈɡoʊɪŋ tə/",
+    "step up": "/stɛp ʌp/",
+    "do our part": "/du aʊr pɑrt/",
+    "export control": "/ˈɛkspɔrt kənˈtroʊl/",
+    "bill": "/bɪl/",
+    "opposed": "/əˈpoʊzd/",
+    "under control": "/ˈʌndɚ kənˈtroʊl/",
+    "that wasn't the case": "/ðæt ˈwɑzənt ðə keɪs/",
+    "we've got to": "/wiv ˈɡɑt tə/",
+    "before it's too late": "/bɪˈfɔr ɪts tu leɪt/",
+    "yield back": "/jild bæk/"
+  },
+  "chunks": {
+    "1": [
+      [
+        "Senator Banks,",
+        "點名"
+      ],
+      [
+        "uh, Secretary Lutnik,",
+        "停頓與稱呼"
+      ],
+      [
+        "you spent a very successful career",
+        "主詞、動詞與受詞"
+      ],
+      [
+        "on Wall Street",
+        "工作地點"
+      ],
+      [
+        "and, uh, you did very well.",
+        "並列敘述表現"
+      ],
+      [
+        "Your your your expertise and history there",
+        "重複後說出複合主詞"
+      ],
+      [
+        "is well known.",
+        "描述知名度"
+      ],
+      [
+        "You would agree that",
+        "引出待確認的看法"
+      ],
+      [
+        "Nvidia benefited from",
+        "子句主詞與動詞搭配"
+      ],
+      [
+        "literally billions of dollars of illegal chip smuggling to China.",
+        "受益來源與走私目的地"
+      ],
+      [
+        "I mean, as well as has been well reported,",
+        "插入語交代報導來源"
+      ],
+      [
+        "that was good for",
+        "評價影響"
+      ],
+      [
+        "the bottom line of Nvidia and Jensen Wong.",
+        "介系詞受詞，指出獲利方"
+      ],
+      [
+        "That I mean,",
+        "重新起句"
+      ],
+      [
+        "that's fair to say.",
+        "請對方認同"
+      ]
+    ],
+    "2": [
+      [
+        "I guess technically",
+        "保留語氣與判斷角度"
+      ],
+      [
+        "if they sold something to a smuggler,",
+        "交易成立的條件"
+      ],
+      [
+        "they still made the sale.",
+        "主句說明結果"
+      ],
+      [
+        "Although their liability in that",
+        "轉折並提出責任問題"
+      ],
+      [
+        "if they knew it",
+        "插入知情條件"
+      ],
+      [
+        "would be vastly higher.",
+        "情態動詞與比較級"
+      ],
+      [
+        "That's why",
+        "引出理由"
+      ],
+      [
+        "you have know your customer rules.",
+        "說明規定的存在"
+      ],
+      [
+        "That's why you liability would be vast if they",
+        "中斷的條件句"
+      ],
+      [
+        "That's a good point about liability.",
+        "回應前述觀點"
+      ],
+      [
+        "But",
+        "轉折接下段"
+      ]
+    ],
+    "3": [
+      [
+        "the bo",
+        "起句中斷"
+      ],
+      [
+        "the bottom line is that",
+        "引出核心論點"
+      ],
+      [
+        "billions of dollars of chips",
+        "名詞組作主詞"
+      ],
+      [
+        "sold anywhere,",
+        "過去分詞修飾晶片"
+      ],
+      [
+        "let alone being smuggled illegally to China,",
+        "補充更進一步的情況"
+      ],
+      [
+        "was good for the bottom line.",
+        "述語說明對獲利的影響"
+      ]
+    ],
+    "4": [
+      [
+        "Well, again, that's a balance.",
+        "提出權衡觀點"
+      ],
+      [
+        "If they make a sale illegally",
+        "第一項條件"
+      ],
+      [
+        "and they have liability thousands of times more,",
+        "並列責任金額的條件"
+      ],
+      [
+        "that would be really bad for them.",
+        "假設的後果"
+      ],
+      [
+        "So, I don't think",
+        "引出否定判斷"
+      ],
+      [
+        "they would do that.",
+        "受詞子句"
+      ],
+      [
+        "But that's why",
+        "引出原因"
+      ],
+      [
+        "you have the banking rules in KYC.",
+        "說明銀行規範"
+      ],
+      [
+        "You understand well enough.",
+        "向對方確認理解"
+      ],
+      [
+        "You you broke news",
+        "轉入新話題"
+      ],
+      [
+        "at the beginning of the",
+        "時間片語接下段"
+      ]
+    ],
+    "5": [
+      [
+        "hearing",
+        "補足前段時間片語"
+      ],
+      [
+        "and you told us",
+        "並列轉述動詞與對象"
+      ],
+      [
+        "that Alice Wong",
+        "受詞子句的連接詞與主詞"
+      ],
+      [
+        "will be indicted.",
+        "未來被動式"
+      ],
+      [
+        "I expect her",
+        "回應並提出預期的對象"
+      ],
+      [
+        "to be indicted.",
+        "被動不定詞作受詞補語"
+      ]
+    ],
+    "6": [
+      [
+        "Uh I I I take it from",
+        "引出推斷依據"
+      ],
+      [
+        "how how you said that and announced that",
+        "說明表達方式"
+      ],
+      [
+        "that you were informed",
+        "推論內容的被動式"
+      ],
+      [
+        "by the Department of Justice or the attorney general",
+        "消息來源"
+      ],
+      [
+        "that that would happen.",
+        "通知的內容"
+      ],
+      [
+        "No, I said",
+        "否定並澄清"
+      ],
+      [
+        "from what I know,",
+        "限定資訊範圍"
+      ],
+      [
+        "I expect her to be indicted,",
+        "說明預期"
+      ],
+      [
+        "but I'll leave it to the Department of Justice",
+        "轉折並交代承辦者"
+      ],
+      [
+        "to do their work.",
+        "不定詞說明交辦事項"
+      ],
+      [
+        "But as far as I know,",
+        "限定說法範圍"
+      ],
+      [
+        "I think this is really good.",
+        "個人評價"
+      ],
+      [
+        "So, I'm I'm glad to",
+        "重新起句"
+      ],
+      [
+        "I'm glad to hear that announcement.",
+        "表達欣慰的原因"
+      ],
+      [
+        "Why Why is Alice Wong",
+        "疑問詞、倒裝與主詞"
+      ],
+      [
+        "likely to be indicted?",
+        "詢問被起訴的可能性"
+      ]
+    ],
+    "7": [
+      [
+        "I think",
+        "表達看法"
+      ],
+      [
+        "she participated in chip smuggling.",
+        "子句說明涉嫌行為"
+      ],
+      [
+        "I think she did.",
+        "助動詞代替前述動作"
+      ],
+      [
+        "I think the BIS group",
+        "引出評價對象"
+      ],
+      [
+        "did an amazing job",
+        "肯定工作表現"
+      ],
+      [
+        "finding it.",
+        "補充具體成果"
+      ]
+    ],
+    "8": [
+      [
+        "We know Alice Wong's name",
+        "主句說明已知資訊"
+      ],
+      [
+        "because of BIS's police work,",
+        "原因片語"
+      ],
+      [
+        "right?",
+        "尋求認同"
+      ],
+      [
+        "And now this will lead to justice.",
+        "預期結果"
+      ],
+      [
+        "So there is nothing",
+        "存在句的否定主體"
+      ],
+      [
+        "about the investigation of mega speed",
+        "介系詞片語限定範圍"
+      ],
+      [
+        "that is other than wonderful",
+        "關係子句表達肯定"
+      ],
+      [
+        "with respect to BIS.",
+        "限定評價對象"
+      ],
+      [
+        "They found it,",
+        "第一個動作"
+      ],
+      [
+        "they pursued it",
+        "第二個動作"
+      ],
+      [
+        "and they are leading it to",
+        "進行式，結果接下段"
+      ]
+    ],
+    "9": [
+      [
+        "indictments",
+        "承接前段的結果"
+      ],
+      [
+        "which is their job.",
+        "關係子句補充職責"
+      ],
+      [
+        "This is great police work",
+        "評價偵查工作"
+      ],
+      [
+        "and somehow this has turned into",
+        "轉折說明變化"
+      ],
+      [
+        "that we did at commerce",
+        "口語重起，指出部門"
+      ],
+      [
+        "did something wrong.",
+        "補足被質疑的行為"
+      ],
+      [
+        "The end use review committee",
+        "共同主詞"
+      ],
+      [
+        "makes these decisions,",
+        "第一個動作"
+      ],
+      [
+        "works with law enforcement",
+        "第二個動作與合作對象"
+      ],
+      [
+        "and does it correctly.",
+        "第三個動作與方式"
+      ]
+    ],
+    "10": [
+      [
+        "Good.",
+        "回應前文"
+      ],
+      [
+        "You you um you've famously said",
+        "重起後引述先前發言"
+      ],
+      [
+        "that Jensen Wong is an American treasure.",
+        "引述的內容"
+      ],
+      [
+        "You're obviously",
+        "中斷的起句"
+      ],
+      [
+        "you know him very well.",
+        "描述熟悉程度"
+      ],
+      [
+        "You've spent a great deal of time.",
+        "現在完成式說明投入的時間"
+      ],
+      [
+        "I understand he's criticizing.",
+        "引出未說明對象的批評"
+      ]
+    ],
+    "11": [
+      [
+        "Nvidia",
+        "主詞"
+      ],
+      [
+        "was",
+        "過去式連綴動詞"
+      ],
+      [
+        "a national treasure.",
+        "主詞補語"
+      ]
+    ],
+    "12": [
+      [
+        "Uh Nvidia,",
+        "提出話題"
+      ],
+      [
+        "a a great American company",
+        "同位語介紹公司"
+      ],
+      [
+        "that makes the very best chips",
+        "關係子句描述產品"
+      ],
+      [
+        "and we want them",
+        "表明期望與對象"
+      ],
+      [
+        "to continue to do that.",
+        "不定詞說明期望的行動"
+      ],
+      [
+        "We just want them",
+        "再次提出要求"
+      ],
+      [
+        "to follow the rules",
+        "肯定的行動"
+      ],
+      [
+        "and not sell us out",
+        "並列的否定行動"
+      ],
+      [
+        "to our biggest adversary.",
+        "介系詞指出對方"
+      ],
+      [
+        "I know you agree with that.",
+        "表示相信對方認同"
+      ]
+    ],
+    "13": [
+      [
+        "Totally.",
+        "簡短肯定"
+      ],
+      [
+        "Shouldn't Jensen Wong",
+        "否定疑問句與主詞"
+      ],
+      [
+        "be investigated?",
+        "被動語態"
+      ],
+      [
+        "Sure.",
+        "肯定回應"
+      ],
+      [
+        "What would be bad",
+        "反問有何不妥"
+      ],
+      [
+        "about investigating?",
+        "介系詞後接動名詞"
+      ]
+    ],
+    "14": [
+      [
+        "If if we have suspicion of anything,",
+        "重複起句後提出條件"
+      ],
+      [
+        "we should investigate,",
+        "主句表達建議"
+      ],
+      [
+        "right?",
+        "確認認同"
+      ],
+      [
+        "Trust",
+        "祈使句"
+      ],
+      [
+        "but verify.",
+        "轉折並列的祈使句"
+      ],
+      [
+        "We all the DOJ",
+        "語句不清，提到司法部"
+      ],
+      [
+        "investigate Jensen Wong.",
+        "動作與調查對象"
+      ],
+      [
+        "Oh, I don't know.",
+        "表示不知情"
+      ]
+    ],
+    "15": [
+      [
+        "Was he",
+        "疑問句倒裝"
+      ],
+      [
+        "in on it?",
+        "詢問是否參與"
+      ],
+      [
+        "I that",
+        "重起並前置話題"
+      ],
+      [
+        "I don't know.",
+        "否定回答"
+      ],
+      [
+        "You realize",
+        "引出對方的認知"
+      ],
+      [
+        "how crazy this is.",
+        "感嘆子句強調程度"
+      ]
+    ],
+    "16": [
+      [
+        "The biggest corporation in the world,",
+        "開頭提出企業"
+      ],
+      [
+        "maybe the most powerful CEO in the world,",
+        "改以執行長為敘述主體"
+      ],
+      [
+        "has an affair with",
+        "述語指出所稱關係"
+      ],
+      [
+        "the CEO of Mega Speed,",
+        "介系詞受詞"
+      ],
+      [
+        "who's illegally trafficking",
+        "關係子句的主詞與動作"
+      ],
+      [
+        "billions of dollars of chips",
+        "動作受詞與價值"
+      ],
+      [
+        "that he makes",
+        "關係子句修飾晶片"
+      ],
+      [
+        "to China,",
+        "目的地"
+      ],
+      [
+        "our biggest adversary.",
+        "同位語補充說明"
+      ]
+    ],
+    "17": [
+      [
+        "Why would we not",
+        "第一次起句中斷"
+      ],
+      [
+        "Why would the DOJ",
+        "重新提問並指定主詞"
+      ],
+      [
+        "not investigate that?",
+        "否定詞、動詞與受詞"
+      ]
+    ],
+    "18": [
+      [
+        "Sounds",
+        "省略主詞的連綴動詞"
+      ],
+      [
+        "suspicious",
+        "第一個形容詞補語"
+      ],
+      [
+        "and worthy of investigation.",
+        "並列補語及介系詞片語"
+      ]
+    ],
+    "19": [
+      [
+        "Yeah, I um I I I'm glad",
+        "停頓後表達心情"
+      ],
+      [
+        "Alice Wong is likely to be indicted",
+        "第一個原因"
+      ],
+      [
+        "and that you've informed us of that today",
+        "第二個並列原因"
+      ],
+      [
+        "and I hope",
+        "引出期望"
+      ],
+      [
+        "that that Jensen Wong's activities",
+        "重複連接詞後的主詞"
+      ],
+      [
+        "will be investigated.",
+        "未來被動式"
+      ],
+      [
+        "My my biggest takeaway from today",
+        "提出討論重點"
+      ],
+      [
+        "that I want to get to",
+        "關係子句修飾重點"
+      ],
+      [
+        "is the",
+        "連綴動詞後停頓"
+      ]
+    ],
+    "20": [
+      [
+        "the you equating",
+        "承接前段，指出被質疑的做法"
+      ],
+      [
+        "the entity list",
+        "比較的第一項"
+      ],
+      [
+        "with a private corporation,",
+        "比較的第二項"
+      ],
+      [
+        "a very powerful corporation",
+        "同位語強調企業勢力"
+      ],
+      [
+        "with a powerful CEO",
+        "說明公司領導者"
+      ],
+      [
+        "with an army of lobbyists",
+        "補充遊說人力"
+      ],
+      [
+        "on Capitol Hill",
+        "地點"
+      ],
+      [
+        "that I become uh very well aware of",
+        "插入對此事的了解"
+      ],
+      [
+        "who opposes important legislation",
+        "關係子句說明反對的對象"
+      ],
+      [
+        "that this committee has worked very hard to try to pass",
+        "修飾法案的關係子句"
+      ],
+      [
+        "that you would equate",
+        "重述主要質疑"
+      ],
+      [
+        "the entity list",
+        "第一份清單"
+      ],
+      [
+        "that you control",
+        "限定掌管者"
+      ],
+      [
+        "with internal corporate list",
+        "介系詞引出另一份清單"
+      ],
+      [
+        "that Nvidia controls.",
+        "限定另一方的掌管者"
+      ]
+    ],
+    "21": [
+      [
+        "Why?",
+        "單獨追問原因"
+      ],
+      [
+        "Why would we ever trust",
+        "反問信任的理由"
+      ],
+      [
+        "after all of this?",
+        "交代背景"
+      ],
+      [
+        "Why would we ever trust Nvidia?",
+        "重複反問並點名對象"
+      ]
+    ],
+    "22": [
+      [
+        "Oh, because the liability to Nvidia,",
+        "簡答提出理由"
+      ],
+      [
+        "right?",
+        "確認對方認同"
+      ],
+      [
+        "Mega Speed",
+        "主詞"
+      ],
+      [
+        "is a small company.",
+        "連綴動詞與名詞補語"
+      ]
+    ],
+    "23": [
+      [
+        "They go out of business",
+        "提出倒閉情境"
+      ],
+      [
+        "and all you can do is",
+        "限定可採取的行動"
+      ],
+      [
+        "find the people",
+        "第一個行動"
+      ],
+      [
+        "and indict them,",
+        "並列第二個行動"
+      ],
+      [
+        "right?",
+        "確認語氣"
+      ],
+      [
+        "But if Nvidia sold them chips",
+        "轉折並提出交易條件"
+      ],
+      [
+        "and failed their red flag,",
+        "並列查核失誤"
+      ],
+      [
+        "KYC, know your customer stuff,",
+        "縮寫與口語解釋"
+      ],
+      [
+        "we are going to hold them,",
+        "主句指出追究對象"
+      ],
+      [
+        "you know,",
+        "插入語"
+      ],
+      [
+        "civily liable",
+        "受詞補語說明責任"
+      ],
+      [
+        "for huge amounts of money.",
+        "責任金額"
+      ],
+      [
+        "Huge amounts of money.",
+        "重複強調金額"
+      ]
+    ],
+    "24": [
+      [
+        "They are,",
+        "未完的起句"
+      ],
+      [
+        "this is what you do",
+        "說明慣常做法"
+      ],
+      [
+        "in the banking system.",
+        "適用範圍"
+      ],
+      [
+        "You turn down clients",
+        "動作與受詞"
+      ],
+      [
+        "all the time",
+        "頻率片語"
+      ],
+      [
+        "who try to open an account,",
+        "關係子句修飾客戶"
+      ],
+      [
+        "but if the bank opens them",
+        "轉折並引出開戶條件"
+      ],
+      [
+        "and either is willfully blind",
+        "第一種疏失"
+      ],
+      [
+        "or doesn't do their job,",
+        "第二種疏失"
+      ],
+      [
+        "you're going to hold that giant institution",
+        "主句指出追究對象"
+      ],
+      [
+        "liable.",
+        "受詞補語"
+      ],
+      [
+        "And that's why I like these rules.",
+        "說明喜歡規定的原因"
+      ],
+      [
+        "These are the rules",
+        "重提規定"
+      ],
+      [
+        "and they are the problem with this",
+        "轉入質疑，接下段"
+      ]
+    ],
+    "25": [
+      [
+        "entire conversation today",
+        "補足前段的討論範圍"
+      ],
+      [
+        "equating the entity list",
+        "提出比較的第一項"
+      ],
+      [
+        "which you failed to act more quickly",
+        "關係子句指出行動遲緩"
+      ],
+      [
+        "to put mega speed on",
+        "不定詞說明應採取的行動"
+      ],
+      [
+        "with the internal processes and review",
+        "引出比較的第二項"
+      ],
+      [
+        "of a powerful company",
+        "指出流程所屬企業"
+      ],
+      [
+        "controlled by a powerful CEO",
+        "過去分詞片語交代掌控者"
+      ],
+      [
+        "with powerful connections",
+        "描述人脈"
+      ],
+      [
+        "and and lobbyists all over the place",
+        "並列補充遊說人力"
+      ],
+      [
+        "who spend lots of money",
+        "關係子句說明花費"
+      ],
+      [
+        "to lobby on their behalf.",
+        "不定詞說明目的與受益方"
+      ],
+      [
+        "And yet Tim Teter,",
+        "轉折並引出新主詞"
+      ],
+      [
+        "the general",
+        "職稱接下段"
+      ]
+    ],
+    "26": [
+      [
+        "counsel of Nvidia,",
+        "承接上段的職稱與公司"
+      ],
+      [
+        "testified under oath",
+        "主要動作與作證方式"
+      ],
+      [
+        "here two weeks ago",
+        "地點與時間"
+      ],
+      [
+        "that their internal processes didn't work,",
+        "第一項證詞"
+      ],
+      [
+        "that he never alerted",
+        "第二項證詞的否定動作"
+      ],
+      [
+        "the their own manufacturing partners",
+        "通知對象"
+      ],
+      [
+        "who was on their know your customer list.",
+        "間接問句說明通知內容"
+      ],
+      [
+        "Why would we ever trust this?",
+        "反問可信度"
+      ],
+      [
+        "Why would you trust this company",
+        "追問信任原因"
+      ],
+      [
+        "so much",
+        "標示程度"
+      ],
+      [
+        "that you failed to put mega speed on the entity list?",
+        "結果子句"
+      ]
+    ],
+    "27": [
+      [
+        "Well, you know,",
+        "口語開場"
+      ],
+      [
+        "like when a bank would do that,",
+        "用銀行作假設類比"
+      ],
+      [
+        "you would hold that company",
+        "主句的動詞與受詞"
+      ],
+      [
+        "liable.",
+        "形容詞作受詞補語"
+      ],
+      [
+        "That's why that's why",
+        "重複引出結果"
+      ],
+      [
+        "we fall in love with",
+        "主詞與慣用語"
+      ],
+      [
+        "the rules of BIS.",
+        "喜歡的對象"
+      ]
+    ],
+    "28": [
+      [
+        "You're going to",
+        "主詞與未來表達"
+      ],
+      [
+        "fall in love with",
+        "動詞片語"
+      ],
+      [
+        "the rules of BIS.",
+        "介系詞受詞"
+      ]
+    ],
+    "29": [
+      [
+        "Senator Rickus was right.",
+        "認同前述意見"
+      ],
+      [
+        "Mr. Chairman,",
+        "稱呼主席"
+      ],
+      [
+        "we have got to",
+        "主詞與必要性"
+      ],
+      [
+        "do our job.",
+        "應盡的職責"
+      ],
+      [
+        "Step up",
+        "祈使句號召行動"
+      ],
+      [
+        "and do our part",
+        "並列要求"
+      ],
+      [
+        "to pass stronger export control laws",
+        "不定詞說明目的"
+      ],
+      [
+        "like my AI overwatch.",
+        "舉例說明"
+      ],
+      [
+        "The gain AI bill",
+        "提出另一法案"
+      ],
+      [
+        "that I introduced last year",
+        "關係子句交代提案時間"
+      ],
+      [
+        "that your department opposed",
+        "關係子句交代反對者"
+      ],
+      [
+        "you.",
+        "中斷的代名詞"
+      ],
+      [
+        "They",
+        "下一句主詞"
+      ]
+    ],
+    "30": [
+      [
+        "opposed it",
+        "承接主詞的動詞與受詞"
+      ],
+      [
+        "and they told me",
+        "並列轉述動作"
+      ],
+      [
+        "the commerce department",
+        "轉述子句主詞"
+      ],
+      [
+        "has this under control.",
+        "說明掌控狀況"
+      ],
+      [
+        "We don't need new export control laws",
+        "否定立法需求"
+      ],
+      [
+        "from Congress",
+        "指出立法機關"
+      ],
+      [
+        "because the Commerce Department has this under control.",
+        "原因子句"
+      ],
+      [
+        "And Mr. Chairman,",
+        "轉向主席發言"
+      ],
+      [
+        "clearly that wasn't the case.",
+        "否定前述說法"
+      ]
+    ],
+    "31": [
+      [
+        "We've got to do our job.",
+        "強調職責"
+      ],
+      [
+        "We need to pass",
+        "表達必要行動"
+      ],
+      [
+        "the strongest export control laws",
+        "最高級修飾受詞"
+      ],
+      [
+        "in American history",
+        "比較範圍"
+      ],
+      [
+        "and pass them now",
+        "並列動作強調時機"
+      ],
+      [
+        "before it's too late",
+        "時間子句"
+      ],
+      [
+        "and we see",
+        "並列感官動詞"
+      ],
+      [
+        "something like this",
+        "感官動詞的受詞"
+      ],
+      [
+        "happen again.",
+        "原形動詞與時間副詞"
+      ],
+      [
+        "I yield back.",
+        "結束發言的慣用語"
+      ],
+      [
+        "Senator.",
+        "稱呼"
+      ]
+    ]
+  },
+  "sourceUrl": "https://www.youtube.com/watch?v=fc89Mxf7DuA"
+}
