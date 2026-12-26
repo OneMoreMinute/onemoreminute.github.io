@@ -1044,6 +1044,21 @@ a.p10-contact-icon:focus-visible{outline:3px solid #ad792b;outline-offset:3px}
 #p2-image-dialog .p14-zoom-level{font-size:.72rem}
 }
 
+
+/* p16-stable-lightbox: modal bounds and toolbar stay fixed while only the image scales. */
+#p2-image-dialog[open]{
+ display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:0;
+ width:min(96vw,1400px);height:92vh;height:92dvh;max-height:92vh;max-height:92dvh;
+ overflow:hidden;
+}
+#p2-image-dialog .p11-image-tools{grid-template-columns:52px 52px minmax(42px,1fr) 104px 64px;gap:6px}
+#p2-image-dialog .p11-image-tools button{width:100%;height:44px}
+#p2-image-dialog .p11-image-scroll{min-height:0;height:100%;max-height:none;width:100%;overflow:auto}
+#p2-image-dialog .p11-image-captionline{margin:8px 0 0;line-height:1.35}
+@media(max-width:420px){
+#p2-image-dialog .p11-image-tools{grid-template-columns:44px 44px minmax(34px,1fr) 74px 48px;gap:5px}
+}
+
 </style></head><body id="top"><header class="deck-nav"><div class="nav-inner"><a class="identity" href="#top" data-route="home"><span class="identity-mark" aria-hidden="true">SY</span><span><strong>應家鴻 · Sean Ying</strong><small>PROCESS &amp; SYSTEM ENGINEERING</small></span></a><nav aria-label="主題導覽"><a data-route="home" href="#top" aria-current="page">我的價值</a><a data-route="projects" href="#projects">實作證據</a><a data-route="engage" href="#engage">合作方式</a><a class="p2-career-only" data-route="career-fit" href="#career-fit">任職價值</a></nav></div></header><div class="deck-viewport" id="deck-viewport"><main class="deck-stage"><article class="deck-panel home-panel phase2-home" data-panel="home" id="home" aria-labelledby="home-heading">
 <section class="p2-hero"><div class="wrap p2-hero-grid">
 <div class="p2-intro"><div class="p2-kicker">● SEAN YING · PROCESS &amp; SYSTEM ENGINEERING</div><h1 id="home-heading" tabindex="-1">讓資訊集中，<br><em>讓工作不必重來。</em></h1><p class="p2-sub">資訊整合・流程自動化・系統交付</p><p class="p2-context p2-public-mode">協助企業、團隊與個人，把分散資訊與重複作業變成可用的系統，讓你專注核心工作。我以網通軟體工程和產品經驗主導需求、設計與驗收，由 AI 實作程式。</p><p class="p2-context p2-career-only">有網通軟體工程與產品經驗，能從業務需求釐清、系統整合到品質驗收負責。我主導規格與工程決策，由 AI 實作程式，親自確認成果是否符合需求。</p><div class="p2-actions"><a href="#projects" data-route="projects" class="p2-primary">查看六個案例</a><a href="#engage" data-route="engage" class="p2-secondary p2-public-mode">選擇合作方式</a><a href="#career-fit" data-route="career-fit" class="p2-secondary p2-career-only">我的研發能力</a></div></div>
@@ -1136,7 +1151,7 @@ window.addEventListener("load",()=>{const hash=location.hash.slice(1);if(hash&&r
 (()=>{"use strict";
 const dlg=document.getElementById("p2-image-dialog"),large=document.getElementById("p2-image-large"),cap=document.getElementById("p2-image-caption"),scroll=dlg.querySelector(".p11-image-scroll"),plus=document.getElementById("p14-zoom-in"),minus=document.getElementById("p14-zoom-out"),toggle=document.getElementById("p11-native-toggle"),level=document.getElementById("p14-zoom-level");
 let scale=1,fit=1,mode="fit",loaded=false,token=0;const pointers=new Map();const maxScale=4;
-function fitScale(){return Math.min(1,Math.max(1,scroll.clientWidth)/large.naturalWidth,Math.max(100,window.innerHeight*.70)/large.naturalHeight)}
+function fitScale(){return Math.min(1,Math.max(1,scroll.clientWidth)/large.naturalWidth,Math.max(1,scroll.clientHeight)/large.naturalHeight)}
 function controls(){plus.disabled=!loaded||scale>=maxScale-.001;minus.disabled=!loaded||scale<=fit+.001;toggle.disabled=!loaded;const atFit=mode==="fit";toggle.textContent=atFit?"1:1":"適合螢幕";toggle.setAttribute("aria-label",atFit?"切換 1:1 原始像素":"適合螢幕");toggle.setAttribute("aria-pressed",String(mode==="native"));level.textContent=loaded?Math.round(scale*100)+"%"+(atFit?" · 適合":""):"載入中"}
 function center(){const box=scroll.getBoundingClientRect();return {x:box.left+box.width/2,y:box.top+box.height/2}}
 function apply(next,kind,point=center()){
@@ -1162,11 +1177,11 @@ for(const img of document.querySelectorAll(".actual-shot img")){
  const btn=document.createElement("button");btn.type="button";btn.className="p2-shot-button";btn.setAttribute("aria-label","放大："+(img.alt||"產品畫面"));img.before(btn);btn.append(img);
  const meta=document.createElement("span");meta.className="p11-image-meta";const showSize=()=>{meta.textContent=img.dataset.originalSrc?"原圖 "+img.dataset.originalWidth+" × "+img.dataset.originalHeight+" px":"儲存尺寸 "+img.naturalWidth+" × "+img.naturalHeight+" px"};img.closest("figure")?.querySelector("figcaption")?.append(meta);if(img.complete&&img.naturalWidth)showSize();else img.addEventListener("load",showSize,{once:true});
  btn.addEventListener("click",()=>{const run=++token;loaded=false;mode="fit";scale=fit=1;pointers.clear();large.removeAttribute("src");large.removeAttribute("style");large.alt=img.alt;dlg.classList.remove("p11-native","p14-zoomed");scroll.scrollLeft=scroll.scrollTop=0;controls();cap.textContent=img.alt+"｜載入原圖…";let fallback=!img.dataset.originalSrc;
- large.onload=()=>{if(run!==token||!dlg.open)return;loaded=true;fit=fitScale();apply(fit,"fit");cap.textContent=img.alt+"｜"+(fallback?"顯示縮圖 ":"原始解析度 ")+large.naturalWidth+" × "+large.naturalHeight+" px"};
+ large.onload=()=>{if(run!==token||!dlg.open)return;loaded=true;cap.textContent=img.alt+"｜"+(fallback?"顯示縮圖 ":"原始解析度 ")+large.naturalWidth+" × "+large.naturalHeight+" px";fit=fitScale();apply(fit,"fit")};
  large.onerror=()=>{if(run!==token)return;if(!fallback){fallback=true;large.src=img.src}else{cap.textContent="圖片無法載入";loaded=false;controls()}};
  dlg.showModal();large.src=img.dataset.originalSrc||img.src;if(large.complete&&large.naturalWidth)large.onload();
  });
 }
 for(const v of document.querySelectorAll(".viztitle")){if(v.closest(".case")&&v.parentElement.querySelector(".actual-shot")){let x=document.createElement("span");x.className="p2-shot-help";x.textContent="點圖放大";v.append(x)}}
-document.getElementById("p2-close-image").addEventListener("click",()=>dlg.close());dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});dlg.addEventListener("close",()=>{token++;loaded=false;pointers.clear()});
+document.getElementById("p2-close-image").addEventListener("click",()=>dlg.close());let downOutside=false;const outside=e=>{const r=dlg.getBoundingClientRect();return e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom};dlg.addEventListener("pointerdown",e=>{downOutside=e.target===dlg&&outside(e)});dlg.addEventListener("click",e=>{if(downOutside&&e.target===dlg&&outside(e))dlg.close();downOutside=false});dlg.addEventListener("close",()=>{token++;loaded=false;pointers.clear()});
 })();</script></body></html>
