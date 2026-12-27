@@ -1759,8 +1759,16 @@ body .deck-panel .p83-profile .p83-background-details>.p31-service-content{backg
 @media(max-width:760px){.p83-profile>.p29-flow-head{padding:14px 13px}body .deck-panel .p83-profile .p83-background-heading{padding:8px 13px;min-height:44px}.p83-background-heading h3{font-size:15px}.p83-background-heading .p31-menu-icon{width:24px;height:24px;flex-basis:24px}body .deck-panel .p83-profile .p83-background-details>.p31-service-content{padding:12px 13px}.p83-profile-columns{grid-template-columns:minmax(0,1fr);gap:0}.p83-profile-columns dl+dl{border-top:1px solid #b3cbd0}.p83-profile-columns dl+dl>div:first-child{padding-top:11px}}
 /* p84-about-reading: keep the profile readable without hiding content. */
 @media(min-width:761px){
- body .deck-panel[data-panel="about"] .p82-about{max-width:900px}
+ body .deck-panel[data-panel="about"] .p82-about{max-width:760px}
  body .deck-panel[data-panel="about"] .p83-profile>.p29-flow-head{padding:18px 20px}
+}
+/* p85-profile-rows: use a comfortable single-column profile list. */
+@media(min-width:761px){
+ .p83-profile-columns{grid-template-columns:minmax(0,1fr);gap:0}
+ .p83-profile-columns dl>div{display:grid;grid-template-columns:10.5em minmax(0,1fr);align-items:start;gap:14px;padding:11px 0}
+ .p83-profile-columns dt{margin:0}
+ .p83-profile-columns dl+dl{border-top:1px solid #b3cbd0}
+ .p83-profile-columns dl+dl>div:first-child{padding-top:11px}
 }
 </style></head><body id="top"><header class="deck-nav"><div class="nav-inner"><a class="identity p24-brand p26-wordmark p28-brand-lockup" href="#top" data-route="home" aria-label="Sean Y.｜Reclaim your time｜回首頁" title="回首頁"><svg class="p28-brand-mark" viewBox="0 0 512 576" width="512" height="576" focusable="false" aria-hidden="true"><path fill="#ffffff" d="M70 12 H426 Q443 12 456 24 L486 52 Q497 63 483 69 L175 183 Q160 189 160 205 V480 Q160 492 150 499 L46 564 Q35 571 24 562 L13 552 Q6 544 6 533 V70 Q6 53 19 43 L55 19 Q62 12 70 12 Z"/><path fill="#22b7a5" d="M498 89 Q505 90 506 101 V552 Q506 573 486 566 L310 484 Q297 478 297 466 V211 Q297 198 308 191 L487 91 Q493 87 498 89 Z"/></svg><span class="p28-brand-text"><span class="p26-wordmark-name">Sean Y.</span><small class="p26-brand-slogan">Reclaim your time</small></span></a><nav aria-label="主題導覽"><a data-route="home" href="#top">首頁</a><a data-route="projects" href="#projects">作品集</a><a data-route="career-fit" href="#career-fit" aria-label="如何優化流程？"><span class="p82-nav-full">如何優化流程？</span><span class="p82-nav-short" aria-hidden="true">流程優化</span></a><a data-route="engage" href="#engage">合作方式</a><a data-route="about" href="#about">關於我</a></nav></div></header><div class="deck-viewport" id="deck-viewport"><main class="deck-stage"><div class="p47-loading" role="status"><strong>正在載入作品集…</strong><p>若畫面長時間未更新，請重新整理網頁。</p><noscript><p>此網站需要啟用 JavaScript 才能瀏覽各頁，請啟用後重新整理。</p></noscript></div><article class="deck-panel home-panel phase2-home" data-panel="home" id="home" aria-labelledby="home-heading" hidden inert aria-hidden="true">
 <section class="p2-hero"><div class="wrap p2-hero-grid">
