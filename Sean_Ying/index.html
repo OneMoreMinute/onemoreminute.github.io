@@ -1787,8 +1787,21 @@ body .p2-hero .p94-hero-art img{display:block;width:100%;height:auto;max-width:1
  body .p2-hero .p94-hero-art{width:100%;margin:0;justify-self:end}
  body .p2-hero .p2-intro{min-width:0}
 }
-@media(min-width:761px) and (max-width:979px){body .p2-hero .p94-hero-art{width:min(100%,300px);margin:18px 0 0 auto}}
-@media(max-width:350px){body .p2-hero .p94-hero-art{width:min(100%,184px);margin-top:10px}}
+/* Keep the introduction full-width, then pair its actions and illustration in one row. */
+@media(max-width:979px){
+ body .p2-hero .p2-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:16px;row-gap:0;align-items:center}
+ body .p2-hero .p2-intro{display:contents}
+ body .p2-hero .p2-intro h1,body .p2-hero .p2-intro>p{grid-column:1/-1}
+ body .p2-hero .p2-actions{grid-column:1;align-self:center}
+ body .p2-hero .p94-hero-art{grid-column:2;width:min(100%,300px);margin:0;justify-self:end}
+ body .p2-hero .p2-actions a:is(.p2-primary,.p2-secondary){display:flex;align-items:center;justify-content:center;min-height:44px}
+}
+@media(max-width:760px){
+ body .p2-hero .p2-hero-grid{grid-template-columns:minmax(128px,.83fr) minmax(0,1fr);column-gap:12px}
+ body .p2-hero .p2-actions{display:flex;flex-direction:column;align-items:stretch;gap:6px}
+ body .p2-hero .p2-actions a:is(.p2-primary,.p2-secondary){width:100%;min-height:44px;text-align:center}
+ body .p2-hero .p94-hero-art{width:min(100%,230px);justify-self:center}
+}
 /* LinkedIn white in mark supplied by the official LinkedIn CDN. */
 footer.p17-fixed-footer .p10-contact-icon.p10-linkedin{padding:0}
 footer.p17-fixed-footer .p10-contact-icon.p10-linkedin img{width:40px;height:40px;display:block;object-fit:contain;pointer-events:none}
