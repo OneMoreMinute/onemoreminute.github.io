@@ -1,0 +1,1628 @@
+{
+  "schema": "real-english-public-course-v1",
+  "id": "si8nsyiyq2a",
+  "title": "貓為什麼這麼古怪？從獵食與躲藏讀懂家貓的本能",
+  "subtitle": "Why do cats act so weird? - Tony Buffington",
+  "videoId": "sI8NsYIyQ2A",
+  "category": "自然科普英語｜中級 B1–B2",
+  "rights": "公開利用權待人工確認；時間尚未核音",
+  "chapters": [
+    "從貓咪影片看奇妙的日常",
+    "獵食者也是獵物",
+    "爬高、撲玩具與探洞的本能",
+    "為什麼貓愛抓家具？",
+    "躲藏與隱匿氣味",
+    "呼嚕聲的祕密",
+    "在貓眼中，我們是誰？"
+  ],
+  "speakers": {
+    "?": "講者待核對"
+  },
+  "lesson": [
+    {
+      "id": 1,
+      "start": 6,
+      "end": 12,
+      "speaker": "?",
+      "chapter": 0,
+      "en": "Why do cats do that?",
+      "zh": "貓為什麼會那樣做？",
+      "words": [
+        [
+          "do that",
+          "做出那樣的舉動"
+        ]
+      ],
+      "grammar": "Why 放在句首問原因。第一個 do 是構成疑問句的助動詞，第二個 do 才是表示「做」的主要動詞。",
+      "note": "自測：哪一個 do 表示實際動作？答案：第二個。解析：第一個 do 放在主詞 cats 前，協助構成問句。"
+    },
+    {
+      "id": 2,
+      "start": 12,
+      "end": 32,
+      "speaker": "?",
+      "chapter": 0,
+      "en": "They're cute, they're lovable, and judging by the 26 billions views of over 2 million YouTube videos of them pouncing, bouncing, climbing, cramming, stalking, clawing, chattering, and purring, one thing is certain: cats are very entertaining.",
+      "zh": "貓既可愛又討人喜歡。YouTube 上有超過兩百萬支貓咪影片，拍下牠們飛撲、蹦跳、攀爬、硬擠進小空間、潛行跟蹤、用爪子抓、喀喀叫和發出呼嚕聲的模樣。從這些影片累計兩百六十億次的觀看數來看，有一件事可以確定：貓真的很有娛樂效果。",
+      "words": [
+        [
+          "lovable",
+          "討人喜歡的"
+        ],
+        [
+          "judging by",
+          "從……來判斷"
+        ],
+        [
+          "pouncing",
+          "猛撲"
+        ],
+        [
+          "stalking",
+          "悄悄跟蹤"
+        ],
+        [
+          "entertaining",
+          "逗趣的"
+        ]
+      ],
+      "grammar": "judging by 引出判斷依據。先跳過中間一長串動作，找到 one thing is certain，再看冒號後面如何說明這件事。從 pouncing 到 purring 的八個動作都由 them 指的貓做出。",
+      "note": "原字幕第 3 筆的 26 billions views 疑為轉錄誤差，待核音。明確數字後通常寫 26 billion views。譯文按原數字換算，未查證觀看數。"
+    },
+    {
+      "id": 3,
+      "start": 32,
+      "end": 40,
+      "speaker": "?",
+      "chapter": 0,
+      "en": "These somewhat strange feline behaviors, both amusing and baffling, leave many of us asking, \"Why do cats do that?\"",
+      "zh": "貓的這些行為有點奇怪，既逗趣又令人摸不著頭緒，讓許多人忍不住問：「貓為什麼會那樣做？」",
+      "words": [
+        [
+          "somewhat",
+          "有點、稍微"
+        ],
+        [
+          "feline",
+          "貓的"
+        ],
+        [
+          "amusing",
+          "逗趣的"
+        ],
+        [
+          "baffling",
+          "令人費解的"
+        ]
+      ],
+      "grammar": "both … and … 把兩種感受並列。leave 加受詞再接現在分詞 asking，表示這些行為讓人產生疑問。句子的主詞是 behaviors，動詞是 leave。",
+      "note": ""
+    },
+    {
+      "id": 4,
+      "start": 40,
+      "end": 49,
+      "speaker": "?",
+      "chapter": 1,
+      "en": "Throughout time, cats were simultaneously solitary predators of smaller animals and prey for larger carnivores.",
+      "zh": "長久以來，貓既是獨自獵捕小動物的獵食者，同時也是大型肉食動物的獵物。",
+      "words": [
+        [
+          "simultaneously",
+          "同時"
+        ],
+        [
+          "solitary",
+          "獨自行動的"
+        ],
+        [
+          "predators",
+          "獵食者"
+        ],
+        [
+          "prey",
+          "獵物"
+        ],
+        [
+          "carnivores",
+          "肉食動物"
+        ]
+      ],
+      "grammar": "were 後有兩個並列的主詞補語，分別是 predators 和 prey。注意 of 後面是貓捕食的對象，for 後面則是會捕食貓的動物。",
+      "note": "自測：對大型肉食動物而言，貓是哪一種角色？答案：獵物。解析：prey for 後面的 larger carnivores 是獵食的一方。"
+    },
+    {
+      "id": 5,
+      "start": 49,
+      "end": 60,
+      "speaker": "?",
+      "chapter": 1,
+      "en": "As both predator and prey, survival of their species depended on crucial instinctual behaviors which we still observe in wild and domestic cats today.",
+      "zh": "貓既要獵食，又得提防自己被吃掉。牠們這個物種能否存續，取決於幾種關鍵的本能行為。直到今天，我們仍能在野生貓和家貓身上觀察到這些行為。",
+      "words": [
+        [
+          "depended on",
+          "仰賴、取決於"
+        ],
+        [
+          "crucial",
+          "關鍵的"
+        ],
+        [
+          "instinctual",
+          "出於本能的"
+        ],
+        [
+          "domestic cats",
+          "家貓"
+        ]
+      ],
+      "grammar": "depended on 的主詞是 survival，說明生存仰賴什麼。which 引導關係子句，代替 behaviors 作 observe 的受詞。",
+      "note": ""
+    },
+    {
+      "id": 6,
+      "start": 60,
+      "end": 73,
+      "speaker": "?",
+      "chapter": 1,
+      "en": "While the feline actions of your house cat Grizmo might seem perplexing, in the wild, these same behaviors, naturally bred into cats for millions of years, would make Grizmo a super cat.",
+      "zh": "你家的貓 Grizmo 有些舉動或許讓你一頭霧水，但到了野外，這些經過數百萬年自然演化、深植於貓天性中的行為，足以讓 Grizmo 成為一隻超級貓。",
+      "words": [
+        [
+          "perplexing",
+          "令人困惑的"
+        ],
+        [
+          "in the wild",
+          "在野外"
+        ],
+        [
+          "bred into",
+          "經繁衍而深植於"
+        ]
+      ],
+      "grammar": "While 在這裡表示「雖然」。逗號間的 naturally bred … 修飾 behaviors。主句用 would 設想野外情境，make 加受詞 Grizmo 再接名詞補語 a super cat。",
+      "note": "自測：While 在這裡表示時間還是讓步？答案：讓步。解析：作者對比同一種行為在家裡和野外給人的不同印象。"
+    },
+    {
+      "id": 7,
+      "start": 73,
+      "end": 84,
+      "speaker": "?",
+      "chapter": 2,
+      "en": "Enabled by their unique muscular structure and keen balancing abilities, cats climbed to high vantage points to survey their territory and spot prey in the wild.",
+      "zh": "貓靠著獨特的肌肉構造和敏銳的平衡感，能爬到視野好的高處，從那裡巡視地盤，發現野外的獵物。",
+      "words": [
+        [
+          "muscular",
+          "肌肉的"
+        ],
+        [
+          "vantage points",
+          "視野有利的觀察位置"
+        ],
+        [
+          "survey",
+          "巡視、查看"
+        ],
+        [
+          "territory",
+          "地盤、領域"
+        ],
+        [
+          "spot",
+          "發現、看見"
+        ]
+      ],
+      "grammar": "句首 Enabled by … 說明貓具備哪些有利條件，修飾主詞 cats。to survey 和後面的 spot 共用一個 to，指出爬高的兩個目的。",
+      "note": ""
+    },
+    {
+      "id": 8,
+      "start": 84,
+      "end": 97,
+      "speaker": "?",
+      "chapter": 2,
+      "en": "Grizmo doesn't need these particular skills to find and hunt down dinner in her food bowl today, but instinctually, viewing the living room from the top of the bookcase is exactly what she has evolved to do.",
+      "zh": "如今 Grizmo 在自己的食碗裡找到並「獵取」晚餐，已經用不著這些本領了。不過，憑著本能從書櫃頂端俯瞰客廳，正是牠一路演化而來的看家本領。",
+      "words": [
+        [
+          "hunt down",
+          "追捕到手"
+        ],
+        [
+          "instinctually",
+          "出於本能地"
+        ],
+        [
+          "bookcase",
+          "書櫃"
+        ],
+        [
+          "evolved",
+          "演化"
+        ]
+      ],
+      "grammar": "but 後面先找單數動詞 is。從 viewing 到 bookcase 的整個動名詞片語是主詞。what she has evolved to do 作補語，說明這個動作正是演化的結果。",
+      "note": "自測：is 的主詞是 bookcase 嗎？答案：不是。解析：主詞是從書櫃頂端看客廳這個動作，bookcase 只是地點片語的一部分。"
+    },
+    {
+      "id": 9,
+      "start": 97,
+      "end": 104,
+      "speaker": "?",
+      "chapter": 2,
+      "en": "As wild predators, cats are opportunistic and hunt whenever prey is available.",
+      "zh": "在野外，貓是會把握機會的獵食者，只要有獵物可捕就會出獵。",
+      "words": [
+        [
+          "opportunistic",
+          "會把握獵食機會的"
+        ],
+        [
+          "whenever",
+          "每當、只要"
+        ],
+        [
+          "available",
+          "有機會取得的"
+        ]
+      ],
+      "grammar": "cats 同時是 are 和 hunt 的主詞。whenever 引導時間副詞子句，表示每逢條件具備，這個行為就會發生。",
+      "note": ""
+    },
+    {
+      "id": 10,
+      "start": 104,
+      "end": 114,
+      "speaker": "?",
+      "chapter": 2,
+      "en": "Since most cat prey are small, cats in the wild needed to eat many times each day, and use a stalk, pounce, kill, eat strategy to stay fed.",
+      "zh": "由於貓的獵物大多很小，野外的貓每天得進食好幾次。為了填飽肚子，牠們採取一套策略：潛行跟蹤、猛撲、咬死獵物，然後吃掉。",
+      "words": [
+        [
+          "stalk",
+          "潛行跟蹤"
+        ],
+        [
+          "pounce",
+          "猛撲"
+        ],
+        [
+          "strategy",
+          "策略"
+        ],
+        [
+          "stay fed",
+          "維持飽足"
+        ]
+      ],
+      "grammar": "Since 在句首解作「因為」，後面才說明進食頻率。stalk、pounce、kill、eat 四個動作合起來修飾 strategy。to stay fed 點出採取這套策略的目的。",
+      "note": ""
+    },
+    {
+      "id": 11,
+      "start": 114,
+      "end": 122,
+      "speaker": "?",
+      "chapter": 2,
+      "en": "This is why Grizmo prefers to chase and pounce on little toys and eat small meals over the course of the day and night.",
+      "zh": "所以 Grizmo 喜歡追著小玩具跑，再撲上去，也喜歡在白天和夜裡分好幾次吃，每次吃一點。",
+      "words": [
+        [
+          "prefers",
+          "較喜歡"
+        ],
+        [
+          "chase",
+          "追逐"
+        ],
+        [
+          "pounce on",
+          "撲向"
+        ],
+        [
+          "over the course of",
+          "在……這段期間"
+        ]
+      ],
+      "grammar": "This is why 後面接前述原因帶來的結果。prefers to 後的 chase、pounce 和 eat 共用 to。留意 chase 直接接受詞，pounce 則搭配 on。",
+      "note": "自測：為什麼 Grizmo 習慣少量多餐？答案：野外的獵物多半很小，貓得多次進食。解析：This 指向上一段描述的獵食與進食模式。"
+    },
+    {
+      "id": 12,
+      "start": 122,
+      "end": 144,
+      "speaker": "?",
+      "chapter": 2,
+      "en": "Also, small prey tend to hide in tiny spaces in their natural environments, so one explanation for Grizmo's propensity to reach into containers and openings is that she is compelled by the same curiosity that helped ensure the continuation of her species for millions of years before.",
+      "zh": "此外，小型獵物在自然環境中往往躲在狹小的地方。Grizmo 愛把爪子伸進容器和洞口，其中一種解釋是，驅使牠這麼做的，正是數百萬年來幫助貓這個物種延續下去的好奇心。",
+      "words": [
+        [
+          "tend to",
+          "往往會"
+        ],
+        [
+          "propensity",
+          "傾向、習性"
+        ],
+        [
+          "reach into",
+          "伸進去探摸"
+        ],
+        [
+          "compelled",
+          "受到驅使的"
+        ],
+        [
+          "curiosity",
+          "好奇心"
+        ]
+      ],
+      "grammar": "so 後的主句可先抓出 one explanation … is that …。第一個 that 引出解釋內容，第二個 that 引導關係子句，修飾 curiosity。",
+      "note": "one explanation 表示一種可能的解釋，並未排除其他原因。"
+    },
+    {
+      "id": 13,
+      "start": 144,
+      "end": 150,
+      "speaker": "?",
+      "chapter": 3,
+      "en": "In the wild, cats needed sharp claws for climbing, hunting, and self-defense.",
+      "zh": "在野外，貓需要鋒利的爪子來攀爬、狩獵和自衛。",
+      "words": [
+        [
+          "sharp",
+          "鋒利的"
+        ],
+        [
+          "claws",
+          "爪子"
+        ],
+        [
+          "self-defense",
+          "自衛"
+        ]
+      ],
+      "grammar": "for 引出爪子的三種用途。climbing 和 hunting 是動名詞，和名詞 self-defense 一起作介系詞 for 的受詞。",
+      "note": ""
+    },
+    {
+      "id": 14,
+      "start": 150,
+      "end": 159,
+      "speaker": "?",
+      "chapter": 3,
+      "en": "Sharpening their claws on nearby surfaces kept them conditioned and ready, helped stretch their back and leg muscles, and relieve some stress, too.",
+      "zh": "貓在身邊的物體表面磨爪，能讓爪子保持良好狀態、隨時派上用場，也有助於伸展背部和腿部的肌肉，還能舒緩一些壓力。",
+      "words": [
+        [
+          "sharpening",
+          "磨利"
+        ],
+        [
+          "surfaces",
+          "物體表面"
+        ],
+        [
+          "stretch",
+          "伸展"
+        ],
+        [
+          "relieve",
+          "舒緩"
+        ]
+      ],
+      "grammar": "Sharpening 開頭的動名詞片語是主詞。kept 後面的 them 指爪子，conditioned 和 ready 說明爪子維持的狀態。helped 後用原形動詞 stretch 和 relieve。",
+      "note": "自測：kept them 中的 them 指什麼？答案：貓的爪子。解析：磨爪能使爪子隨時可用，nearby surfaces 是磨爪的位置。"
+    },
+    {
+      "id": 15,
+      "start": 159,
+      "end": 167,
+      "speaker": "?",
+      "chapter": 3,
+      "en": "So, it's not that Grizmo hates your couch, chair, ottoman, pillows, curtains, and everything else you put in her environment.",
+      "zh": "所以，Grizmo 並不是討厭你的沙發、椅子、腳凳、抱枕、窗簾，還有你擺在牠生活空間裡的其他所有東西。",
+      "words": [
+        [
+          "couch",
+          "沙發"
+        ],
+        [
+          "ottoman",
+          "軟墊腳凳"
+        ],
+        [
+          "curtains",
+          "窗簾"
+        ],
+        [
+          "everything else",
+          "其他一切東西"
+        ]
+      ],
+      "grammar": "it's not that 後面接一個完整子句，用來排除一種解釋。everything else 後面省略了關係代名詞，you put in her environment 限定指哪些東西。",
+      "note": ""
+    },
+    {
+      "id": 16,
+      "start": 167,
+      "end": 177,
+      "speaker": "?",
+      "chapter": 3,
+      "en": "She's ripping these things to shreds and keeping her claws in tip-top shape because this is exactly what her ancestors did in order to survive.",
+      "zh": "牠一邊把這些東西抓得稀巴爛，一邊讓自己的爪子保持最佳狀態，因為這正是牠的祖先為了生存所做的事。",
+      "words": [
+        [
+          "to shreds",
+          "成碎片、成碎條"
+        ],
+        [
+          "in tip-top shape",
+          "處於最佳狀態"
+        ],
+        [
+          "ancestors",
+          "祖先"
+        ],
+        [
+          "in order to",
+          "為了"
+        ]
+      ],
+      "grammar": "She's 在此是 She is，後面並列 ripping 和 keeping。because 引出原因，其中 what her ancestors did 說明祖先的行為，in order to 則說明目的。",
+      "note": ""
+    },
+    {
+      "id": 17,
+      "start": 177,
+      "end": 186,
+      "speaker": "?",
+      "chapter": 4,
+      "en": "As animals that were preyed upon, cats evolved to not get caught, and in the wild, the cats that were the best at avoiding predators thrived.",
+      "zh": "貓也曾是其他動物的獵物，因此演化出了避免被抓到的本領。在野外，最擅長避開獵食者的貓生存繁衍得最好。",
+      "words": [
+        [
+          "preyed upon",
+          "遭到捕食"
+        ],
+        [
+          "get caught",
+          "被抓到"
+        ],
+        [
+          "avoiding",
+          "避開"
+        ],
+        [
+          "thrived",
+          "生存繁衍得很好"
+        ]
+      ],
+      "grammar": "prey on 表示捕食，換成被動語態 were preyed upon 時，主詞是被捕食的一方。後半句先讀 the cats thrived，再看中間的關係子句限定了哪些貓。",
+      "note": "自測：thrived 的主詞是 predators 嗎？答案：不是，是 the cats。解析：predators 是 avoiding 的受詞，屬於修飾貓的關係子句。"
+    },
+    {
+      "id": 18,
+      "start": 186,
+      "end": 195,
+      "speaker": "?",
+      "chapter": 4,
+      "en": "So at your house today, Grizmo is an expert at squeezing into small spaces and seeking out and hiding in unconventional spots.",
+      "zh": "於是，今天在你家裡，Grizmo 成了鑽進狹小空間的高手，還很會找出意想不到的角落，躲在裡面。",
+      "words": [
+        [
+          "an expert at",
+          "做某事的高手"
+        ],
+        [
+          "squeezing into",
+          "擠進、鑽進"
+        ],
+        [
+          "seeking out",
+          "特地找出"
+        ],
+        [
+          "unconventional",
+          "不尋常的"
+        ]
+      ],
+      "grammar": "an expert at 後面用動名詞表示擅長的事情。seeking out 和 hiding in 共用後面的 unconventional spots，意思是先找到這些地方，再躲進去。",
+      "note": ""
+    },
+    {
+      "id": 19,
+      "start": 195,
+      "end": 206,
+      "speaker": "?",
+      "chapter": 4,
+      "en": "It also explains why she prefers a clean and odor-free litter box. That's less likely to give away her location to any predators that may be sniffing around nearby.",
+      "zh": "這也解釋了牠為什麼偏好乾淨、沒有異味的貓砂盆。這樣一來，附近可能正四處嗅探的獵食者，就比較不容易察覺牠的位置。",
+      "words": [
+        [
+          "odor-free",
+          "沒有異味的"
+        ],
+        [
+          "litter box",
+          "貓砂盆"
+        ],
+        [
+          "give away",
+          "洩露、暴露"
+        ],
+        [
+          "sniffing around",
+          "四處嗅探"
+        ]
+      ],
+      "grammar": "why she prefers … 是 explains 的受詞，使用直述句語序。less likely to 表示發生的機會較低，that may be sniffing … 修飾 predators。",
+      "note": "自測：give away 在這裡是贈送嗎？答案：不是，是暴露。解析：受詞 her location 是位置資訊，氣味可能讓獵食者知道貓在哪裡。"
+    },
+    {
+      "id": 20,
+      "start": 206,
+      "end": 214,
+      "speaker": "?",
+      "chapter": 5,
+      "en": "Considering everything we do know about cats, it seems that one of their most predominate behaviors is still one of the most mysterious.",
+      "zh": "儘管我們對貓確實已有不少了解，牠們最常見的行為之一，似乎仍是最神祕的行為之一。",
+      "words": [
+        [
+          "considering",
+          "考量到、想到"
+        ],
+        [
+          "behaviors",
+          "行為、習性"
+        ],
+        [
+          "mysterious",
+          "神祕的"
+        ]
+      ],
+      "grammar": "we do know 中的 do 強調「確實知道」。it seems that 用來保留語氣。子句主詞的核心是 one，因此即使後面跟著複數 behaviors，動詞仍用 is。",
+      "note": "第 63 筆字幕使用 predominate，這個位置較常見的形容詞為 predominant。保留原文，待核音。"
+    },
+    {
+      "id": 21,
+      "start": 214,
+      "end": 221,
+      "speaker": "?",
+      "chapter": 5,
+      "en": "Cats may purr for any number of reasons, such as happiness, stress, and hunger.",
+      "zh": "貓發出呼嚕聲的原因可能有很多，像是開心、感到壓力，或是肚子餓。",
+      "words": [
+        [
+          "purr",
+          "發出呼嚕聲"
+        ],
+        [
+          "any number of",
+          "許多、各式各樣的"
+        ],
+        [
+          "such as",
+          "例如"
+        ],
+        [
+          "hunger",
+          "飢餓"
+        ]
+      ],
+      "grammar": "may 加原形動詞 purr 表示可能性。any number of 後接複數名詞，表示有許多可能。such as 引出例子，並沒有列完所有原因。",
+      "note": "自測：聽到呼嚕聲就能確定貓很開心嗎？答案：不能。解析：文中還列出壓力和飢餓，may 也保留其他可能。"
+    },
+    {
+      "id": 22,
+      "start": 221,
+      "end": 231,
+      "speaker": "?",
+      "chapter": 5,
+      "en": "But curiously, the frequency of their purrs, between 25 and 150 hertz, is within a range that can promote tissue regeneration.",
+      "zh": "但有趣的是，貓呼嚕聲的頻率介於 25 到 150 赫茲，落在文中所說能促進組織再生的頻率範圍內。",
+      "words": [
+        [
+          "frequency",
+          "頻率"
+        ],
+        [
+          "hertz",
+          "赫茲，頻率單位"
+        ],
+        [
+          "within a range",
+          "在某個範圍內"
+        ],
+        [
+          "promote",
+          "促進"
+        ],
+        [
+          "tissue regeneration",
+          "組織再生"
+        ]
+      ],
+      "grammar": "兩個逗號之間的 between … and … 補充頻率數值。主要動詞 is 和單數主詞 frequency 一致。that 引導關係子句，說明 range 的特性。",
+      "note": "數值照錄來源字幕。這裡練習讀懂作者的說法，下一段的推測仍須保留可能語氣。"
+    },
+    {
+      "id": 23,
+      "start": 231,
+      "end": 243,
+      "speaker": "?",
+      "chapter": 5,
+      "en": "So while her purring makes Grizmo an excellent nap companion, it is also possible that her purr is healing her muscles and bones, and maybe even yours, too.",
+      "zh": "所以，Grizmo 的呼嚕聲固然讓牠成了陪你午睡的好夥伴，但也有可能正在幫助牠的肌肉和骨骼修復，說不定連你的肌肉和骨骼也受益。",
+      "words": [
+        [
+          "nap",
+          "午睡、小睡"
+        ],
+        [
+          "companion",
+          "陪伴的夥伴"
+        ],
+        [
+          "healing",
+          "幫助修復"
+        ],
+        [
+          "muscles",
+          "肌肉"
+        ]
+      ],
+      "grammar": "while 引出讓步子句。it is possible that 把後面的敘述標為推測。yours 是所有格代名詞，代替前面提到的肌肉和骨骼，避免重複。",
+      "note": "自測：作者有斷言呼嚕聲一定能讓人康復嗎？答案：沒有。解析：possible 與 maybe 都表達推測，yours 指聽者的肌肉和骨骼。"
+    },
+    {
+      "id": 24,
+      "start": 243,
+      "end": 252,
+      "speaker": "?",
+      "chapter": 6,
+      "en": "They developed through time as both solitary predators that hunted and killed to eat, and stealthy prey that hid and escaped to survive.",
+      "zh": "在漫長的演化過程中，貓同時扮演兩種角色：牠們是獨行的獵食者，靠獵捕、殺死獵物來進食，也是行蹤隱密的獵物，靠躲藏和逃脫來保命。",
+      "words": [
+        [
+          "developed",
+          "逐漸演變"
+        ],
+        [
+          "stealthy",
+          "行動隱密的"
+        ],
+        [
+          "escaped",
+          "逃脫"
+        ],
+        [
+          "survive",
+          "生存"
+        ]
+      ],
+      "grammar": "both … and … 連接 predators 和 prey。兩個 that 子句各修飾一種身分，再用 to eat 和 to survive 分別說明行動的目的。",
+      "note": "句首 They 指貓，呼應第 4 段提出的雙重身分。"
+    },
+    {
+      "id": 25,
+      "start": 252,
+      "end": 266,
+      "speaker": "?",
+      "chapter": 6,
+      "en": "So cats today retain many of the same instincts that allowed them to thrive in the wild for millions of years. This explains some of their seemingly strange behaviors. To them, our homes are their jungles.",
+      "zh": "所以，今天的貓仍保有許多當年的本能，正是這些本能讓牠們數百萬年來得以在野外生存繁衍。這就解釋了牠們有些看來很奇怪的行為。對牠們來說，我們的家就是牠們的叢林。",
+      "words": [
+        [
+          "retain",
+          "保有、保留"
+        ],
+        [
+          "instincts",
+          "本能"
+        ],
+        [
+          "thrive",
+          "茁壯、生存繁衍"
+        ],
+        [
+          "seemingly",
+          "看似"
+        ]
+      ],
+      "grammar": "that 引導關係子句修飾 instincts。allow 加受詞再接 to 和原形動詞，表示使某人或某物得以做某事。To them 把觀點切換到貓的角度。",
+      "note": ""
+    },
+    {
+      "id": 26,
+      "start": 266,
+      "end": 270,
+      "speaker": "?",
+      "chapter": 6,
+      "en": "But if this is the case, in our own cat's eyes, who are we?",
+      "zh": "但如果真是這樣，在自家貓咪眼中，我們又是誰呢？",
+      "words": [
+        [
+          "if this is the case",
+          "如果真是這樣"
+        ],
+        [
+          "in our own cat's eyes",
+          "在自家貓咪眼中"
+        ]
+      ],
+      "grammar": "if this is the case 提出假設，this 指上一段的叢林比喻。in our own cat's eyes 表示觀點，主句 who are we 用疑問句語序。",
+      "note": ""
+    },
+    {
+      "id": 27,
+      "start": 270,
+      "end": null,
+      "speaker": "?",
+      "chapter": 6,
+      "en": "Big, dumb, hairless cats competing with them for resources? Terribly stupid predators they're able to outsmart every day? Or maybe they think we're the prey.",
+      "zh": "是跟牠們爭奪資源、又大又笨還沒毛的貓？是笨得出奇、每天都被牠們耍得團團轉的獵食者？還是牠們覺得，我們才是獵物？",
+      "words": [
+        [
+          "hairless",
+          "沒有毛的"
+        ],
+        [
+          "competing with",
+          "和……競爭"
+        ],
+        [
+          "resources",
+          "資源"
+        ],
+        [
+          "outsmart",
+          "智勝、比……更機靈"
+        ]
+      ],
+      "grammar": "前兩個問句都是承接上段的名詞片語。competing with them 修飾 cats，they're able to outsmart every day 則是省略受詞關係代名詞的子句，修飾 predators。最後用 maybe 再提出一種猜想。",
+      "note": "自測：結尾有確定人類在貓眼中的身分嗎？答案：沒有。解析：兩個問句和 maybe 提出三種可能，讓聽者自己想像。末筆字幕從 04:38 開始，結束時間未提供。"
+    }
+  ],
+  "ipa": {
+    "do that": "/du ðæt/",
+    "lovable": "/ˈlʌvəbəl/",
+    "judging by": "/ˈdʒʌdʒɪŋ baɪ/",
+    "pouncing": "/ˈpaʊnsɪŋ/",
+    "stalking": "/ˈstɔkɪŋ/",
+    "entertaining": "/ˌɛntɚˈteɪnɪŋ/",
+    "somewhat": "/ˈsʌmˌwʌt/",
+    "feline": "/ˈfiˌlaɪn/",
+    "amusing": "/əˈmjuzɪŋ/",
+    "baffling": "/ˈbæflɪŋ/",
+    "simultaneously": "/ˌsaɪməlˈteɪniəsli/",
+    "solitary": "/ˈsɑləˌtɛri/",
+    "predators": "/ˈprɛdətɚz/",
+    "prey": "/preɪ/",
+    "carnivores": "/ˈkɑrnəˌvɔrz/",
+    "depended on": "/dɪˈpɛndɪd ɑn/",
+    "crucial": "/ˈkruʃəl/",
+    "instinctual": "/ɪnˈstɪŋktʃuəl/",
+    "domestic cats": "/dəˈmɛstɪk kæts/",
+    "perplexing": "/pɚˈplɛksɪŋ/",
+    "in the wild": "/ɪn ðə waɪld/",
+    "bred into": "/brɛd ˈɪntu/",
+    "muscular": "/ˈmʌskjəlɚ/",
+    "vantage points": "/ˈvæntɪdʒ pɔɪnts/",
+    "survey": "/sɚˈveɪ/",
+    "territory": "/ˈtɛrəˌtɔri/",
+    "spot": "/spɑt/",
+    "hunt down": "/hʌnt daʊn/",
+    "instinctually": "/ɪnˈstɪŋktʃuəli/",
+    "bookcase": "/ˈbʊkˌkeɪs/",
+    "evolved": "/ɪˈvɑlvd/",
+    "opportunistic": "/ˌɑpɚtuˈnɪstɪk/",
+    "whenever": "/wɛnˈɛvɚ/",
+    "available": "/əˈveɪləbəl/",
+    "stalk": "/stɔk/",
+    "pounce": "/paʊns/",
+    "strategy": "/ˈstrætədʒi/",
+    "stay fed": "/steɪ fɛd/",
+    "prefers": "/prɪˈfɝz/",
+    "chase": "/tʃeɪs/",
+    "pounce on": "/paʊns ɑn/",
+    "over the course of": "/ˈoʊvɚ ðə kɔrs əv/",
+    "tend to": "/tɛnd tə/",
+    "propensity": "/prəˈpɛnsəti/",
+    "reach into": "/ritʃ ˈɪntu/",
+    "compelled": "/kəmˈpɛld/",
+    "curiosity": "/ˌkjʊriˈɑsəti/",
+    "sharp": "/ʃɑrp/",
+    "claws": "/klɔz/",
+    "self-defense": "/ˌsɛlf dɪˈfɛns/",
+    "sharpening": "/ˈʃɑrpənɪŋ/",
+    "surfaces": "/ˈsɝfəsɪz/",
+    "stretch": "/strɛtʃ/",
+    "relieve": "/rɪˈliv/",
+    "couch": "/kaʊtʃ/",
+    "ottoman": "/ˈɑtəmən/",
+    "curtains": "/ˈkɝtənz/",
+    "everything else": "/ˈɛvriˌθɪŋ ɛls/",
+    "to shreds": "/tə ʃrɛdz/",
+    "in tip-top shape": "/ɪn ˈtɪpˌtɑp ʃeɪp/",
+    "ancestors": "/ˈænˌsɛstɚz/",
+    "in order to": "/ɪn ˈɔrdɚ tə/",
+    "preyed upon": "/preɪd əˈpɑn/",
+    "get caught": "/ɡɛt kɔt/",
+    "avoiding": "/əˈvɔɪdɪŋ/",
+    "thrived": "/θraɪvd/",
+    "an expert at": "/ən ˈɛkspɝt æt/",
+    "squeezing into": "/ˈskwizɪŋ ˈɪntu/",
+    "seeking out": "/ˈsikɪŋ aʊt/",
+    "unconventional": "/ˌʌnkənˈvɛnʃənəl/",
+    "odor-free": "/ˈoʊdɚ fri/",
+    "litter box": "/ˈlɪtɚ bɑks/",
+    "give away": "/ɡɪv əˈweɪ/",
+    "sniffing around": "/ˈsnɪfɪŋ əˈraʊnd/",
+    "considering": "/kənˈsɪdərɪŋ/",
+    "behaviors": "/bɪˈheɪvjɚz/",
+    "mysterious": "/mɪˈstɪriəs/",
+    "purr": "/pɝ/",
+    "any number of": "/ˈɛni ˈnʌmbɚ əv/",
+    "such as": "/sʌtʃ æz/",
+    "hunger": "/ˈhʌŋɡɚ/",
+    "frequency": "/ˈfrikwənsi/",
+    "hertz": "/hɝts/",
+    "within a range": "/wɪˈðɪn ə reɪndʒ/",
+    "promote": "/prəˈmoʊt/",
+    "tissue regeneration": "/ˈtɪʃu rɪˌdʒɛnəˈreɪʃən/",
+    "nap": "/næp/",
+    "companion": "/kəmˈpænjən/",
+    "healing": "/ˈhilɪŋ/",
+    "muscles": "/ˈmʌsəlz/",
+    "developed": "/dɪˈvɛləpt/",
+    "stealthy": "/ˈstɛlθi/",
+    "escaped": "/ɪˈskeɪpt/",
+    "survive": "/sɚˈvaɪv/",
+    "retain": "/rɪˈteɪn/",
+    "instincts": "/ˈɪnstɪŋkts/",
+    "thrive": "/θraɪv/",
+    "seemingly": "/ˈsimɪŋli/",
+    "if this is the case": "/ɪf ðɪs ɪz ðə keɪs/",
+    "in our own cat's eyes": "/ɪn aʊr oʊn kæts aɪz/",
+    "hairless": "/ˈhɛrləs/",
+    "competing with": "/kəmˈpitɪŋ wɪð/",
+    "resources": "/ˈrisɔrsɪz/",
+    "outsmart": "/aʊtˈsmɑrt/"
+  },
+  "chunks": {
+    "1": [
+      [
+        "Why",
+        "疑問詞，詢問原因"
+      ],
+      [
+        "do",
+        "疑問句助動詞"
+      ],
+      [
+        "cats",
+        "主詞"
+      ],
+      [
+        "do that?",
+        "主要動詞與受詞"
+      ]
+    ],
+    "2": [
+      [
+        "They're cute,",
+        "描述外表"
+      ],
+      [
+        "they're lovable,",
+        "並列另一項特質"
+      ],
+      [
+        "and judging by",
+        "引出判斷依據"
+      ],
+      [
+        "the 26 billions views",
+        "觀看次數"
+      ],
+      [
+        "of over 2 million YouTube videos",
+        "影片數量與平台"
+      ],
+      [
+        "of them pouncing,",
+        "指出影片中的動作主體與第一個動作"
+      ],
+      [
+        "bouncing, climbing, cramming,",
+        "列舉移動方式"
+      ],
+      [
+        "stalking, clawing, chattering, and purring,",
+        "並列其他動作與聲音"
+      ],
+      [
+        "one thing is certain:",
+        "提出確定的結論"
+      ],
+      [
+        "cats are very entertaining.",
+        "說明結論內容"
+      ]
+    ],
+    "3": [
+      [
+        "These somewhat strange feline behaviors,",
+        "名詞片語作主詞"
+      ],
+      [
+        "both amusing and baffling,",
+        "插入兩個並列形容詞"
+      ],
+      [
+        "leave many of us",
+        "動詞與受詞"
+      ],
+      [
+        "asking,",
+        "現在分詞作受詞補語"
+      ],
+      [
+        "\"Why do cats do that?\"",
+        "直接引述問題"
+      ]
+    ],
+    "4": [
+      [
+        "Throughout time,",
+        "時間背景"
+      ],
+      [
+        "cats were simultaneously",
+        "主詞、連綴動詞與時間副詞"
+      ],
+      [
+        "solitary predators",
+        "第一種身分"
+      ],
+      [
+        "of smaller animals",
+        "捕食對象"
+      ],
+      [
+        "and prey",
+        "並列第二種身分"
+      ],
+      [
+        "for larger carnivores.",
+        "指出誰捕食貓"
+      ]
+    ],
+    "5": [
+      [
+        "As both predator and prey,",
+        "交代貓的雙重身分"
+      ],
+      [
+        "survival of their species",
+        "主詞，物種的存續"
+      ],
+      [
+        "depended on",
+        "動詞與介系詞搭配"
+      ],
+      [
+        "crucial instinctual behaviors",
+        "生存所仰賴的行為"
+      ],
+      [
+        "which we still observe",
+        "關係代名詞作受詞，後接主詞與動詞"
+      ],
+      [
+        "in wild and domestic cats",
+        "觀察對象"
+      ],
+      [
+        "today.",
+        "時間副詞"
+      ]
+    ],
+    "6": [
+      [
+        "While the feline actions of your house cat Grizmo",
+        "讓步連接詞與子句主詞"
+      ],
+      [
+        "might seem perplexing,",
+        "表達可能給人的感受"
+      ],
+      [
+        "in the wild,",
+        "主句的假設情境"
+      ],
+      [
+        "these same behaviors,",
+        "主句主詞"
+      ],
+      [
+        "naturally bred into cats for millions of years,",
+        "過去分詞片語補充行為的由來"
+      ],
+      [
+        "would make Grizmo",
+        "情態動詞、使役動詞與受詞"
+      ],
+      [
+        "a super cat.",
+        "名詞作受詞補語"
+      ]
+    ],
+    "7": [
+      [
+        "Enabled by their unique muscular structure",
+        "過去分詞片語引出第一項條件"
+      ],
+      [
+        "and keen balancing abilities,",
+        "並列第二項能力"
+      ],
+      [
+        "cats climbed",
+        "主詞與主要動作"
+      ],
+      [
+        "to high vantage points",
+        "移動的目的地"
+      ],
+      [
+        "to survey their territory",
+        "第一個目的"
+      ],
+      [
+        "and spot prey",
+        "並列第二個目的"
+      ],
+      [
+        "in the wild.",
+        "地點片語"
+      ]
+    ],
+    "8": [
+      [
+        "Grizmo doesn't need these particular skills",
+        "主詞、否定動詞與受詞"
+      ],
+      [
+        "to find and hunt down dinner",
+        "不定詞說明技能用途"
+      ],
+      [
+        "in her food bowl today,",
+        "取食地點與時間"
+      ],
+      [
+        "but instinctually,",
+        "轉折並說明動作出於本能"
+      ],
+      [
+        "viewing the living room",
+        "動名詞與受詞"
+      ],
+      [
+        "from the top of the bookcase",
+        "觀看的位置"
+      ],
+      [
+        "is exactly",
+        "連綴動詞與強調副詞"
+      ],
+      [
+        "what she has evolved to do.",
+        "名詞子句作主詞補語"
+      ]
+    ],
+    "9": [
+      [
+        "As wild predators,",
+        "交代身分"
+      ],
+      [
+        "cats are opportunistic",
+        "主詞與特性"
+      ],
+      [
+        "and hunt",
+        "並列獵食動作"
+      ],
+      [
+        "whenever prey is available.",
+        "時間子句說明獵食時機"
+      ]
+    ],
+    "10": [
+      [
+        "Since most cat prey are small,",
+        "原因子句"
+      ],
+      [
+        "cats in the wild",
+        "主句主詞與活動環境"
+      ],
+      [
+        "needed to eat",
+        "需要做的事"
+      ],
+      [
+        "many times each day,",
+        "進食頻率"
+      ],
+      [
+        "and use a stalk, pounce, kill, eat strategy",
+        "並列採用的策略與四個步驟"
+      ],
+      [
+        "to stay fed.",
+        "目的不定詞"
+      ]
+    ],
+    "11": [
+      [
+        "This is why",
+        "承接前文引出結果"
+      ],
+      [
+        "Grizmo prefers",
+        "主詞與表達偏好的動詞"
+      ],
+      [
+        "to chase and pounce on little toys",
+        "並列追逐與撲抓的動作"
+      ],
+      [
+        "and eat small meals",
+        "並列飲食習慣"
+      ],
+      [
+        "over the course of the day and night.",
+        "交代時間跨度"
+      ]
+    ],
+    "12": [
+      [
+        "Also, small prey tend to hide",
+        "補充獵物常見的動作"
+      ],
+      [
+        "in tiny spaces",
+        "藏身處"
+      ],
+      [
+        "in their natural environments,",
+        "自然環境"
+      ],
+      [
+        "so one explanation",
+        "引出一種解釋"
+      ],
+      [
+        "for Grizmo's propensity",
+        "指出待解釋的傾向"
+      ],
+      [
+        "to reach into containers and openings",
+        "不定詞說明具體行為"
+      ],
+      [
+        "is that",
+        "連綴動詞與子句連接詞"
+      ],
+      [
+        "she is compelled",
+        "被動式指出受驅使"
+      ],
+      [
+        "by the same curiosity",
+        "說明動力來源"
+      ],
+      [
+        "that helped ensure the continuation of her species",
+        "關係子句說明好奇心的作用"
+      ],
+      [
+        "for millions of years before.",
+        "時間跨度"
+      ]
+    ],
+    "13": [
+      [
+        "In the wild,",
+        "活動環境"
+      ],
+      [
+        "cats needed",
+        "主詞與表示需要的動詞"
+      ],
+      [
+        "sharp claws",
+        "受詞與特徵"
+      ],
+      [
+        "for climbing, hunting, and self-defense.",
+        "介系詞片語列出三項用途"
+      ]
+    ],
+    "14": [
+      [
+        "Sharpening their claws",
+        "動名詞與受詞"
+      ],
+      [
+        "on nearby surfaces",
+        "補充磨爪的位置"
+      ],
+      [
+        "kept them",
+        "動詞與受詞"
+      ],
+      [
+        "conditioned and ready,",
+        "並列形容詞作受詞補語"
+      ],
+      [
+        "helped stretch their back and leg muscles,",
+        "說明伸展肌肉的作用"
+      ],
+      [
+        "and relieve some stress, too.",
+        "並列舒緩壓力的作用"
+      ]
+    ],
+    "15": [
+      [
+        "So, it's not that",
+        "承接前文，排除一種解釋"
+      ],
+      [
+        "Grizmo hates",
+        "子句主詞與動詞"
+      ],
+      [
+        "your couch, chair, ottoman, pillows, curtains,",
+        "並列家具與居家用品作受詞"
+      ],
+      [
+        "and everything else",
+        "補充其餘物品"
+      ],
+      [
+        "you put in her environment.",
+        "省略受詞關係代名詞的修飾子句"
+      ]
+    ],
+    "16": [
+      [
+        "She's ripping these things",
+        "現在進行式與動作對象"
+      ],
+      [
+        "to shreds",
+        "抓扯造成的結果"
+      ],
+      [
+        "and keeping her claws",
+        "並列的動作與受詞"
+      ],
+      [
+        "in tip-top shape",
+        "維持的狀態"
+      ],
+      [
+        "because this is exactly",
+        "引出原因並強調相同之處"
+      ],
+      [
+        "what her ancestors did",
+        "名詞子句作補語"
+      ],
+      [
+        "in order to survive.",
+        "說明祖先的目的"
+      ]
+    ],
+    "17": [
+      [
+        "As animals",
+        "交代動物身分"
+      ],
+      [
+        "that were preyed upon,",
+        "被動關係子句修飾動物"
+      ],
+      [
+        "cats evolved",
+        "主詞與演化動作"
+      ],
+      [
+        "to not get caught,",
+        "否定不定詞指出避免的結果"
+      ],
+      [
+        "and in the wild,",
+        "連接下一分句與環境"
+      ],
+      [
+        "the cats",
+        "第二分句主詞"
+      ],
+      [
+        "that were the best at avoiding predators",
+        "關係子句限定哪些貓"
+      ],
+      [
+        "thrived.",
+        "第二分句主要動詞"
+      ]
+    ],
+    "18": [
+      [
+        "So at your house today,",
+        "承接結果，交代地點與時間"
+      ],
+      [
+        "Grizmo is an expert at",
+        "主詞與擅長的表達"
+      ],
+      [
+        "squeezing into small spaces",
+        "第一項本領"
+      ],
+      [
+        "and seeking out",
+        "並列尋找的動作"
+      ],
+      [
+        "and hiding in",
+        "並列躲藏的動作"
+      ],
+      [
+        "unconventional spots.",
+        "兩個動作共用的地點"
+      ]
+    ],
+    "19": [
+      [
+        "It also explains",
+        "代名詞承接前文並引出解釋"
+      ],
+      [
+        "why she prefers",
+        "間接問句的開頭"
+      ],
+      [
+        "a clean and odor-free litter box.",
+        "偏好的物品與特徵"
+      ],
+      [
+        "That's less likely",
+        "表達可能性較低"
+      ],
+      [
+        "to give away her location",
+        "不定詞交代可能發生的事"
+      ],
+      [
+        "to any predators",
+        "位置可能透露給誰"
+      ],
+      [
+        "that may be sniffing around nearby.",
+        "關係子句說明附近獵食者的活動"
+      ]
+    ],
+    "20": [
+      [
+        "Considering everything",
+        "引出已知背景"
+      ],
+      [
+        "we do know about cats,",
+        "修飾已知內容的子句"
+      ],
+      [
+        "it seems that",
+        "引出帶有保留的判斷"
+      ],
+      [
+        "one of their most predominate behaviors",
+        "子句主詞，眾多行為之一"
+      ],
+      [
+        "is still one of the most mysterious.",
+        "連綴動詞與評價"
+      ]
+    ],
+    "21": [
+      [
+        "Cats may purr",
+        "主詞與表示可能的動作"
+      ],
+      [
+        "for any number of reasons,",
+        "原因片語"
+      ],
+      [
+        "such as",
+        "引出例子"
+      ],
+      [
+        "happiness, stress, and hunger.",
+        "三個並列的原因"
+      ]
+    ],
+    "22": [
+      [
+        "But curiously,",
+        "轉折並引起注意"
+      ],
+      [
+        "the frequency of their purrs,",
+        "主詞與頻率來源"
+      ],
+      [
+        "between 25 and 150 hertz,",
+        "插入說明數值區間"
+      ],
+      [
+        "is within a range",
+        "連綴動詞與範圍補語"
+      ],
+      [
+        "that can promote tissue regeneration.",
+        "關係子句修飾範圍"
+      ]
+    ],
+    "23": [
+      [
+        "So while her purring",
+        "引出讓步子句的主詞"
+      ],
+      [
+        "makes Grizmo",
+        "使役動詞與受詞"
+      ],
+      [
+        "an excellent nap companion,",
+        "名詞片語作受詞補語"
+      ],
+      [
+        "it is also possible that",
+        "主句引出可能性"
+      ],
+      [
+        "her purr is healing her muscles and bones,",
+        "子句說明推測中的作用"
+      ],
+      [
+        "and maybe even yours, too.",
+        "省略重複名詞並擴及聽者"
+      ]
+    ],
+    "24": [
+      [
+        "They developed through time",
+        "主詞、演變與時間"
+      ],
+      [
+        "as both solitary predators",
+        "第一種身分"
+      ],
+      [
+        "that hunted and killed",
+        "關係子句說明捕獵動作"
+      ],
+      [
+        "to eat,",
+        "捕獵目的"
+      ],
+      [
+        "and stealthy prey",
+        "並列第二種身分"
+      ],
+      [
+        "that hid and escaped",
+        "關係子句說明避敵動作"
+      ],
+      [
+        "to survive.",
+        "避敵目的"
+      ]
+    ],
+    "25": [
+      [
+        "So cats today retain",
+        "承接結論與主要動詞"
+      ],
+      [
+        "many of the same instincts",
+        "保留下來的事物"
+      ],
+      [
+        "that allowed them",
+        "關係子句引出受益對象"
+      ],
+      [
+        "to thrive in the wild",
+        "不定詞說明得以做到的事"
+      ],
+      [
+        "for millions of years.",
+        "持續時間"
+      ],
+      [
+        "This explains some of their seemingly strange behaviors.",
+        "用前文解釋行為"
+      ],
+      [
+        "To them,",
+        "轉換觀點"
+      ],
+      [
+        "our homes are their jungles.",
+        "用叢林比喻居家環境"
+      ]
+    ],
+    "26": [
+      [
+        "But if this is the case,",
+        "轉折與假設條件"
+      ],
+      [
+        "in our own cat's eyes,",
+        "觀察的角度"
+      ],
+      [
+        "who are we?",
+        "主句詢問身分"
+      ]
+    ],
+    "27": [
+      [
+        "Big, dumb, hairless cats",
+        "第一種猜想與外形描述"
+      ],
+      [
+        "competing with them",
+        "現在分詞說明競爭對象"
+      ],
+      [
+        "for resources?",
+        "競爭的目標"
+      ],
+      [
+        "Terribly stupid predators",
+        "第二種猜想"
+      ],
+      [
+        "they're able to outsmart",
+        "關係子句說明貓能勝過誰"
+      ],
+      [
+        "every day?",
+        "頻率片語"
+      ],
+      [
+        "Or maybe they think",
+        "轉入另一種推測"
+      ],
+      [
+        "we're the prey.",
+        "受詞子句說出第三種身分"
+      ]
+    ]
+  }
+}
