@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1734" height="907" viewBox="0 0 1734 907" role="img" aria-label="分散的文件、訊息與資料，經由流程整合，轉化成清楚且可驗收的工作項目">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e7f5f7"/></linearGradient>
+    <linearGradient id="teal" x2="1" y2="1"><stop stop-color="#16c9bd"/><stop offset="1" stop-color="#0fb5a8"/></linearGradient>
+    <linearGradient id="muted" x2="1" y2="1"><stop stop-color="#8eb3c8"/><stop offset="1" stop-color="#719ab0"/></linearGradient>
+    <linearGradient id="card" x2="1" y2="1"><stop stop-color="#efffff"/><stop offset="1" stop-color="#d6f4f1"/></linearGradient>
+    <g id="chat">
+      <rect width="142" height="86" rx="26" fill="currentColor"/>
+      <path d="M26 72 L20 105 Q49 99 64 80" fill="currentColor"/>
+      <g fill="#f4ffff"><circle cx="40" cy="44" r="8"/><circle cx="72" cy="44" r="8"/><circle cx="104" cy="44" r="8"/></g>
+    </g>
+    <g id="done">
+      <rect width="342" height="106" rx="31" fill="url(#card)"/>
+      <circle cx="78" cy="53" r="40" fill="url(#teal)"/>
+      <path d="m61 54 13 13 25-28" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M150 42h142M150 70h91" fill="none" stroke="#3bbfb6" stroke-width="13" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <g transform="translate(300 171) rotate(12)">
+    <path d="M17 0h94l40 43v130q0 12-12 12H13Q0 185 0 172V15Q0 0 17 0Z" fill="url(#paper)"/>
+    <path d="M111 0v34q0 9 9 9h31" fill="#65cfcb"/>
+    <path d="M27 60h88M27 92h88M27 124h65" fill="none" stroke="#91b6c8" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(482 275) rotate(-12)">
+    <rect width="132" height="91" rx="16" fill="url(#muted)"/>
+    <path d="M25 26h83M25 46h83M25 66h55" fill="none" stroke="#476e90" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <use href="#chat" transform="translate(175 328) rotate(-9)" style="color:#20c4b7"/>
+  <g transform="translate(365 375) rotate(-8)">
+    <rect width="183" height="135" rx="15" fill="url(#paper)"/>
+    <rect x="19" y="21" width="144" height="15" rx="4" fill="#27c2b2"/>
+    <path d="M21 47h141v64H21zM21 69h141M21 90h141M68 47v64M115 47v64" fill="none" stroke="#9ed8d3" stroke-width="5"/>
+  </g>
+  <use href="#chat" transform="translate(144 453) rotate(-10)" style="color:#87abc0"/>
+  <g transform="translate(236 567) rotate(-12)">
+    <rect width="139" height="100" rx="16" fill="url(#muted)"/>
+    <path d="M25 27h88M25 50h88M25 73h54" fill="none" stroke="#476e90" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(429 522) rotate(8)">
+    <rect width="170" height="182" rx="17" fill="url(#paper)"/>
+    <g transform="translate(20 22)">
+      <rect width="34" height="34" rx="7" fill="url(#teal)"/>
+      <path d="m9 17 6 6 12-13" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M51 17h77" stroke="#8eb4c6" stroke-width="9" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(20 75)">
+      <rect width="34" height="34" rx="7" fill="none" stroke="#7199ac" stroke-width="5"/>
+      <path d="M51 17h77" stroke="#8eb4c6" stroke-width="9" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(20 128)">
+      <rect width="34" height="34" rx="7" fill="none" stroke="#7199ac" stroke-width="5"/>
+      <path d="M51 17h63" stroke="#8eb4c6" stroke-width="9" stroke-linecap="round"/>
+    </g>
+  </g>
+  <path d="M610 445h83m-27-24 27 24-27 24" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(718 194) scale(.87)">
+    <path fill="#ffffff" d="M70 12 H426 Q443 12 456 24 L486 52 Q497 63 483 69 L175 183 Q160 189 160 205 V480 Q160 492 150 499 L46 564 Q35 571 24 562 L13 552 Q6 544 6 533 V70 Q6 53 19 43 L55 19 Q62 12 70 12 Z"/>
+    <path fill="#22b7a5" d="M498 89 Q505 90 506 101 V552 Q506 573 486 566 L310 484 Q297 478 297 466 V211 Q297 198 308 191 L487 91 Q493 87 498 89 Z"/>
+  </g>
+  <path d="M1181 445h76m-27-24 27 24-27 24" fill="none" stroke="#20c4b7" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <use href="#done" transform="translate(1300 219)"/>
+  <use href="#done" transform="translate(1300 385)"/>
+  <use href="#done" transform="translate(1300 551)"/>
+</svg>
