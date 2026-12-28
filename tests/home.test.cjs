@@ -13,15 +13,17 @@ const hrefs=ids=>ids.tiles.children.filter(x=>x.tagName==='article').map(x=>x.ch
  const expected=[...catalog.courses].reverse().map(c=>'english/player.html?course='+c.id);
  const {ids,filters,ctx}=await run('assets/home.js');
  assert.deepEqual(hrefs(ids),[...expected,'cell/']);
+ for(const t of ids.tiles.children.filter(x=>x.tagName==="article"))assert.equal(t.children[1].children[3].attrs["aria-label"],"開始學習："+t.children[1].children[1].textContent);
  filters[1].events.click();assert.deepEqual(hrefs(ids),['cell/']);
  filters[2].events.click();assert.deepEqual(hrefs(ids),expected);
  filters[0].events.click();ids.search.value='Howard Lutnick';ids.search.events.input();
- assert.deepEqual(hrefs(ids),expected.slice(0,2));
+ assert.deepEqual(hrefs(ids),[...catalog.courses].reverse().filter(c=>[c.title,c.subtitle,c.category].join(" ").toLowerCase().includes("howard lutnick")).map(c=>"english/player.html?course="+c.id));
  const data={...catalog,courses:[...catalog.courses,{id:'test-lesson',title:'Test lesson',subtitle:'Test',videoId:'abcdefghijk',category:'生活英文'}]};
  const newHome=await run('assets/home.js',data);
  assert.equal(hrefs(newHome.ids)[0],'english/player.html?course=test-lesson');
  const e=await run('english/assets/catalog.js',data);
  assert.deepEqual(hrefs(e.ids),['player.html?course=test-lesson',...expected.map(x=>x.replace('english/',''))]);
+ for(const t of e.ids.tiles.children.filter(x=>x.tagName==="article"))assert.equal(t.children[1].children[3].attrs["aria-label"],"開始學習："+t.children[1].children[1].textContent);
  const sample=[{id:'cell'},{id:'future-science',addedAt:'2026-12-23T09:00:00+08:00'},{id:'fngzqzll9kk'},{id:'other-science',addedAt:'2026-12-15T09:00:00+08:00'}];
  assert.equal(vm.runInContext('OMMOrder.newest('+JSON.stringify(sample)+').map(c=>c.id).join(",")',ctx),'future-science,fngzqzll9kk,other-science,cell');
  assert.equal(sample[0].id,'cell');

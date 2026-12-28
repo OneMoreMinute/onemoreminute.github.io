@@ -163,3 +163,10 @@ html:has(.omm-shell)::-webkit-scrollbar, body:has(.omm-shell)::-webkit-scrollbar
 .omm-shell.omm-contact .omm-contact-qr{width:min(100%,200px);aspect-ratio:1;display:grid;place-items:center;text-align:center;border:1px dashed var(--omm-edge);border-radius:12px;color:var(--omm-muted);background:#101a2a}
 .omm-shell.omm-contact .omm-contact-qr img{width:100%;height:auto;display:block;border-radius:8px}
 @media(max-width:650px){.omm-shell.omm-contact .omm-contact-panel{gap:18px}.omm-shell.omm-contact .omm-contact-qr{width:min(100%,160px)}}
+
+/* Full-card course navigation: one real link, no second tab stop or click handler. */
+.omm-shell:is(.omm-home,.omm-catalog) :is(.cards,.tiles)>.tile{position:relative;cursor:pointer}
+.omm-shell:is(.omm-home,.omm-catalog) :is(.cards,.tiles)>.tile .action{position:static}
+.omm-shell:is(.omm-home,.omm-catalog) :is(.cards,.tiles)>.tile .action::after{content:"";position:absolute;inset:0;z-index:1;border-radius:inherit}
+.omm-shell:is(.omm-home,.omm-catalog) :is(.cards,.tiles)>.tile:focus-within{outline:2px solid #8bd7ff;outline-offset:1px}
+.omm-shell:is(.omm-home,.omm-catalog) :is(.cards,.tiles)>.tile:hover{border-color:#8bd7ff}
