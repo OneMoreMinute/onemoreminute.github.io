@@ -1925,12 +1925,15 @@ for(const detail of document.querySelectorAll("details")){
     const scroller=detail.closest(".deck-viewport");if(!scroller)return;
     const options=[...(projectPanel||detail.closest('[data-panel="projects"]')).querySelectorAll(projectPanel?"details":".p32-project")];
     const next=options[options.indexOf(detail)+1];
+    const behavior=matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth";
+    const cooperation=!next?projectPanel?.querySelector(".p2-case-cta"):null;
+    if(cooperation?.getClientRects().length){scroller.scrollTo({top:scroller.scrollHeight-scroller.clientHeight,behavior});return;}
     const edge=next?.querySelector(":scope > summary")||detail;
     const box=edge.getBoundingClientRect(),view=scroller.getBoundingClientRect();
     const delta=box.bottom-view.bottom+12;
     if(delta<=0&&box.bottom>view.top)return;
     const top=Math.max(0,Math.min(scroller.scrollHeight-scroller.clientHeight,scroller.scrollTop+delta));
-    scroller.scrollTo({top,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth"});
+    scroller.scrollTo({top,behavior});
    }));
   });
  }
