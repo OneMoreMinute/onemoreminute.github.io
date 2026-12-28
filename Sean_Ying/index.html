@@ -1920,7 +1920,10 @@ for(const detail of document.querySelectorAll("details")){
    requestAnimationFrame(()=>requestAnimationFrame(()=>{
     if(!detail.open||!detail.getClientRects().length)return;
     const scroller=detail.closest(".deck-viewport");if(!scroller)return;
-    const box=detail.getBoundingClientRect(),view=scroller.getBoundingClientRect();
+    const options=[...(projectPanel||detail.closest('[data-panel="projects"]')).querySelectorAll(projectPanel?"details":".p32-project")];
+    const next=options[options.indexOf(detail)+1];
+    const edge=next?.querySelector(":scope > summary")||detail;
+    const box=edge.getBoundingClientRect(),view=scroller.getBoundingClientRect();
     const delta=box.bottom-view.bottom+12;
     if(delta<=0&&box.bottom>view.top)return;
     const top=Math.max(0,Math.min(scroller.scrollHeight-scroller.clientHeight,scroller.scrollTop+delta));
