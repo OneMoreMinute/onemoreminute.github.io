@@ -1921,7 +1921,8 @@ for(const detail of document.querySelectorAll("details")){
     if(!detail.open||!detail.getClientRects().length)return;
     const scroller=detail.closest(".deck-viewport");if(!scroller)return;
     const behavior=matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth";
-    scroller.scrollTo({top:scroller.scrollHeight-scroller.clientHeight,behavior});
+    const top=Math.max(0,Math.min(scroller.scrollHeight-scroller.clientHeight,scroller.scrollTop+detail.getBoundingClientRect().top-scroller.getBoundingClientRect().top-10));
+    scroller.scrollTo({top,behavior});
    }));
   });
  }
