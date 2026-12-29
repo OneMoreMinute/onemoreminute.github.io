@@ -2080,7 +2080,7 @@ layoutObserver.observe(stage);
 for(const detail of pane.querySelectorAll("details")){
  layoutObserver.observe(detail);
  detail.querySelector(":scope > summary")?.addEventListener("click",()=>{
-  if(!detail.open){pinDisclosure(detail);return}
+  if(!detail.open){if(detail.matches(".p32-project")){releaseDisclosure();pane.style.removeProperty("--disclosure-tail");return}pinDisclosure(detail);return}
   // Preserve the scroll position across collapse, even at the end of a short panel.
   releaseDisclosure();
   collapsedTop=pane.scrollTop;
@@ -2144,7 +2144,7 @@ document.title=titles[key]||(detailNames[key]||"詳細說明")+"｜Sean Y.";
  }else contentTop();
  const target=anchor&&document.getElementById(anchor);
  const section=target&&target.closest("details[open]");
- if(section&&next.contains(section))pinDisclosure(section);
+ if(section&&next.contains(section)){if(!section.matches(".p32-project"))pinDisclosure(section);}
  else if(!validRestore&&target&&anchor!==key&&anchor!=="top"&&anchor!=="home"){
   requestAnimationFrame(()=>{if(epoch===routeEpoch&&current===key&&routeOf(location.hash)===key)target.scrollIntoView({block:"start"})});
  }
