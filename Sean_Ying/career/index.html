@@ -1908,6 +1908,10 @@ body .p101-mobile-bridge{display:none}
 }
 </style>
 <style id="responsive-case-art">
+/* Add only the missing scroll range for a short final disclosure. */
+.deck-viewport[data-aligning]{overflow-anchor:none}
+.deck-viewport::after{content:"";display:block;height:var(--disclosure-tail,0);pointer-events:none}
+
 body .deck-panel figure.case-art{display:block;box-sizing:border-box;width:100%;max-width:100%;margin:12px auto;padding:0;line-height:0}
 body .deck-panel figure.case-art img{display:block;max-width:100%;width:100%;height:auto;margin:0 auto;object-fit:contain}
 body .deck-panel figure.case-art .case-art-mobile{display:none}
@@ -1977,19 +1981,6 @@ const panels=[...document.querySelectorAll("[data-panel]")],links=[...document.q
 for(const detail of document.querySelectorAll("details")){
  const projectPanel=detail.closest('[data-parent="projects"]');
  if(projectPanel)detail.addEventListener("toggle",()=>{if(detail.open)for(const other of projectPanel.querySelectorAll("details"))if(other!==detail&&other.open)other.open=false;});
- // Only explicit user expansion scrolls; routing and history restoration retain their own positions.
- if(detail.closest(".deck-viewport")){
-  detail.querySelector(":scope > summary")?.addEventListener("click",()=>{
-   if(detail.open)return;
-   requestAnimationFrame(()=>requestAnimationFrame(()=>{
-    if(!detail.open||!detail.getClientRects().length)return;
-    const scroller=detail.closest(".deck-viewport");if(!scroller)return;
-    const behavior=matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth";
-    const top=Math.max(0,Math.min(scroller.scrollHeight-scroller.clientHeight,scroller.scrollTop+detail.getBoundingClientRect().top-scroller.getBoundingClientRect().top-10));
-    scroller.scrollTo({top,behavior});
-   }));
-  });
- }
  const label=detail.querySelector(":scope > summary i");
  if(!label)continue;
  const action=document.createTextNode("");
@@ -2025,6 +2016,67 @@ for(const detail of serviceDetails){detail.querySelector("summary").addEventList
 for(const detail of projectDetails){detail.querySelector("summary").addEventListener("click",()=>{const wasOpen=detail.open,epoch=routeEpoch;requestAnimationFrame(()=>{if(epoch!==routeEpoch||current!=="projects")return;if(detail.open){for(const other of projectDetails)if(other!==detail)other.open=false;try{history.replaceState(history.state||{topic:"projects",portfolioNav:false,returnTo:null},"","#"+detail.id)}catch{}}else if(wasOpen&&location.hash==="#"+detail.id){try{history.replaceState(history.state||{topic:"projects",portfolioNav:false,returnTo:null},"","#projects")}catch{}}})})}
 for(const detail of flowDetails){detail.querySelector("summary").addEventListener("click",()=>{const wasOpen=detail.open,epoch=routeEpoch;requestAnimationFrame(()=>{if(epoch!==routeEpoch||current!=="career-fit")return;if(detail.open){for(const other of flowDetails)if(other!==detail)other.open=false;try{history.replaceState(history.state||{topic:"career-fit",portfolioNav:false,returnTo:null},"","#"+detail.id)}catch{}}else if(wasOpen&&document.getElementById(location.hash.slice(1))?.closest(".p34-flow-item")===detail){try{history.replaceState(history.state||{topic:"career-fit",portfolioNav:false,returnTo:null},"","#career-fit")}catch{}}})})}
 const pane=document.querySelector(".deck-viewport");
+// One owner for disclosure positioning, including late media and font layout.
+const stage=pane.querySelector(".deck-stage");
+let pinned=null,alignFrame=0;
+function releaseDisclosure(){
+ pinned=null;
+ cancelAnimationFrame(alignFrame);
+ alignFrame=0;
+ pane.removeAttribute("data-aligning");
+}
+function reserveEnd(top){
+ const end=stage.getBoundingClientRect().bottom-pane.getBoundingClientRect().top+pane.scrollTop;
+ const gap=Math.max(0,Math.ceil(top+pane.clientHeight-end));
+ if(gap)pane.style.setProperty("--disclosure-tail",gap+"px");
+ else pane.style.removeProperty("--disclosure-tail");
+}
+function queueDisclosure(){
+ if(!pinned||alignFrame)return;
+ alignFrame=requestAnimationFrame(()=>{
+  alignFrame=0;
+  if(!pinned?.open||!pinned.getClientRects().length){releaseDisclosure();return}
+  const summary=pinned.querySelector(":scope > summary");
+  const top=Math.max(0,pane.scrollTop+summary.getBoundingClientRect().top-pane.getBoundingClientRect().top-10);
+  reserveEnd(top);
+  if(Math.abs(pane.scrollTop-top)>.5)pane.scrollTo({top,behavior:"instant"});
+ });
+}
+function pinDisclosure(detail){
+ releaseDisclosure();
+ pinned=detail;
+ pane.setAttribute("data-aligning","");
+ queueDisclosure();
+}
+const layoutObserver=new ResizeObserver(queueDisclosure);
+layoutObserver.observe(pane);
+layoutObserver.observe(stage);
+for(const detail of pane.querySelectorAll("details")){
+ layoutObserver.observe(detail);
+ detail.querySelector(":scope > summary")?.addEventListener("click",()=>{
+  if(!detail.open){pinDisclosure(detail);return}
+  // Preserve the scroll position across collapse, even at the end of a short panel.
+  releaseDisclosure();
+  const top=pane.scrollTop;
+  pane.setAttribute("data-aligning","");
+  pane.style.setProperty("--disclosure-tail",pane.clientHeight+"px");
+  alignFrame=requestAnimationFrame(()=>{
+   alignFrame=0;
+   reserveEnd(top);
+   pane.removeAttribute("data-aligning");
+  });
+ });
+}
+pane.addEventListener("load",queueDisclosure,true);
+document.fonts?.ready.then(queueDisclosure);
+// Reclaim space once the visitor scrolls back up from a short final item.
+pane.addEventListener("scroll",()=>{
+ if(!pinned&&!alignFrame&&pane.style.getPropertyValue("--disclosure-tail"))reserveEnd(pane.scrollTop);
+},{passive:true});
+window.addEventListener("keydown",releaseDisclosure,true);
+for(const name of ["pointerdown","wheel","touchmove"]){
+ pane.addEventListener(name,releaseDisclosure,{passive:true,capture:true});
+}
 try{history.scrollRestoration="manual"}catch{}
 function rememberPosition(focusRoute,focusIndex){if(!current||routeOf(location.hash)!==current||!pane)return;try{const old=history.state&&history.state.topic===current?history.state:{topic:current,portfolioNav:false,returnTo:null};const next={...old,paneScroll:pane.scrollTop};if(focusRoute!==undefined){next.focusRoute=focusRoute;next.focusIndex=Number.isInteger(focusIndex)?focusIndex:null;}history.replaceState(next,"",location.href)}catch{}}
 if(pane)pane.addEventListener("scroll",()=>{clearTimeout(scrollSaveTimer);if(Date.now()-lastScrollSave>500){rememberPosition();lastScrollSave=Date.now()}scrollSaveTimer=setTimeout(()=>{rememberPosition();lastScrollSave=Date.now()},250)},{passive:true});
@@ -2055,6 +2107,8 @@ const titles={about:"關於 Sean Y.",home:"Sean Y.｜流程與系統工程・資
 function showOnly(next){for(const p of panels){p.classList.remove("entering","leaving","backwards");if(p!==next){p.hidden=true;p.inert=true;p.setAttribute("aria-hidden","true");}}next.inert=false;next.setAttribute("aria-hidden","false");next.hidden=false;}
 function switchTo(key,{animate=false,focus=true,anchor="",restore=null}={}){
  if(!byKey.has(key)){key="home";anchor=""} if(anchor&&!allowed(aliases[anchor]||anchor))anchor="";if(key==="engage")syncServiceAnchor(anchor);if(key==="projects")for(const detail of projectDetails)detail.open=detail.id===anchor;if(key==="career-fit")syncFlowAnchor(anchor);
+ releaseDisclosure();
+ pane.style.removeProperty("--disclosure-tail");
  const next=byKey.get(key),epoch=++routeEpoch;showOnly(next);
  current=key;document.body.classList.add("deck-active");
  const bottom=document.querySelector(".mobile-bottom-nav"),back=document.querySelector(".mobile-back");
@@ -2062,8 +2116,16 @@ function switchTo(key,{animate=false,focus=true,anchor="",restore=null}={}){
 document.title=titles[key]||(detailNames[key]||"詳細說明")+"｜Sean Y.";
  const topKey=key==="about"?"about":key==="career-fit"?"career-fit":key==="home"?"home":key.startsWith("engage")?"engage":"projects";
  for(const l of links){const navLink=Boolean(l.closest(".deck-nav"));if(navLink?l.dataset.route===topKey:l.dataset.route===key)l.setAttribute("aria-current","page");else l.removeAttribute("aria-current")}
- const validRestore=restore?.topic===key&&Number.isFinite(restore.paneScroll)&&pane;if(focus){const h=next.querySelector("h1");const nextLinks=[...next.querySelectorAll("a[data-route]")];const indexed=validRestore&&Number.isInteger(restore.focusIndex)?nextLinks[restore.focusIndex]:null;const previousLink=indexed&&indexed.dataset.route===restore.focusRoute&&indexed.getClientRects().length?indexed:(validRestore&&restore.focusRoute?nextLinks.find(a=>a.dataset.route===restore.focusRoute&&a.getClientRects().length):null);(previousLink||h)?.focus({preventScroll:true});}if(validRestore)pane.scrollTop=restore.paneScroll;else contentTop();
- if(!validRestore&&anchor&&anchor!==key&&anchor!=="top"&&anchor!=="home"){requestAnimationFrame(()=>{if(epoch===routeEpoch&&current===key&&routeOf(location.hash)===key)(()=>{const target=document.getElementById(anchor);const transcript=target?.closest(".p101-work-copy");const art=transcript?.previousElementSibling;const visibleArt=art?.classList.contains("p101-work-art")&&art.getClientRects().length; (visibleArt?art:target)?.scrollIntoView({block:"start"})})()})}
+ const validRestore=restore?.topic===key&&Number.isFinite(restore.paneScroll)&&pane;if(focus){const h=next.querySelector("h1");const nextLinks=[...next.querySelectorAll("a[data-route]")];const indexed=validRestore&&Number.isInteger(restore.focusIndex)?nextLinks[restore.focusIndex]:null;const previousLink=indexed&&indexed.dataset.route===restore.focusRoute&&indexed.getClientRects().length?indexed:(validRestore&&restore.focusRoute?nextLinks.find(a=>a.dataset.route===restore.focusRoute&&a.getClientRects().length):null);(previousLink||h)?.focus({preventScroll:true});}if(validRestore){
+  if(next.querySelector("details"))reserveEnd(restore.paneScroll);
+  pane.scrollTop=restore.paneScroll;
+ }else contentTop();
+ const target=anchor&&document.getElementById(anchor);
+ const section=target&&target.closest("details[open]");
+ if(section&&next.contains(section))pinDisclosure(section);
+ else if(!validRestore&&target&&anchor!==key&&anchor!=="top"&&anchor!=="home"){
+  requestAnimationFrame(()=>{if(epoch===routeEpoch&&current===key&&routeOf(location.hash)===key)target.scrollIntoView({block:"start"})});
+ }
 }
 document.addEventListener("click",e=>{
  const toggle=e.target.closest?.("button[data-mobile-expand]");if(toggle?.tagName==="BUTTON"){
@@ -2151,16 +2213,7 @@ new ResizeObserver(queue).observe(pane);
 new MutationObserver(queue).observe(ep,{attributes:true,attributeFilter:["hidden"]});
 for(const detail of ep.querySelectorAll("details")){
  detail.addEventListener("toggle",queue);
- detail.querySelector(":scope > summary")?.addEventListener("click",()=>{
-  if(detail.open||!detail.querySelector(".ep-cc-figure"))return;
-  // Wait for mutually exclusive accordions to collapse and scroll anchoring to settle.
-  setTimeout(()=>{
-   if(!detail.open||ep.hidden)return;fit();
-   const top=Math.max(0,Math.min(pane.scrollHeight-pane.clientHeight,pane.scrollTop+detail.getBoundingClientRect().top-pane.getBoundingClientRect().top-10));
-   pane.scrollTo({top,behavior:"instant"});
-   requestAnimationFrame(()=>{if(!detail.open||ep.hidden)return;const f=detail.querySelector(".ep-cc-figure"),r=f.getBoundingClientRect(),v=pane.getBoundingClientRect();if(innerWidth>760&&r.bottom>v.bottom-8){const h=Math.max(100,Math.floor(v.bottom-r.top-12));f.style.setProperty("--ep-cc-fit-height",h+"px");}});
-  },180);
- });
+
 }
 window.addEventListener("resize",queue);window.addEventListener("load",queue);document.fonts?.ready.then(queue);queue();
 })();</script><script id="case-art-viewport">(()=>{
