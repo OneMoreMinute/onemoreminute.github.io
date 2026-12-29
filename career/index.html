@@ -1917,7 +1917,7 @@ for(const detail of document.querySelectorAll("details")){
  const projectPanel=detail.closest('[data-parent="projects"]');
  if(projectPanel)detail.addEventListener("toggle",()=>{if(detail.open)for(const other of projectPanel.querySelectorAll("details"))if(other!==detail&&other.open)other.open=false;});
  // Only explicit user expansion scrolls; routing and history restoration retain their own positions.
- if(projectPanel||detail.classList.contains("p32-project")){
+ if(detail.closest(".deck-viewport")){
   detail.querySelector(":scope > summary")?.addEventListener("click",()=>{
    if(detail.open)return;
    requestAnimationFrame(()=>requestAnimationFrame(()=>{
