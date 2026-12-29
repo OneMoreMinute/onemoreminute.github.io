@@ -2083,7 +2083,7 @@ layoutObserver.observe(stage);
 for(const detail of pane.querySelectorAll("details")){
  layoutObserver.observe(detail);
  detail.querySelector(":scope > summary")?.addEventListener("click",()=>{
-  if(!detail.open){if(detail.matches(".p32-project")){releaseDisclosure();pane.style.removeProperty("--disclosure-tail");return}pinDisclosure(detail);return}
+  if(!detail.open){if(detail.matches(".p32-project")){const keep=pane.scrollTop;releaseDisclosure();pane.style.removeProperty("--disclosure-tail");collapsedTop=keep;pane.setAttribute("data-aligning","");queueDisclosure();return}pinDisclosure(detail);return}
   // Preserve the scroll position across collapse, even at the end of a short panel.
   releaseDisclosure();
   collapsedTop=pane.scrollTop;
