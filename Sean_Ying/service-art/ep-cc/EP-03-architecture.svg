@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="826" viewBox="0 0 1100 826" role="img" aria-labelledby="ep3d-title ep3d-desc" font-family="Microsoft JhengHei, PingFang TC, Noto Sans TC, sans-serif">
+<title id="ep3d-title">Easy Pickup｜兩個操作介面，共用同一筆行程</title><desc id="ep3d-desc">司機與乘客透過手機網頁依權限使用行程資料。瀏覽器支援授權定位與地圖顯示，後端負責串接航班與路線估算，雲端與本機使用不同的資料庫。</desc>
+<defs><linearGradient id="ep3d-deep" x2="0" y2="1"><stop stop-color="#153C51"/><stop offset="1" stop-color="#102C41"/></linearGradient><linearGradient id="ep3d-air" x2="0" y2="1"><stop stop-color="#CAEEE9"/><stop offset="1" stop-color="#F4F9FB"/></linearGradient><linearGradient id="ep3d-car" x2="0" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#A4C7D0"/></linearGradient><linearGradient id="ep3d-water" x2="0" y2="1"><stop stop-color="#00A796"/><stop offset="1" stop-color="#00796F"/></linearGradient></defs>
+<rect x="0" y="0" width="1100" height="826" rx="0" fill="#F4F9FB" stroke="none" stroke-width="1"/><g id="ep3d-masthead" transform="translate(0 0) scale(1)"><g transform="translate(43.5 23.5) scale(1.375)"><path d="M2 14L5 17L20 11Q24 8 20 7L15 8L8 4L6 5L10 10L6 12L3 11Z M3 21H21" fill="none" stroke="#007B72" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="89" y="48" font-size="23" font-weight="700" text-anchor="start" fill="#007B72">Easy Pickup</text>
+<text x="979" y="48" font-size="20" font-weight="700" text-anchor="end" fill="#466477">系統架構</text>
+<path d="M1001 28v24" fill="none" stroke="#AAC7D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="1056" y="49" font-size="24" font-weight="700" text-anchor="end" fill="#007B72">03</text>
+<text x="44" y="115" font-size="43" font-weight="700" text-anchor="start" fill="#132F43">兩個操作介面，共用同一筆行程</text>
+</g>
+<g id="ep3d-web-clients" transform="translate(43 159) scale(1)"><rect x="0" y="0" width="594" height="160" rx="19" fill="#FFFFFF" stroke="#B4D2DB" stroke-width="1.6"/><g transform="translate(27.5 22.5) scale(1.5416666666666667)"><path d="M2 4H22V20H2Z M2 9H22 M6 6.5H6.1 M9 6.5H9.1" fill="none" stroke="#007B72" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="83" y="50" font-size="28" font-weight="700" text-anchor="start" fill="#132F43">手機網頁</text>
+<text x="569" y="48" font-size="20" font-weight="700" text-anchor="end" fill="#007B72">HTML · CSS · JavaScript</text>
+<path d="M26 70H568" fill="none" stroke="#BED4DA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="26" y="106" font-size="22" font-weight="400" text-anchor="start" fill="#193C50">司機　匯入派單、查看航班與接送進度</text>
+<text x="26" y="141" font-size="22" font-weight="400" text-anchor="start" fill="#193C50">乘客　回報上車位置、查看車輛位置</text>
+</g>
+<g id="ep3d-app-service" transform="translate(43 378) scale(1)"><rect x="0" y="0" width="594" height="160" rx="19" fill="url(#ep3d-deep)" stroke="#132F43" stroke-width="1.6"/><g transform="translate(27.5 22.5) scale(1.5416666666666667)"><path d="M3 3H21V10H3Z M3 14H21V21H3Z M7 6.5H8 M7 17.5H8" fill="none" stroke="#72EDCE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="83" y="50" font-size="28" font-weight="700" text-anchor="start" fill="#FFFFFF">行程服務</text>
+<text x="569" y="48" font-size="20" font-weight="700" text-anchor="end" fill="#72EDCE">Python · Gunicorn · Render</text>
+<path d="M26 70H568" fill="none" stroke="#406375" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="26" y="106" font-size="22" font-weight="400" text-anchor="start" fill="#FFFFFF">解析派單，依權限提供行程資訊</text>
+<text x="26" y="141" font-size="22" font-weight="400" text-anchor="start" fill="#FFFFFF">更新接送狀態，依分享的位置估算抵達時間</text>
+</g>
+<g id="ep3d-trip-data" transform="translate(43 597) scale(1)"><rect x="0" y="0" width="594" height="127" rx="19" fill="#E0F3F2" stroke="#B4D2DB" stroke-width="1.6"/><g transform="translate(27.5 22.5) scale(1.5416666666666667)"><path d="M3 6C3 1 21 1 21 6S3 11 3 6V18C3 23 21 23 21 18V6 M3 12C3 17 21 17 21 12" fill="none" stroke="#007B72" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="83" y="50" font-size="28" font-weight="700" text-anchor="start" fill="#132F43">行程資料</text>
+<text x="569" y="48" font-size="20" font-weight="700" text-anchor="end" fill="#007B72">跨裝置存取</text>
+<path d="M26 70H568" fill="none" stroke="#BED4DA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="26" y="106" font-size="22" font-weight="400" text-anchor="start" fill="#193C50">雲端以 PostgreSQL 保存行程，本機測試可用 SQLite</text>
+</g>
+<path d="M255 333L255 364" fill="none" stroke="#007B72" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(255 373) rotate(90) scale(1)" d="M-13 -7 L0 0 L-13 7Z" fill="#007B72"/><path transform="translate(255 324) rotate(270) scale(1)" d="M-13 -7 L0 0 L-13 7Z" fill="#007B72"/><text x="278" y="355.5" font-size="20" font-weight="700" text-anchor="start" fill="#466477">送出資料、取得更新</text>
+<path d="M255 552L255 583" fill="none" stroke="#007B72" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(255 592) rotate(90) scale(1)" d="M-13 -7 L0 0 L-13 7Z" fill="#007B72"/><path transform="translate(255 543) rotate(270) scale(1)" d="M-13 -7 L0 0 L-13 7Z" fill="#007B72"/><text x="278" y="574.5" font-size="20" font-weight="700" text-anchor="start" fill="#466477">讀取與儲存行程</text>
+<g id="ep3d-browser-tools" transform="translate(0 0) scale(1)"><path d="M643 239H670Q684 239 684 225V213Q684 199 700 199H717" fill="none" stroke="#007B72" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M684 224V264Q684 279 700 279H717" fill="none" stroke="#007B72" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="644" cy="239" r="4" fill="#007B72" stroke="none" stroke-width="1"/><circle cx="717" cy="199" r="4" fill="#007B72" stroke="none" stroke-width="1"/><circle cx="717" cy="279" r="4" fill="#007B72" stroke="none" stroke-width="1"/><circle cx="753" cy="199" r="23" fill="#D6F4EF" stroke="none" stroke-width="1"/><g transform="translate(740.005 186.005) scale(1.0829166666666665)"><path d="M12 22Q4 14 4 10A8 8 0 1 1 20 10Q20 14 12 22Z M9 10A3 3 0 1 0 15 10A3 3 0 1 0 9 10" fill="none" stroke="#007B72" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="790" y="195" font-size="22" font-weight="700" text-anchor="start" fill="#132F43">瀏覽器定位</text>
+<text x="790" y="226" font-size="20" font-weight="400" text-anchor="start" fill="#466477">使用者授權後分享位置</text>
+<circle cx="753" cy="279" r="23" fill="#D6F4EF" stroke="none" stroke-width="1"/><g transform="translate(740.005 266.005) scale(1.0829166666666665)"><path d="M2 5L9 2L15 5L22 2V19L15 22L9 19L2 22Z M9 2V19 M15 5V22" fill="none" stroke="#007B72" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="790" y="275" font-size="22" font-weight="700" text-anchor="start" fill="#132F43">Maps Embed API</text>
+<text x="790" y="306" font-size="20" font-weight="400" text-anchor="start" fill="#466477">用 Google Maps 預覽路線</text>
+</g>
+<g id="ep3d-backend-apis" transform="translate(0 0) scale(1)"><path d="M643 458H670Q684 458 684 444V432Q684 418 700 418H717" fill="none" stroke="#007B72" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M684 443V483Q684 498 700 498H717" fill="none" stroke="#007B72" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="644" cy="458" r="4" fill="#007B72" stroke="none" stroke-width="1"/><circle cx="717" cy="418" r="4" fill="#007B72" stroke="none" stroke-width="1"/><circle cx="717" cy="498" r="4" fill="#007B72" stroke="none" stroke-width="1"/><circle cx="753" cy="418" r="23" fill="#D6F4EF" stroke="none" stroke-width="1"/><g transform="translate(740.005 405.005) scale(1.0829166666666665)"><path d="M2 14L5 17L20 11Q24 8 20 7L15 8L8 4L6 5L10 10L6 12L3 11Z M3 21H21" fill="none" stroke="#007B72" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="790" y="414" font-size="22" font-weight="700" text-anchor="start" fill="#132F43">TDX API</text>
+<text x="790" y="445" font-size="20" font-weight="400" text-anchor="start" fill="#466477">查詢航班狀態</text>
+<circle cx="753" cy="498" r="23" fill="#D6F4EF" stroke="none" stroke-width="1"/><g transform="translate(740.005 485.005) scale(1.0829166666666665)"><path d="M2 6A3 3 0 1 0 8 6A3 3 0 1 0 2 6 M8 6H17Q22 6 22 9T17 12H7Q2 12 2 15T7 18H16 M16 18A3 3 0 1 0 22 18A3 3 0 1 0 16 18" fill="none" stroke="#007B72" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="790" y="494" font-size="22" font-weight="700" text-anchor="start" fill="#132F43">Google Routes API</text>
+<text x="790" y="525" font-size="20" font-weight="400" text-anchor="start" fill="#466477">估算車輛抵達桃機航廈的時間</text>
+</g>
+<g id="ep3d-eta-limit" transform="translate(706 597) scale(1)"><rect x="0" y="0" width="351" height="127" rx="16" fill="#DFEBF2" stroke="none" stroke-width="1"/><g transform="translate(17.5 43.5) scale(1.5416666666666667)"><path d="M12 2L21 6V11Q20 19 12 22Q4 19 3 11V6Z M8 12L11 15L16 9" fill="none" stroke="#306A96" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="68" y="42" font-size="23" font-weight="700" text-anchor="start" fill="#193C50">位置分享有效時才估算</text>
+<text x="68" y="77" font-size="20" font-weight="400" text-anchor="start" fill="#466477">預估時間失效時隱藏數值</text>
+<text x="68" y="106" font-size="20" font-weight="400" text-anchor="start" fill="#466477">保留定位與聯絡功能</text>
+</g>
+<g id="ep3d-direct-contact" transform="translate(0 0) scale(1)"><path d="M43 750H1057" fill="none" stroke="#AAC7D2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(49.5 774.5) scale(1.2083333333333333)"><path d="M8 3L4 4Q2 5 4 10Q7 18 16 21Q20 22 21 19L22 16L16 13L14 16Q10 14 8 10L11 8Z M15 3Q21 4 21 10 M15 7Q17 7 17 9" fill="none" stroke="#007B72" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="95" y="797" font-size="23" font-weight="700" text-anchor="start" fill="#007B72">直接聯絡</text>
+<text x="224" y="797" font-size="22" font-weight="400" text-anchor="start" fill="#193C50">行程連結失效時，司機與乘客仍可透過電話、簡訊或 LINE 聯繫。</text>
+</g>
+</svg>
