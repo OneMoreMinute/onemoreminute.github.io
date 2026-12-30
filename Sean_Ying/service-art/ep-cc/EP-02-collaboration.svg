@@ -7,16 +7,16 @@
 <path d="M1001 28v24" fill="none" stroke="#AAC7D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="1056" y="49" font-size="24" font-weight="700" text-anchor="end" fill="#007B72">03</text>
 <text x="44" y="115" font-size="43" font-weight="700" text-anchor="start" fill="#132F43">接送需求如何變成可用的系統</text>
 </g>
-<g id="ep2d-roles" transform="translate(0 0) scale(1)"><rect x="40" y="156" width="434" height="63" rx="15" fill="#132F43" stroke="none" stroke-width="1"/><g transform="translate(76 171) scale(1.3333333333333333)"><path d="M7 8A5 5 0 1 1 17 8A5 5 0 1 1 7 8 M3 21Q4 15 12 15T21 21" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
-<text x="126" y="197" font-size="26" font-weight="700" text-anchor="start" fill="#FFFFFF">產品與技術判斷</text>
-<rect x="626" y="156" width="434" height="63" rx="15" fill="#007B72" stroke="none" stroke-width="1"/><g transform="translate(663.5 170.5) scale(1.375)"><path d="M7 6L1 12L7 18 M17 6L23 12L17 18 M14 3L10 21" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
-<text x="713" y="197" font-size="26" font-weight="700" text-anchor="start" fill="#FFFFFF">AI 設計、開發與測試</text>
+<g id="ep2d-roles" transform="translate(0 0) scale(1)"><rect x="16" y="156" width="476" height="63" rx="15" fill="#132F43" stroke="none" stroke-width="1"/><g transform="translate(27 171) scale(1.3333333333333333)"><path d="M7 8A5 5 0 1 1 17 8A5 5 0 1 1 7 8 M3 21Q4 15 12 15T21 21" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="67" y="197" font-size="26" font-weight="700" text-anchor="start" fill="#FFFFFF">產品與技術判斷</text>
+<rect x="608" y="156" width="476" height="63" rx="15" fill="#007B72" stroke="none" stroke-width="1"/><g transform="translate(619 170.5) scale(1.375)"><path d="M7 6L1 12L7 18 M17 6L23 12L17 18 M14 3L10 21" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="659" y="197" font-size="26" font-weight="700" text-anchor="start" fill="#FFFFFF">AI 設計、開發與測試</text>
 </g>
 <g id="ep2d-handoffs" transform="translate(0 0) scale(1)"><path d="M522 280L568.075311041211 318.25120161911855" fill="none" stroke="#6F9AA7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(575 324) rotate(39.699073483474315) scale(1)" d="M-13 -7 L0 0 L-13 7Z" fill="#6F9AA7"/><path d="M578 369L531.924688958789 407.25120161911855" fill="none" stroke="#6F9AA7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(525 413) rotate(140.3009265165257) scale(1)" d="M-13 -7 L0 0 L-13 7Z" fill="#6F9AA7"/><path d="M522 458L568.075311041211 496.25120161911855" fill="none" stroke="#6F9AA7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(575 502) rotate(39.699073483474315) scale(1)" d="M-13 -7 L0 0 L-13 7Z" fill="#6F9AA7"/><path d="M578 547L531.924688958789 585.2512016191185" fill="none" stroke="#6F9AA7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(525 591) rotate(140.3009265165257) scale(1)" d="M-13 -7 L0 0 L-13 7Z" fill="#6F9AA7"/><path d="M522 636L568.075311041211 674.2512016191185" fill="none" stroke="#6F9AA7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path transform="translate(575 680) rotate(39.699073483474315) scale(1)" d="M-13 -7 L0 0 L-13 7Z" fill="#6F9AA7"/></g>
 <g id="ep2d-step-1" transform="translate(0 0) scale(1)"><circle cx="497" cy="259" r="26" fill="#132F43" stroke="none" stroke-width="1"/><text x="497" y="267" font-size="23" font-weight="700" text-anchor="middle" fill="#FFFFFF">01</text>
-<text x="441" y="267" font-size="28" font-weight="700" text-anchor="end" fill="#132F43">釐清接送需求</text>
-<text x="441" y="305" font-size="25" font-weight="400" text-anchor="end" fill="#193C50">從接單、查詢航班到現場接機</text>
-<text x="441" y="340" font-size="25" font-weight="400" text-anchor="end" fill="#193C50">釐清司機與乘客各自需要的資訊</text>
+<text x="67" y="267" font-size="28" font-weight="700" text-anchor="start" fill="#132F43">釐清接送需求</text>
+<text x="67" y="305" font-size="25" font-weight="400" text-anchor="start" fill="#193C50">從接單、查詢航班到現場接機</text>
+<text x="67" y="340" font-size="25" font-weight="400" text-anchor="start" fill="#193C50">釐清司機與乘客各自需要的資訊</text>
 </g>
 <g id="ep2d-step-2" transform="translate(0 0) scale(1)"><circle cx="603" cy="348" r="26" fill="#007B72" stroke="none" stroke-width="1"/><text x="603" y="356" font-size="23" font-weight="700" text-anchor="middle" fill="#FFFFFF">02</text>
 <text x="659" y="356" font-size="28" font-weight="700" text-anchor="start" fill="#007B72">提出整合方案</text>
@@ -24,9 +24,9 @@
 <text x="659" y="429" font-size="25" font-weight="400" text-anchor="start" fill="#193C50">提出資料解析與航班查詢方案</text>
 </g>
 <g id="ep2d-step-3" transform="translate(0 0) scale(1)"><circle cx="497" cy="437" r="26" fill="#132F43" stroke="none" stroke-width="1"/><text x="497" y="445" font-size="23" font-weight="700" text-anchor="middle" fill="#FFFFFF">03</text>
-<text x="441" y="445" font-size="28" font-weight="700" text-anchor="end" fill="#132F43">評估方案、確認規格</text>
-<text x="441" y="483" font-size="25" font-weight="400" text-anchor="end" fill="#193C50">決定行程欄位、查詢時機與權限</text>
-<text x="441" y="518" font-size="25" font-weight="400" text-anchor="end" fill="#193C50">確認雙方如何回報與聯繫</text>
+<text x="67" y="445" font-size="28" font-weight="700" text-anchor="start" fill="#132F43">評估方案、確認規格</text>
+<text x="67" y="483" font-size="25" font-weight="400" text-anchor="start" fill="#193C50">決定行程欄位、查詢時機與權限</text>
+<text x="67" y="518" font-size="25" font-weight="400" text-anchor="start" fill="#193C50">確認雙方如何回報與聯繫</text>
 </g>
 <g id="ep2d-step-4" transform="translate(0 0) scale(1)"><circle cx="603" cy="526" r="26" fill="#007B72" stroke="none" stroke-width="1"/><text x="603" y="534" font-size="23" font-weight="700" text-anchor="middle" fill="#FFFFFF">04</text>
 <text x="659" y="534" font-size="28" font-weight="700" text-anchor="start" fill="#007B72">設計與開發</text>
@@ -34,9 +34,9 @@
 <text x="659" y="607" font-size="25" font-weight="400" text-anchor="start" fill="#193C50">開發雙方介面，實作接送狀態更新</text>
 </g>
 <g id="ep2d-step-5" transform="translate(0 0) scale(1)"><circle cx="497" cy="615" r="26" fill="#132F43" stroke="none" stroke-width="1"/><text x="497" y="623" font-size="23" font-weight="700" text-anchor="middle" fill="#FFFFFF">05</text>
-<text x="441" y="623" font-size="28" font-weight="700" text-anchor="end" fill="#132F43">現場試用與回饋</text>
-<text x="441" y="661" font-size="25" font-weight="400" text-anchor="end" fill="#193C50">實測位置分享與預計抵達時間的顯示</text>
-<text x="441" y="696" font-size="25" font-weight="400" text-anchor="end" fill="#193C50">確認連結失效時能否直接聯絡</text>
+<text x="67" y="623" font-size="28" font-weight="700" text-anchor="start" fill="#132F43">現場試用與回饋</text>
+<text x="67" y="661" font-size="25" font-weight="400" text-anchor="start" fill="#193C50">實測位置分享與預計抵達時間的顯示</text>
+<text x="67" y="696" font-size="25" font-weight="400" text-anchor="start" fill="#193C50">確認連結失效時能否直接聯絡</text>
 </g>
 <g id="ep2d-step-6" transform="translate(0 0) scale(1)"><circle cx="603" cy="704" r="26" fill="#007B72" stroke="none" stroke-width="1"/><text x="603" y="712" font-size="23" font-weight="700" text-anchor="middle" fill="#FFFFFF">06</text>
 <text x="659" y="712" font-size="28" font-weight="700" text-anchor="start" fill="#007B72">修正與複測</text>
