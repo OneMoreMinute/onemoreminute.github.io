@@ -20,7 +20,7 @@
 </g>
 <g id="ep2d-step-2" transform="translate(0 0) scale(1)"><circle cx="603" cy="348" r="26" fill="#007B72" stroke="none" stroke-width="1"/><text x="603" y="356" font-size="23" font-weight="700" text-anchor="middle" fill="#FFFFFF">02</text>
 <text x="659" y="356" font-size="28" font-weight="700" text-anchor="start" fill="#007B72">提出整合方案</text>
-<text x="659" y="394" font-size="25" font-weight="400" text-anchor="start" fill="#193C50">分析不同來源的派單格式</text>
+<rect data-alt-row="true" x="637" y="363" width="447" height="82" rx="30" fill="#D9EFEE" fill-opacity="0.55" stroke="none"/><text x="659" y="394" font-size="25" font-weight="400" text-anchor="start" fill="#193C50">分析不同來源的派單格式</text>
 <text x="659" y="429" font-size="25" font-weight="400" text-anchor="start" fill="#193C50">提出資料解析與航班查詢方案</text>
 </g>
 <g id="ep2d-step-3" transform="translate(0 0) scale(1)"><circle cx="497" cy="437" r="26" fill="#132F43" stroke="none" stroke-width="1"/><text x="497" y="445" font-size="23" font-weight="700" text-anchor="middle" fill="#FFFFFF">03</text>
@@ -30,7 +30,7 @@
 </g>
 <g id="ep2d-step-4" transform="translate(0 0) scale(1)"><circle cx="603" cy="526" r="26" fill="#007B72" stroke="none" stroke-width="1"/><text x="603" y="534" font-size="23" font-weight="700" text-anchor="middle" fill="#FFFFFF">04</text>
 <text x="659" y="534" font-size="28" font-weight="700" text-anchor="start" fill="#007B72">設計與開發</text>
-<text x="659" y="572" font-size="25" font-weight="400" text-anchor="start" fill="#193C50">設計行程資料結構，串接航班資訊</text>
+<rect data-alt-row="true" x="637" y="541" width="447" height="82" rx="30" fill="#D9EFEE" fill-opacity="0.55" stroke="none"/><text x="659" y="572" font-size="25" font-weight="400" text-anchor="start" fill="#193C50">設計行程資料結構，串接航班資訊</text>
 <text x="659" y="607" font-size="25" font-weight="400" text-anchor="start" fill="#193C50">開發雙方介面，實作接送狀態更新</text>
 </g>
 <g id="ep2d-step-5" transform="translate(0 0) scale(1)"><circle cx="497" cy="615" r="26" fill="#132F43" stroke="none" stroke-width="1"/><text x="497" y="623" font-size="23" font-weight="700" text-anchor="middle" fill="#FFFFFF">05</text>
@@ -40,7 +40,7 @@
 </g>
 <g id="ep2d-step-6" transform="translate(0 0) scale(1)"><circle cx="603" cy="704" r="26" fill="#007B72" stroke="none" stroke-width="1"/><text x="603" y="712" font-size="23" font-weight="700" text-anchor="middle" fill="#FFFFFF">06</text>
 <text x="659" y="712" font-size="28" font-weight="700" text-anchor="start" fill="#007B72">修正與複測</text>
-<text x="659" y="750" font-size="25" font-weight="400" text-anchor="start" fill="#193C50">修正程式，測試新舊流程</text>
+<rect data-alt-row="true" x="637" y="719" width="447" height="82" rx="30" fill="#D9EFEE" fill-opacity="0.55" stroke="none"/><text x="659" y="750" font-size="25" font-weight="400" text-anchor="start" fill="#193C50">修正程式，測試新舊流程</text>
 <text x="659" y="785" font-size="25" font-weight="400" text-anchor="start" fill="#193C50">核對行程狀態與歷史紀錄</text>
 </g>
 <g id="ep2d-field-acceptance" transform="translate(40 814) scale(1)"><rect x="0" y="0" width="1020" height="72" rx="15" fill="#D9EFEE" stroke="none" stroke-width="1"/><g transform="translate(23 20) scale(1.3333333333333333)"><path d="M4 12L10 18L21 6" fill="none" stroke="#007B72" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
