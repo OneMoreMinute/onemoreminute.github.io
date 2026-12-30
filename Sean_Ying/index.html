@@ -1917,8 +1917,7 @@ body .deck-panel .case-art ~ .p11-stagegrid,
 body .deck-panel .case-art ~ .stack-diagram,
 body .deck-panel .case-art + .p101-work-copy{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;clip-path:inset(50%)!important;white-space:normal!important;border:0!important}
 @media(min-width:761px){
- body .deck-panel figure.case-art .case-art-desktop{width:min(100%,var(--art-width,100%))}
- #flow-menu-team figure.case-art .case-art-desktop,#flow-menu-roles figure.case-art .case-art-desktop{width:min(80%,calc(var(--art-width,100%) * 0.8));height:auto;margin:0 auto}
+ body .deck-panel figure.case-art .case-art-desktop{width:min(80%,calc(var(--art-width,100%) * 0.8));height:auto;margin:0 auto}
  body .deck-panel details figure.case-art{margin-top:0}
  /* Keep the full diagram immediately below the open summary, followed by the original explanation. */
  .p34-flow-content>.p29-flow-section:has(>.case-art){display:flex;flex-direction:column}
@@ -1933,7 +1932,7 @@ body .deck-panel .case-art + .p101-work-copy{position:absolute!important;width:1
 #easy-pickup .ep-cc-figure{display:block;width:100%;max-width:100%;margin:12px auto;padding:0;overflow:hidden;border-radius:12px;line-height:0}
 #easy-pickup .ep-cc-figure img{display:block;width:100%;height:auto;max-width:100%;margin:0;object-fit:contain}
 #easy-pickup .ep-cc-figure .ep-cc-mobile{display:none}
-@media(min-width:761px){#easy-pickup .ep-cc-figure .ep-cc-desktop{width:auto;height:auto;max-width:100%;max-height:var(--ep-cc-fit-height,calc(100dvh - 290px));margin-inline:auto}}
+@media(min-width:761px){#easy-pickup .ep-cc-figure .ep-cc-desktop{width:auto;height:auto;max-width:80%;max-height:calc(var(--ep-cc-fit-height,calc(100dvh - 290px)) * 0.8);margin-inline:auto}}
 #easy-pickup .ep-cc-original{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;clip-path:inset(50%)!important;white-space:normal!important;border:0!important}
 @media(max-width:760px){#easy-pickup .ep-cc-figure .ep-cc-desktop{display:none}#easy-pickup .ep-cc-figure .ep-cc-mobile{display:block}}
 
@@ -2329,7 +2328,7 @@ function fit(){pending=0;if(ep.hidden||!pane.clientHeight)return;
   const img=figure.querySelector(".ep-cc-desktop");
   if(img){
    const w=Number(img.getAttribute("width")),height=Number(img.getAttribute("height"));
-   img.style.width=Math.min(w,h*w/height)+"px";
+   img.style.width=(Math.min(w,h*w/height)*0.8)+"px";
   }
  }
 }
