@@ -16,7 +16,7 @@ test('decision ownership belongs only to final acceptance step and career wordin
     const steps = [...flow.matchAll(/<li>([\s\S]*?)<\/li>/g)].map(m => m[1]);
     assert.equal(steps.length, 4);
     assert.equal(steps.slice(0, 3).filter(s => s.includes('p97-role')).length, 0);
-    assert.ok(steps[3].includes('<strong>驗收成果</strong><small>採用或修正</small><span class="p97-role" data-career-copy="由我負責決策">由委託方決策</span>'), file + ': final acceptance owns decision');
+    assert.ok(steps[3].includes('<strong>驗收成果</strong><small>採用或修正</small><span class="p97-role" data-career-copy="由權責主管決策">由委託方決策</span>'), file + ': final acceptance owns decision');
     assert.equal((flow.match(/class="p97-role"/g) || []).length, 1);
   }
 });
