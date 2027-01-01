@@ -1,0 +1,765 @@
+{
+  "schema": "real-english-public-course-v1",
+  "id": "qdqxwax1sqg",
+  "title": "Optimus 第三代：從足球訓練到自主機器人",
+  "subtitle": "Optimus Gen 3 | Tesla",
+  "videoId": "QdqXwaX1sqg",
+  "category": "科技工程英語｜中級 B1–B2",
+  "rights": "公開利用權待人工確認；時間尚未核音",
+  "chapters": [
+    "從受控環境走向戶外",
+    "足球展示動態能力",
+    "自主感測與技術突破",
+    "操作策略與失敗恢復",
+    "反覆訓練與科幻成真"
+  ],
+  "speakers": {
+    "?": "講者待核對"
+  },
+  "lesson": [
+    {
+      "id": 1,
+      "start": 8,
+      "end": 16.111,
+      "speaker": "?",
+      "chapter": 0,
+      "en": "do planner vision in the loop kinds of fast, reactive, dynamic motions. We actually started with indoor like totally controlled environment. Really good for flat factory work.",
+      "zh": "進行規劃、讓視覺參與迴路，做出快速、具反應性且動態的動作。我們一開始其實是在室內，也就是完全受控的環境。這對平坦地面的工廠作業非常有利。",
+      "words": [
+        [
+          "in the loop",
+          "納入控制迴路"
+        ],
+        [
+          "reactive",
+          "能因應變化、作出反應的"
+        ],
+        [
+          "controlled environment",
+          "受控環境"
+        ]
+      ],
+      "grammar": "started with 表示以某事物為起點；Really good for... 是口語省略的評述。",
+      "note": "開頭從 do 起始，原稿缺少前文；planner vision 的精確所指待核音。；時間暫估（依 cue 內字數比例，尚未核音）"
+    },
+    {
+      "id": 2,
+      "start": 16.111,
+      "end": 20.333,
+      "speaker": "?",
+      "chapter": 0,
+      "en": "Then from there, we actually went outside. There's a little slope, there's a little bump, mud comes in sometimes.",
+      "zh": "接著，我們真的走到戶外。這裡有點斜坡、有些凸起，偶爾還會遇到泥巴。",
+      "words": [
+        [
+          "from there",
+          "從那個階段接續"
+        ],
+        [
+          "slope",
+          "斜坡"
+        ],
+        [
+          "bump",
+          "凸起處"
+        ]
+      ],
+      "grammar": "Then from there 作承接時間的連接語；there's 用於引介存在的事物，comes in sometimes 描述偶爾遇到的狀況。",
+      "note": "時間暫估（依 cue 內字數比例，尚未核音）"
+    },
+    {
+      "id": 3,
+      "start": 20.333,
+      "end": 25.118,
+      "speaker": "?",
+      "chapter": 0,
+      "en": "It's all towards the goal of like we want these to be generally useful robots. And that's really the focus here.",
+      "zh": "這一切都是朝著同一個目標：我們想讓這些機器人成為普遍實用的機器人。這正是這裡真正的重點。",
+      "words": [
+        [
+          "towards the goal of",
+          "朝向……的目標"
+        ],
+        [
+          "generally useful",
+          "普遍實用的"
+        ],
+        [
+          "focus",
+          "重點"
+        ]
+      ],
+      "grammar": "towards 引介目標；we want these to be... 使用 want + 受詞 + to be 補語。like 是口語填充。",
+      "note": "時間暫估（依 cue 內字數比例，尚未核音）"
+    },
+    {
+      "id": 4,
+      "start": 25.118,
+      "end": 34.81,
+      "speaker": "?",
+      "chapter": 1,
+      "en": "Soccer is like a nice goal to showcase how humanlike, how fast the robot can run. I think every week we come out here, they get faster, they get smarter. It's they're starting to have a little touch, they can dribble.",
+      "zh": "足球就像一個不錯的目標，可以展示機器人跑起來有多像人類、速度有多快。我覺得我們每週來這裡時，它們都跑得更快、變得更聰明了。它們開始有一點控球腳感，已經能盤球了。",
+      "words": [
+        [
+          "showcase",
+          "展示"
+        ],
+        [
+          "humanlike",
+          "像人類的"
+        ],
+        [
+          "dribble",
+          "足球中盤球"
+        ]
+      ],
+      "grammar": "to showcase 表示目的；how humanlike、how fast 引導程度說明，the robot can run 為從句。get + 比較級表示逐漸改變；it's they're 是原稿中的口語重啟。",
+      "note": "時間暫估（依 cue 內字數比例，尚未核音）"
+    },
+    {
+      "id": 5,
+      "start": 34.81,
+      "end": 41,
+      "speaker": "?",
+      "chapter": 1,
+      "en": "He gets nutmeg like every once in a while. On the other hand, every other day we come out here and the defender also gets better.",
+      "zh": "他偶爾就會被對方把球從兩腿間穿過。另一方面，我們每隔一天來到這裡，防守方也變得更厲害。",
+      "words": [
+        [
+          "nutmeg",
+          "足球中將球穿過對手雙腿的動作"
+        ],
+        [
+          "every once in a while",
+          "偶爾"
+        ],
+        [
+          "on the other hand",
+          "另一方面"
+        ],
+        [
+          "every other day",
+          "每隔一天"
+        ],
+        [
+          "defender",
+          "防守者"
+        ]
+      ],
+      "grammar": "gets nutmeg 為原稿口語表達，語境指受到穿襠；標準英文也可用 get nutmegged。On the other hand 引介另一面向；every other day 表示隔天一次。",
+      "note": "保留原稿 gets nutmeg，不將標準詞形改回原文。；時間暫估（依 cue 內字數比例，尚未核音）"
+    },
+    {
+      "id": 6,
+      "start": 42,
+      "end": 47,
+      "speaker": "?",
+      "chapter": 1,
+      "en": "Um, it's just like fun to watch. It's like pretty distracting.",
+      "zh": "嗯，就是看著很有趣。其實還滿容易讓人分心的。",
+      "words": [
+        [
+          "fun to watch",
+          "看起來很有趣"
+        ],
+        [
+          "distracting",
+          "讓人分心的"
+        ]
+      ],
+      "grammar": "be fun to watch 用不定詞補充趣味所在；pretty 做程度副詞，意為「相當」。",
+      "note": ""
+    },
+    {
+      "id": 7,
+      "start": 47,
+      "end": 59,
+      "speaker": "?",
+      "chapter": 2,
+      "en": "Um, everything you see here is fully autonomous with no teley op. These bots are only using sensors on board uh primarily vision and there are no external sensors or cameras used in this training.",
+      "zh": "嗯，你在這裡看到的一切都是完全自主運作，沒有遠端操控。這些機器人只使用機身搭載的感測器，呃，主要靠視覺；這次訓練沒有使用任何外部感測器或攝影機。",
+      "words": [
+        [
+          "autonomous",
+          "自主運作的"
+        ],
+        [
+          "on board",
+          "搭載在機身上"
+        ],
+        [
+          "primarily",
+          "主要地"
+        ],
+        [
+          "external",
+          "外部的"
+        ]
+      ],
+      "grammar": "everything you see here 中 you see here 是省略 that 的關係子句；with no 說明排除條件；there are no... 否定存在，used in this training 是過去分詞修飾。",
+      "note": "原稿 teley op 是口語／辨識拼法，依語境譯為遠端操控，不補字或核音。"
+    },
+    {
+      "id": 8,
+      "start": 59,
+      "end": 77,
+      "speaker": "?",
+      "chapter": 2,
+      "en": "Point of this project is to kind of push the boundaries in a physical aspect. We have a lot of other projects pushing the boundaries in precision fine grain control or like decision-m and to see them all come together piece by piece is really exciting.",
+      "zh": "這項計畫的目的，就是在實體能力方面突破極限。我們還有很多其他計畫，在精準度、細緻控制或像 decision-m 這類領域突破限制；能看著這些成果一點一點整合起來，真的令人興奮。",
+      "words": [
+        [
+          "push the boundaries",
+          "突破既有限制"
+        ],
+        [
+          "precision",
+          "精準度"
+        ],
+        [
+          "come together",
+          "整合起來"
+        ],
+        [
+          "piece by piece",
+          "一點一點地"
+        ]
+      ],
+      "grammar": "is to... 用不定詞說明目的；pushing... 是現在分詞修飾 projects；to see... 是後半句的主詞，is really exciting 為謂語。",
+      "note": "decision-m 是未完成的字幕片段，保留原樣且不猜補。"
+    },
+    {
+      "id": 9,
+      "start": 77,
+      "end": 89,
+      "speaker": "?",
+      "chapter": 3,
+      "en": "So, what you're seeing here is one of Optimus' local manipulation policies. What we want Optimus to do is be able to recover from all kinds of failures. Even things like picking up from the floor.",
+      "zh": "所以，你們在這裡看到的是 Optimus 的其中一種局部操作策略。我們希望 Optimus 能從各式各樣的失敗中恢復過來，甚至是像從地板上撿起東西這類動作。",
+      "words": [
+        [
+          "manipulation",
+          "對物體的操作"
+        ],
+        [
+          "policy",
+          "機器人控制策略"
+        ],
+        [
+          "recover from",
+          "從……中恢復"
+        ],
+        [
+          "pick up",
+          "撿起、拿起"
+        ]
+      ],
+      "grammar": "what you're seeing here 是名詞子句作主詞；one of + 複數名詞表示其中之一。What we want Optimus to do is... 為強調欲實現的能力；Even things like... 是補充例子的口語片段。",
+      "note": ""
+    },
+    {
+      "id": 10,
+      "start": 89,
+      "end": 96,
+      "speaker": "?",
+      "chapter": 3,
+      "en": "Here, what we see is Optimus is readjusting, fails to grasp, readjusts, and then picks up again.",
+      "zh": "在這裡，我們可以看到 Optimus 正在重新調整；它沒能抓住物體、再次調整，然後又把東西拿起來。",
+      "words": [
+        [
+          "readjust",
+          "重新調整"
+        ],
+        [
+          "grasp",
+          "抓握"
+        ],
+        [
+          "fail to",
+          "未能……"
+        ]
+      ],
+      "grammar": "what we see 是名詞子句；is readjusting 描述進行中的動作，fails to grasp、readjusts、picks up 並列描述動作序列。",
+      "note": ""
+    },
+    {
+      "id": 11,
+      "start": 96,
+      "end": 110.632,
+      "speaker": "?",
+      "chapter": 3,
+      "en": "What we want to achieve with Optimus' policies is to get humanlike style, humanlike motion. So now we're going to switch to a different task which is about picking object from shelves and putting into trays. This is a very common task for many businesses.",
+      "zh": "我們希望透過 Optimus 的控制策略，達到像人類的風格和動作。現在我們要切換到另一項任務，也就是從架子上拿取物體並放進托盤。這是許多企業很常見的工作。",
+      "words": [
+        [
+          "achieve",
+          "達成"
+        ],
+        [
+          "switch to",
+          "切換到"
+        ],
+        [
+          "tray",
+          "托盤"
+        ]
+      ],
+      "grammar": "What we want to achieve... is to get... 以名詞子句強調目標；be going to 表示接下來的安排；which is about... 是關係子句，picking 和 putting 以 and 並列。",
+      "note": "時間暫估（依 cue 內字數比例，尚未核音）"
+    },
+    {
+      "id": 12,
+      "start": 110.632,
+      "end": 123,
+      "speaker": "?",
+      "chapter": 4,
+      "en": "Still some work to do but this is why we have an Optimus Academy to uh try many times learn from mistakes and improve over time.",
+      "zh": "還有一些工作要做，但這就是我們設立 Optimus Academy 的原因：呃，反覆嘗試、從錯誤中學習，並隨著時間逐步改進。",
+      "words": [
+        [
+          "learn from mistakes",
+          "從錯誤中學習"
+        ],
+        [
+          "improve over time",
+          "隨時間逐步改進"
+        ]
+      ],
+      "grammar": "Still some work to do 是口語省略；but 轉折；this is why 表示原因；to try... 後串接 learn 和 improve 說明目的及連續活動。",
+      "note": "時間暫估（依 cue 內字數比例，尚未核音）"
+    },
+    {
+      "id": 13,
+      "start": 123,
+      "end": 132.057,
+      "speaker": "?",
+      "chapter": 4,
+      "en": "It's a pretty unique place that you have the compute, the hardware, the factory manufacturing. People join because they want to work on the craziest, wildest, most cutting edge technology.",
+      "zh": "這是個相當獨特的地方：這裡有運算能力、硬體和工廠製造能力。人們加入，是因為想投入最瘋狂、最大膽、最尖端的科技。",
+      "words": [
+        [
+          "unique",
+          "獨特的"
+        ],
+        [
+          "compute",
+          "運算資源或能力"
+        ],
+        [
+          "cutting edge",
+          "尖端、最前沿的"
+        ],
+        [
+          "manufacturing",
+          "製造"
+        ]
+      ],
+      "grammar": "that you have... 補充此地獨特之處；People join because... 使用 because 引介原因。craziest、wildest、most cutting edge 並列最高級修飾 technology。",
+      "note": "時間暫估（依 cue 內字數比例，尚未核音）"
+    },
+    {
+      "id": 14,
+      "start": 132.057,
+      "end": 142,
+      "speaker": "?",
+      "chapter": 4,
+      "en": "A lot of this stuff, even when I joined a couple years ago, this was all science fiction. Like the humanoid robots, robo taxis. Now we're making it happen.",
+      "zh": "這些東西有很多，即使是在我幾年前加入時，也都還是科幻情節，例如人形機器人、無人駕駛計程車。如今我們正讓這些成為現實。",
+      "words": [
+        [
+          "science fiction",
+          "科幻"
+        ],
+        [
+          "humanoid",
+          "人形的"
+        ],
+        [
+          "make it happen",
+          "讓事情成真"
+        ]
+      ],
+      "grammar": "even when... 強調時間上的對比；this was all science fiction 口語重述前置話題；Like... 以片段舉例；make + 受詞 + 原形動詞是使役句型。",
+      "note": "時間暫估（依 cue 內字數比例，尚未核音）"
+    }
+  ],
+  "ipa": {
+    "in the loop": "/ɪn ðə lup/",
+    "reactive": "/riˈæktɪv/",
+    "controlled environment": "/kənˈtroʊld ɪnˈvaɪrənmənt/",
+    "from there": "/frəm ðer/",
+    "slope": "/sloʊp/",
+    "bump": "/bʌmp/",
+    "towards the goal of": "/tɔrdz ðə ɡoʊl əv/",
+    "generally useful": "/ˈdʒenərəli ˈjusfəl/",
+    "focus": "/ˈfoʊkəs/",
+    "showcase": "/ˈʃoʊkeɪs/",
+    "humanlike": "/ˈhjumənlaɪk/",
+    "dribble": "/ˈdrɪbəl/",
+    "nutmeg": "/ˈnʌtmeɡ/",
+    "every once in a while": "/ˈevri wʌns ɪn ə waɪl/",
+    "on the other hand": "/ɑn ði ˈʌðər hænd/",
+    "every other day": "/ˈevri ˈʌðər deɪ/",
+    "defender": "/dɪˈfendər/",
+    "fun to watch": "/fʌn tə wɑtʃ/",
+    "distracting": "/dɪˈstræktɪŋ/",
+    "autonomous": "/ɔˈtɑnəməs/",
+    "on board": "/ɑn bɔrd/",
+    "primarily": "/praɪˈmerəli/",
+    "external": "/ɪkˈstɝnəl/",
+    "push the boundaries": "/pʊʃ ðə ˈbaʊndəriz/",
+    "precision": "/prɪˈsɪʒən/",
+    "come together": "/kʌm təˈɡeðər/",
+    "piece by piece": "/pis baɪ pis/",
+    "manipulation": "/məˌnɪpjəˈleɪʃən/",
+    "policy": "/ˈpɑləsi/",
+    "recover from": "/rɪˈkʌvər frəm/",
+    "pick up": "/pɪk ʌp/",
+    "readjust": "/ˌriəˈdʒʌst/",
+    "grasp": "/ɡræsp/",
+    "fail to": "/feɪl tə/",
+    "achieve": "/əˈtʃiv/",
+    "switch to": "/swɪtʃ tə/",
+    "tray": "/treɪ/",
+    "learn from mistakes": "/lɝn frəm mɪˈsteɪks/",
+    "improve over time": "/ɪmˈpruv ˈoʊvər taɪm/",
+    "unique": "/juˈnik/",
+    "compute": "/kəmˈpjut/",
+    "cutting edge": "/ˈkʌtɪŋ edʒ/",
+    "manufacturing": "/ˌmænjuˈfæktʃərɪŋ/",
+    "science fiction": "/ˈsaɪəns ˈfɪkʃən/",
+    "humanoid": "/ˈhjumənɔɪd/",
+    "make it happen": "/meɪk ɪt ˈhæpən/"
+  },
+  "chunks": {
+    "1": [
+      [
+        "do planner vision in the loop",
+        "開頭片段：規劃／視覺迴路"
+      ],
+      [
+        "kinds of fast, reactive, dynamic motions.",
+        "動作特徵"
+      ],
+      [
+        "We actually started with",
+        "主詞與動詞片語"
+      ],
+      [
+        "indoor like totally controlled environment.",
+        "起始環境"
+      ],
+      [
+        "Really good for flat factory work.",
+        "省略式評述"
+      ]
+    ],
+    "2": [
+      [
+        "Then from there,",
+        "承接語"
+      ],
+      [
+        "we actually went outside.",
+        "主句"
+      ],
+      [
+        "There's a little slope,",
+        "存在句"
+      ],
+      [
+        "there's a little bump,",
+        "並列存在句"
+      ],
+      [
+        "mud comes in sometimes.",
+        "並列主句及頻率副詞"
+      ]
+    ],
+    "3": [
+      [
+        "It's all towards the goal of like",
+        "目的說明"
+      ],
+      [
+        "we want these to be generally useful robots.",
+        "want ＋受詞＋不定詞"
+      ],
+      [
+        "And that's really the focus here.",
+        "指示代名詞與重點評述"
+      ]
+    ],
+    "4": [
+      [
+        "Soccer is like a nice goal",
+        "主詞、繫詞與補語"
+      ],
+      [
+        "to showcase",
+        "目的不定詞"
+      ],
+      [
+        "how humanlike, how fast the robot can run.",
+        "程度從句"
+      ],
+      [
+        "I think",
+        "看法引導語"
+      ],
+      [
+        "every week we come out here,",
+        "時間背景"
+      ],
+      [
+        "they get faster, they get smarter.",
+        "並列變化主句"
+      ],
+      [
+        "It's they're starting to have a little touch,",
+        "口語重啟及開始具有控球感"
+      ],
+      [
+        "they can dribble.",
+        "能力說明"
+      ]
+    ],
+    "5": [
+      [
+        "He gets nutmeg",
+        "主句"
+      ],
+      [
+        "like every once in a while.",
+        "頻率補述"
+      ],
+      [
+        "On the other hand,",
+        "對照連接語"
+      ],
+      [
+        "every other day we come out here",
+        "時間背景"
+      ],
+      [
+        "and the defender also gets better.",
+        "並列主句"
+      ]
+    ],
+    "6": [
+      [
+        "Um, it's just like fun to watch.",
+        "口語填充、主句及不定詞"
+      ],
+      [
+        "It's like pretty distracting.",
+        "主句與形容詞補語"
+      ]
+    ],
+    "7": [
+      [
+        "Um, everything you see here",
+        "主詞含關係子句"
+      ],
+      [
+        "is fully autonomous",
+        "繫詞與狀態"
+      ],
+      [
+        "with no teley op.",
+        "條件／排除事項"
+      ],
+      [
+        "These bots are only using sensors on board",
+        "主句與感測器位置"
+      ],
+      [
+        "uh primarily vision",
+        "補充主要感測方式"
+      ],
+      [
+        "and there are no external sensors or cameras",
+        "並列否定存在句"
+      ],
+      [
+        "used in this training.",
+        "分詞修飾"
+      ]
+    ],
+    "8": [
+      [
+        "Point of this project",
+        "主詞"
+      ],
+      [
+        "is to kind of push the boundaries",
+        "繫詞與目的補語"
+      ],
+      [
+        "in a physical aspect.",
+        "範圍說明"
+      ],
+      [
+        "We have a lot of other projects",
+        "主句"
+      ],
+      [
+        "pushing the boundaries",
+        "分詞修飾計畫"
+      ],
+      [
+        "in precision fine grain control or like decision-m",
+        "領域列舉（原稿不完整）"
+      ],
+      [
+        "and to see them all come together piece by piece",
+        "並列不定詞主詞"
+      ],
+      [
+        "is really exciting.",
+        "繫詞與評價補語"
+      ]
+    ],
+    "9": [
+      [
+        "So, what you're seeing here",
+        "名詞子句作主詞"
+      ],
+      [
+        "is one of Optimus' local manipulation policies.",
+        "繫詞與補語"
+      ],
+      [
+        "What we want Optimus to do",
+        "強調內容的名詞子句"
+      ],
+      [
+        "is be able to recover",
+        "繫詞及能力補語"
+      ],
+      [
+        "from all kinds of failures.",
+        "恢復對象"
+      ],
+      [
+        "Even things like picking up from the floor.",
+        "口語補充例子"
+      ]
+    ],
+    "10": [
+      [
+        "Here, what we see is",
+        "情境與名詞子句"
+      ],
+      [
+        "Optimus is readjusting,",
+        "主詞與進行式"
+      ],
+      [
+        "fails to grasp,",
+        "並列動作：抓握失敗"
+      ],
+      [
+        "readjusts,",
+        "並列動作：再次調整"
+      ],
+      [
+        "and then picks up again.",
+        "並列動作：再拿起"
+      ]
+    ],
+    "11": [
+      [
+        "What we want to achieve with Optimus' policies",
+        "名詞子句作主詞"
+      ],
+      [
+        "is to get humanlike style, humanlike motion.",
+        "繫詞與目標補語"
+      ],
+      [
+        "So now we're going to switch to a different task",
+        "接下來的安排"
+      ],
+      [
+        "which is about picking object from shelves",
+        "關係子句及任務內容"
+      ],
+      [
+        "and putting into trays.",
+        "並列動名詞片語"
+      ],
+      [
+        "This is a very common task for many businesses.",
+        "主句及適用範圍"
+      ]
+    ],
+    "12": [
+      [
+        "Still some work to do",
+        "口語省略的未完成事項"
+      ],
+      [
+        "but this is why we have an Optimus Academy",
+        "轉折及原因子句"
+      ],
+      [
+        "to uh try many times",
+        "目的：反覆嘗試"
+      ],
+      [
+        "learn from mistakes",
+        "並列動作"
+      ],
+      [
+        "and improve over time.",
+        "並列動作與時間狀語"
+      ]
+    ],
+    "13": [
+      [
+        "It's a pretty unique place",
+        "主句與補語"
+      ],
+      [
+        "that you have the compute, the hardware, the factory manufacturing.",
+        "補充說明"
+      ],
+      [
+        "People join",
+        "主句"
+      ],
+      [
+        "because they want to work on",
+        "原因子句與動詞片語"
+      ],
+      [
+        "the craziest, wildest, most cutting edge technology.",
+        "並列最高級與受詞"
+      ]
+    ],
+    "14": [
+      [
+        "A lot of this stuff,",
+        "前置話題"
+      ],
+      [
+        "even when I joined a couple years ago,",
+        "讓步／時間背景"
+      ],
+      [
+        "this was all science fiction.",
+        "主句與補語"
+      ],
+      [
+        "Like the humanoid robots, robo taxis.",
+        "口語舉例"
+      ],
+      [
+        "Now we're making it happen.",
+        "現在進行式及使役結構"
+      ]
+    ]
+  }
+}
